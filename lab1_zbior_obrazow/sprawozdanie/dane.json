@@ -1,0 +1,783 @@
+{
+ "dostepnosc": [
+  {
+   "klasa": "0 Znamię barwnikowe",
+   "obrazy_derm": 48379,
+   "zmiany_derm": 41918,
+   "zmiany_histo": 8178,
+   "obrazy_klin": 1005.0,
+   "zmiany_klin": 968.0,
+   "zmiany_pary": 752.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "1 Brodawka łojotokowa",
+   "obrazy_derm": 3448,
+   "zmiany_derm": 2503,
+   "zmiany_histo": 1607,
+   "obrazy_klin": 575.0,
+   "zmiany_klin": 538.0,
+   "zmiany_pary": 340.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "2 Plama soczewicowata",
+   "obrazy_derm": 1128,
+   "zmiany_derm": 893,
+   "zmiany_histo": 680,
+   "obrazy_klin": 65.0,
+   "zmiany_klin": 65.0,
+   "zmiany_pary": 65.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "3 Czerniak złośliwy",
+   "obrazy_derm": 9780,
+   "zmiany_derm": 5241,
+   "zmiany_histo": 5093,
+   "obrazy_klin": 508.0,
+   "zmiany_klin": 489.0,
+   "zmiany_pary": 441.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "4 Rak kolczystokomórkowy",
+   "obrazy_derm": 2234,
+   "zmiany_derm": 1735,
+   "zmiany_histo": 1711,
+   "obrazy_klin": 698.0,
+   "zmiany_klin": 651.0,
+   "zmiany_pary": 491.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "5 Rak podstawnokomórkowy",
+   "obrazy_derm": 8649,
+   "zmiany_derm": 5880,
+   "zmiany_histo": 5445,
+   "obrazy_klin": 3396.0,
+   "zmiany_klin": 3203.0,
+   "zmiany_pary": 2524.0,
+   "uwagi": NaN
+  },
+  {
+   "klasa": "(odrzucona) Dermatofibroma",
+   "obrazy_derm": 675,
+   "zmiany_derm": 487,
+   "zmiany_histo": 195,
+   "obrazy_klin": NaN,
+   "zmiany_klin": NaN,
+   "zmiany_pary": NaN,
+   "uwagi": "największe źródło: MILK study team 31%"
+  },
+  {
+   "klasa": "(odrzucona) Pigmented benign keratosis",
+   "obrazy_derm": 1338,
+   "zmiany_derm": 911,
+   "zmiany_histo": 580,
+   "obrazy_klin": NaN,
+   "zmiany_klin": NaN,
+   "zmiany_pary": NaN,
+   "uwagi": "największe źródło: MILK study team 100%"
+  },
+  {
+   "klasa": "(odrzucona) Zmiany naczyniowe",
+   "obrazy_derm": 802,
+   "zmiany_derm": 608,
+   "zmiany_histo": 189,
+   "obrazy_klin": NaN,
+   "zmiany_klin": NaN,
+   "zmiany_pary": NaN,
+   "uwagi": "największe źródło: Imperial College London 35%"
+  }
+ ],
+ "kontrola": {
+  "N": 450,
+  "M": 100,
+  "A_liczebnosci": {
+   "Brodawka łojotokowa": 450,
+   "Czerniak złośliwy": 450,
+   "Rak kolczystokomórkowy": 450,
+   "Rak podstawnokomórkowy": 450,
+   "Znamię barwnikowe": 450
+  },
+  "lentigo": 326,
+  "B1_liczebnosci": {
+   "Brodawka łojotokowa": 100,
+   "Czerniak złośliwy": 100,
+   "Rak kolczystokomórkowy": 100,
+   "Rak podstawnokomórkowy": 100,
+   "Znamię barwnikowe": 100
+  },
+  "B2_liczebnosci": {
+   "Brodawka łojotokowa": 100,
+   "Czerniak złośliwy": 100,
+   "Rak kolczystokomórkowy": 100,
+   "Rak podstawnokomórkowy": 100,
+   "Znamię barwnikowe": 100
+  },
+  "pliki_otwarte": 3576,
+  "pliki_razem": 3576,
+  "duplikaty_pHash": [],
+  "A_jedna_zmiana_jeden_plik": true,
+  "B_jedna_zmiana_jedna_para": true,
+  "maks_zmian_pacjenta_A": 3,
+  "maks_zmian_pacjenta_lentigo": 4,
+  "maks_zmian_pacjenta_B": 1,
+  "przeciecie_A_B_lesion_id": 0,
+  "A_ramka_niezerowa": 0,
+  "A_przyciete": 0,
+  "lentigo_przyciete": 77,
+  "przyciecia_wg_klasy": {
+   "Brodawka łojotokowa": 0,
+   "Czerniak złośliwy": 0,
+   "Plama soczewicowata": 77,
+   "Rak kolczystokomórkowy": 0,
+   "Rak podstawnokomórkowy": 0,
+   "Znamię barwnikowe": 0
+  },
+  "przyciecia_wg_powodu": {
+   "marker": 45,
+   "ramka": 30,
+   "linijka": 2
+  },
+  "czerniak_in_situ": 135,
+  "runda_weryfikacji_2": true,
+  "podzial_A": {
+   "test": 335,
+   "train": 1575,
+   "val": 340
+  },
+  "podzial_B": {
+   "test": 75,
+   "train": 350,
+   "val": 75
+  }
+ },
+ "selekcja": {
+  "etapy": {
+   "0": 1,
+   "1": 3,
+   "2": 5,
+   "3": 1,
+   "4": 4,
+   "5": 3
+  },
+  "N": 450,
+  "A_stan": {
+   "0": {
+    "etap": 1,
+    "dostepne_zmiany": 643,
+    "wybrane": 473,
+    "zaakceptowane": 473,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 473
+   },
+   "1": {
+    "etap": 3,
+    "dostepne_zmiany": 623,
+    "wybrane": 473,
+    "zaakceptowane": 473,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 473
+   },
+   "3": {
+    "etap": 1,
+    "dostepne_zmiany": 767,
+    "wybrane": 473,
+    "zaakceptowane": 473,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 473
+   },
+   "4": {
+    "etap": 4,
+    "dostepne_zmiany": 615,
+    "wybrane": 473,
+    "zaakceptowane": 473,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 494
+   },
+   "5": {
+    "etap": 3,
+    "dostepne_zmiany": 806,
+    "wybrane": 473,
+    "zaakceptowane": 473,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 473
+   },
+   "2": {
+    "etap": 5,
+    "dostepne_zmiany": 332,
+    "wybrane": 326,
+    "zaakceptowane": 326,
+    "do_oceny": 0,
+    "zaakceptowane_ogolem": 326
+   }
+  },
+  "A_wybrane": {
+   "0": 450,
+   "1": 450,
+   "2": 326,
+   "3": 450,
+   "4": 450,
+   "5": 450
+  },
+  "A_czerniak_podtypy": {
+   "Melanoma, NOS": 232,
+   "Melanoma in situ": 135,
+   "Melanoma Invasive": 83
+  },
+  "A_przyciecia": {
+   "0": 0,
+   "1": 0,
+   "2": 77,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "N_ponizej_min": false
+ },
+ "duplikaty_pHash_w_selekcji": 12,
+ "pobrane": 18665,
+ "metadane_rekordy": 82680,
+ "lejek_A": [
+  {
+   "klasa_id": 0,
+   "klasa": "Znamię barwnikowe",
+   "isic": 41918,
+   "metadane": 7623,
+   "limit_pacjenta": 7295,
+   "pobrane": 1800,
+   "auto_qc": 895,
+   "auto_qc_r2": 1242,
+   "ocenione": 630,
+   "zaakceptowane": 473,
+   "odrzucone_wiz": 157,
+   "finalnie": 450
+  },
+  {
+   "klasa_id": 1,
+   "klasa": "Brodawka łojotokowa",
+   "isic": 2503,
+   "metadane": 1746,
+   "limit_pacjenta": 1712,
+   "pobrane": 1712,
+   "auto_qc": 870,
+   "auto_qc_r2": 1162,
+   "ocenione": 799,
+   "zaakceptowane": 473,
+   "odrzucone_wiz": 326,
+   "finalnie": 450
+  },
+  {
+   "klasa_id": 3,
+   "klasa": "Czerniak złośliwy",
+   "isic": 5241,
+   "metadane": 4799,
+   "limit_pacjenta": 4445,
+   "pobrane": 1800,
+   "auto_qc": 1040,
+   "auto_qc_r2": 1277,
+   "ocenione": 650,
+   "zaakceptowane": 473,
+   "odrzucone_wiz": 177,
+   "finalnie": 450
+  },
+  {
+   "klasa_id": 4,
+   "klasa": "Rak kolczystokomórkowy",
+   "isic": 1735,
+   "metadane": 1631,
+   "limit_pacjenta": 1503,
+   "pobrane": 1503,
+   "auto_qc": 657,
+   "auto_qc_r2": 886,
+   "ocenione": 709,
+   "zaakceptowane": 494,
+   "odrzucone_wiz": 215,
+   "finalnie": 450
+  },
+  {
+   "klasa_id": 5,
+   "klasa": "Rak podstawnokomórkowy",
+   "isic": 5880,
+   "metadane": 5387,
+   "limit_pacjenta": 5102,
+   "pobrane": 1800,
+   "auto_qc": 831,
+   "auto_qc_r2": 1174,
+   "ocenione": 776,
+   "zaakceptowane": 473,
+   "odrzucone_wiz": 303,
+   "finalnie": 450
+  },
+  {
+   "klasa_id": 2,
+   "klasa": "Plama soczewicowata",
+   "isic": 893,
+   "metadane": 737,
+   "limit_pacjenta": 724,
+   "pobrane": 734,
+   "auto_qc": 376,
+   "auto_qc_r2": 480,
+   "ocenione": 480,
+   "zaakceptowane": 326,
+   "odrzucone_wiz": 154,
+   "finalnie": 326
+  }
+ ],
+ "przyrost_A": [
+  {
+   "klasa_id": 0,
+   "klasa": "Znamię barwnikowe",
+   "runda1_N": 220,
+   "runda1_akc": 248,
+   "audyt_minus": 33,
+   "runda1": 215,
+   "doszukanie": 258,
+   "rewizja": 0,
+   "progi": 0,
+   "przyciecie": 0,
+   "akceptacje": 473,
+   "N": 450,
+   "przyciecia_final": 0
+  },
+  {
+   "klasa_id": 1,
+   "klasa": "Brodawka łojotokowa",
+   "runda1_N": 220,
+   "runda1_akc": 295,
+   "audyt_minus": 46,
+   "runda1": 249,
+   "doszukanie": 57,
+   "rewizja": 53,
+   "progi": 114,
+   "przyciecie": 0,
+   "akceptacje": 473,
+   "N": 450,
+   "przyciecia_final": 0
+  },
+  {
+   "klasa_id": 3,
+   "klasa": "Czerniak złośliwy",
+   "runda1_N": 220,
+   "runda1_akc": 282,
+   "audyt_minus": 41,
+   "runda1": 241,
+   "doszukanie": 232,
+   "rewizja": 0,
+   "progi": 0,
+   "przyciecie": 0,
+   "akceptacje": 473,
+   "N": 450,
+   "przyciecia_final": 0
+  },
+  {
+   "klasa_id": 4,
+   "klasa": "Rak kolczystokomórkowy",
+   "runda1_N": 220,
+   "runda1_akc": 221,
+   "audyt_minus": 17,
+   "runda1": 199,
+   "doszukanie": 2,
+   "rewizja": 127,
+   "progi": 144,
+   "przyciecie": 22,
+   "akceptacje": 494,
+   "N": 450,
+   "przyciecia_final": 0
+  },
+  {
+   "klasa_id": 5,
+   "klasa": "Rak podstawnokomórkowy",
+   "runda1_N": 220,
+   "runda1_akc": 241,
+   "audyt_minus": 50,
+   "runda1": 191,
+   "doszukanie": 208,
+   "rewizja": 58,
+   "progi": 16,
+   "przyciecie": 0,
+   "akceptacje": 473,
+   "N": 450,
+   "przyciecia_final": 0
+  },
+  {
+   "klasa_id": 2,
+   "klasa": "Plama soczewicowata",
+   "runda1_N": 213,
+   "runda1_akc": 211,
+   "audyt_minus": 25,
+   "runda1": 186,
+   "doszukanie": 3,
+   "rewizja": 23,
+   "progi": 55,
+   "przyciecie": 59,
+   "akceptacje": 326,
+   "N": 326,
+   "przyciecia_final": 77
+  }
+ ],
+ "auto_qc_odrzucone_zmiany": {
+  "Znamię": 628,
+  "Brodawka łoj.": 526,
+  "Czerniak": 624,
+  "SCC": 561,
+  "BCC": 652,
+  "Lentigo": 266
+ },
+ "wizualna": {
+  "A": {
+   "ocenione": 4249,
+   "odrzucone": 1531,
+   "przyczyny": {
+    "odrzucone zbiorczo (artefakt: linijka/marker/tekst/ramka lub słaba widoczność)": 639,
+    "linijka": 310,
+    "ramka/winieta": 140,
+    "zmiana słabo widoczna": 140,
+    "znaczniki/marker": 114,
+    "owłosienie": 96,
+    "tekst/naklejka": 46,
+    "pęcherzyki powietrza/żelu": 15,
+    "rozmycie": 12,
+    "krew/opatrunek": 6,
+    "niewłaściwa treść": 6,
+    "zmiana ucięta krawędzią": 4,
+    "ekspozycja/odblask": 2,
+    "duplikat": 1
+   }
+  },
+  "B1": {
+   "ocenione": 1145,
+   "odrzucone": 458,
+   "przyczyny": {
+    "zmiana słabo widoczna": 332,
+    "owłosienie": 81,
+    "znaczniki/marker": 20,
+    "linijka": 10,
+    "krew/opatrunek": 6,
+    "pęcherzyki powietrza/żelu": 6,
+    "ekspozycja/odblask": 1,
+    "tekst/naklejka": 1,
+    "ramka/winieta": 1
+   }
+  },
+  "B2": {
+   "ocenione": 1130,
+   "odrzucone": 321,
+   "przyczyny": {
+    "zmiana słabo widoczna": 252,
+    "znaczniki/marker": 26,
+    "owłosienie": 13,
+    "tekst/naklejka": 11,
+    "linijka": 9,
+    "kilka zmian w kadrze": 6,
+    "obraz dermoskopowy zamiast klinicznego": 2,
+    "niewłaściwa treść": 2
+   }
+  }
+ },
+ "wizualna_rewizja_B2": 80,
+ "wizualna_A_r2_decyzje": 4249,
+ "ramka_klasa": {
+  "Znamię": 0.107,
+  "Brodawka łoj.": 0.221,
+  "Czerniak": 0.27,
+  "SCC": 0.198,
+  "BCC": 0.209,
+  "Lentigo": 0.129
+ },
+ "ramka_klinika": 0.002,
+ "ramka_n": 14035,
+ "ramka_zrodlo": {
+  "Memorial Sloan Kettering Cancer Center": {
+   "udzial": 0.013,
+   "n": 1208
+  },
+  "Anonymous": {
+   "udzial": 0.027,
+   "n": 3171
+  },
+  "MILK study team": {
+   "udzial": 0.044,
+   "n": 3458
+  },
+  "Hospital Italiano de Buenos Aires": {
+   "udzial": 0.32,
+   "n": 334
+  },
+  "Imperial College London": {
+   "udzial": 0.33,
+   "n": 421
+  },
+  "Hospital Clínic de Barcelona": {
+   "udzial": 0.461,
+   "n": 4889
+  }
+ },
+ "ramka_lagodne_zlosliwe": {
+  "lagodne": 0.156,
+  "zlosliwe": 0.233
+ },
+ "statystyki_A": [
+  {
+   "klasa": "Znamię barwnikowe",
+   "n": 450,
+   "histo": 1.0,
+   "zrodla": 9,
+   "top_zrodlo": "MILK study team",
+   "top_udzial": 0.42,
+   "wiek_med": 45.0,
+   "wiek_q1": 30.0,
+   "wiek_q3": 60.0,
+   "kobiety": 0.469,
+   "mezczyzni": 0.502,
+   "rozdz_med": "1024×768",
+   "min_bok_med": 768,
+   "in_situ": 0.0,
+   "cc_by_nc": 0.584
+  },
+  {
+   "klasa": "Brodawka łojotokowa",
+   "n": 450,
+   "histo": 0.858,
+   "zrodla": 8,
+   "top_zrodlo": "Anonymous",
+   "top_udzial": 0.378,
+   "wiek_med": 65.0,
+   "wiek_q1": 55.0,
+   "wiek_q3": 75.0,
+   "kobiety": 0.42,
+   "mezczyzni": 0.569,
+   "rozdz_med": "2520×1936",
+   "min_bok_med": 1936,
+   "in_situ": 0.0,
+   "cc_by_nc": 0.382
+  },
+  {
+   "klasa": "Czerniak złośliwy",
+   "n": 450,
+   "histo": 1.0,
+   "zrodla": 12,
+   "top_zrodlo": "MILK study team",
+   "top_udzial": 0.378,
+   "wiek_med": 60.0,
+   "wiek_q1": 50.0,
+   "wiek_q3": 70.0,
+   "kobiety": 0.364,
+   "mezczyzni": 0.558,
+   "rozdz_med": "1024×768",
+   "min_bok_med": 768,
+   "in_situ": 0.3,
+   "cc_by_nc": 0.571
+  },
+  {
+   "klasa": "Rak kolczystokomórkowy",
+   "n": 450,
+   "histo": 1.0,
+   "zrodla": 6,
+   "top_zrodlo": "MILK study team",
+   "top_udzial": 0.584,
+   "wiek_med": 70.0,
+   "wiek_q1": 60.0,
+   "wiek_q3": 80.0,
+   "kobiety": 0.316,
+   "mezczyzni": 0.589,
+   "rozdz_med": "600×450",
+   "min_bok_med": 450,
+   "in_situ": 0.211,
+   "cc_by_nc": 0.716
+  },
+  {
+   "klasa": "Rak podstawnokomórkowy",
+   "n": 450,
+   "histo": 1.0,
+   "zrodla": 6,
+   "top_zrodlo": "MILK study team",
+   "top_udzial": 0.616,
+   "wiek_med": 70.0,
+   "wiek_q1": 55.0,
+   "wiek_q3": 75.0,
+   "kobiety": 0.309,
+   "mezczyzni": 0.562,
+   "rozdz_med": "600×450",
+   "min_bok_med": 450,
+   "in_situ": 0.0,
+   "cc_by_nc": 0.711
+  },
+  {
+   "klasa": "Plama soczewicowata",
+   "n": 326,
+   "histo": 0.856,
+   "zrodla": 8,
+   "top_zrodlo": "Memorial Sloan Kettering Cancer Center",
+   "top_udzial": 0.411,
+   "wiek_med": 65.0,
+   "wiek_q1": 55.0,
+   "wiek_q3": 75.0,
+   "kobiety": 0.534,
+   "mezczyzni": 0.463,
+   "rozdz_med": "2592×1987",
+   "min_bok_med": 1972,
+   "in_situ": 0.0,
+   "cc_by_nc": 0.202
+  }
+ ],
+ "czerniak_podtypy": {
+  "Melanoma, NOS": 232,
+  "Melanoma in situ": 135,
+  "Melanoma Invasive": 83
+ },
+ "scc_podtypy": {
+  "Squamous cell carcinoma, NOS": 261,
+  "Squamous cell carcinoma in situ": 95,
+  "Squamous cell carcinoma, Invasive": 94
+ },
+ "nevus_podtypy": {
+  "brak": 248,
+  "Nevus, Atypical, Dysplastic, or Clark": 87,
+  "Nevus, NOS, Compound": 42,
+  "Nevus, Congenital": 36,
+  "Nevus, NOS, Junctional": 23,
+  "Nevus, NOS, Dermal": 9,
+  "Nevus, Lentiginous": 5
+ },
+ "sk_potwierdzenie": {
+  "histopathology": 386,
+  "single image expert consensus": 60,
+  "confocal microscopy with consensus dermoscopy": 4
+ },
+ "lentigo_podtypy": {
+  "Solar lentigo": 185,
+  "Lentigo NOS": 112,
+  "Lentigo simplex": 23,
+  "Ink-spot lentigo": 6
+ },
+ "lentigo_potwierdzenie": {
+  "histopathology": 279,
+  "single image expert consensus": 32,
+  "confocal microscopy with consensus dermoscopy": 15
+ },
+ "A_zrodla": {
+  "MILK study team": 961,
+  "Anonymous": 592,
+  "Hospital Clínic de Barcelona": 282,
+  "Imperial College London": 108,
+  "Memorial Sloan Kettering Cancer Center": 98,
+  "Dr. Cristian Navarrete et al.": 57,
+  "Hospital Italiano de Buenos Aires": 48,
+  "Department of Dermatology, Hospital Clínic de Barcelona": 39
+ },
+ "A_licencje": {
+  "CC-BY-NC": 1334,
+  "CC-0": 585,
+  "CC-BY": 331
+ },
+ "B_licencje": {
+  "CC-BY-NC": 1000
+ },
+ "B_zrodla": {
+  "MILK study team": 1000
+ },
+ "B2_rozdz_med": "600×450",
+ "B1_rozdz_med": "600×450",
+ "B_wiek_med": 65.0,
+ "A_rozmiar_MB": 674.5,
+ "B_rozmiar_MB": 38.0,
+ "lokalizacja": {
+  "Znamię barwnikowe": {
+   "głowa i szyja": 0.064,
+   "kończyna dolna": 0.156,
+   "tułów": 0.629,
+   "kończyna górna": 0.1,
+   "brak danych": 0.051
+  },
+  "Brodawka łojotokowa": {
+   "głowa i szyja": 0.258,
+   "kończyna dolna": 0.213,
+   "tułów": 0.289,
+   "kończyna górna": 0.129,
+   "brak danych": 0.111
+  },
+  "Czerniak złośliwy": {
+   "głowa i szyja": 0.144,
+   "kończyna dolna": 0.158,
+   "tułów": 0.396,
+   "kończyna górna": 0.173,
+   "brak danych": 0.129
+  },
+  "Rak kolczystokomórkowy": {
+   "głowa i szyja": 0.324,
+   "kończyna dolna": 0.2,
+   "tułów": 0.193,
+   "kończyna górna": 0.184,
+   "brak danych": 0.098
+  },
+  "Rak podstawnokomórkowy": {
+   "głowa i szyja": 0.282,
+   "kończyna dolna": 0.127,
+   "tułów": 0.367,
+   "kończyna górna": 0.091,
+   "brak danych": 0.133
+  }
+ },
+ "przyklady_siatka": {
+  "Znamię barwnikowe": [
+   "ISIC_0010970",
+   "ISIC_0015492",
+   "ISIC_7547877",
+   "ISIC_0055927",
+   "ISIC_0015464"
+  ],
+  "Brodawka łojotokowa": [
+   "ISIC_9231306",
+   "ISIC_2812732",
+   "ISIC_0058083",
+   "ISIC_0073235",
+   "ISIC_2769033"
+  ],
+  "Czerniak złośliwy": [
+   "ISIC_0000022",
+   "ISIC_3396463",
+   "ISIC_0022197",
+   "ISIC_4296407",
+   "ISIC_0000141"
+  ],
+  "Rak kolczystokomórkowy": [
+   "ISIC_0025247",
+   "ISIC_0061047",
+   "ISIC_4807554",
+   "ISIC_0025411",
+   "ISIC_0022234"
+  ],
+  "Rak podstawnokomórkowy": [
+   "ISIC_8925463",
+   "ISIC_0021315",
+   "ISIC_2612910",
+   "ISIC_1810342",
+   "ISIC_5653455"
+  ],
+  "Plama soczewicowata": [
+   "ISIC_0012686",
+   "ISIC_0010936",
+   "ISIC_7078944",
+   "ISIC_0021508",
+   "ISIC_0010345"
+  ]
+ },
+ "artefakty_przyklady": [
+  "ISIC_8892236",
+  "ISIC_7801345",
+  "ISIC_6967166",
+  "ISIC_0011890",
+  "ISIC_4506056",
+  "ISIC_0012936"
+ ],
+ "pary_przyklady": [
+  "IL_1150013",
+  "IL_9473685",
+  "IL_3151519",
+  "IL_2175729",
+  "IL_8756948"
+ ]
+}

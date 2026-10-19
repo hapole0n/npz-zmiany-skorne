@@ -1,0 +1,13 @@
+# Klasyfikacja zmian skórnych na podstawie tekstury
+
+Rozpoznajemy 5 typów zmian skórnych na obrazach dermoskopowych z archiwum ISIC. Obraz zamieniamy na cechy tekstury
+(MaZda 4.6), wybieramy cechy sześcioma metodami selekcji i uczymy klasyfikatory w scikit-learn.
+
+**Zespół:** Oleh Kropyva, Illia Lipsha
+**Przedmiot:** Naukowy projekt zespołowy · prowadzący: dr hab. inż. Zbigniew Omiotek, prof. uczelni
+**Uczelnia:** Politechnika Lubelska, Wydział Elektrotechniki i Informatyki · kierunek IZIwE, grupa IZIwE IP 2.3 · semestr zimowy 2026/2027
+
+## Lab 1 – zbiór obrazów (19.10.2026)
+5 klas: znamię barwnikowe, brodawka łojotokowa, czerniak, rak kolczystokomórkowy (SCC), rak podstawnokomórkowy (BCC) –
+po 450 obrazów. Obrazy z ISIC Archive przeszły filtry jakości i kontrolę wizualną (odrzucone m.in. czarne ramki, włosy,
+markery, linijki). Folder: `lab1_zbior_obrazow/`.

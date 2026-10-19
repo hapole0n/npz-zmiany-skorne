@@ -1,0 +1,10 @@
+klasa,obrazy_derm,zmiany_derm,zmiany_histo,obrazy_klin,zmiany_klin,zmiany_pary,uwagi
+0 Znamię barwnikowe,48379,41918,8178,1005.0,968.0,752.0,
+1 Brodawka łojotokowa,3448,2503,1607,575.0,538.0,340.0,
+2 Plama soczewicowata,1128,893,680,65.0,65.0,65.0,
+3 Czerniak złośliwy,9780,5241,5093,508.0,489.0,441.0,
+4 Rak kolczystokomórkowy,2234,1735,1711,698.0,651.0,491.0,
+5 Rak podstawnokomórkowy,8649,5880,5445,3396.0,3203.0,2524.0,
+(odrzucona) Dermatofibroma,675,487,195,,,,największe źródło: MILK study team 31%
+(odrzucona) Pigmented benign keratosis,1338,911,580,,,,największe źródło: MILK study team 100%
+(odrzucona) Zmiany naczyniowe,802,608,189,,,,największe źródło: Imperial College London 35%

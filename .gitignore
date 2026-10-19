@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+__MACOSX/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv

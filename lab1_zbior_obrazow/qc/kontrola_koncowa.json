@@ -1,0 +1,63 @@
+{
+ "N": 450,
+ "M": 100,
+ "A_liczebnosci": {
+  "Brodawka łojotokowa": 450,
+  "Czerniak złośliwy": 450,
+  "Rak kolczystokomórkowy": 450,
+  "Rak podstawnokomórkowy": 450,
+  "Znamię barwnikowe": 450
+ },
+ "lentigo": 326,
+ "B1_liczebnosci": {
+  "Brodawka łojotokowa": 100,
+  "Czerniak złośliwy": 100,
+  "Rak kolczystokomórkowy": 100,
+  "Rak podstawnokomórkowy": 100,
+  "Znamię barwnikowe": 100
+ },
+ "B2_liczebnosci": {
+  "Brodawka łojotokowa": 100,
+  "Czerniak złośliwy": 100,
+  "Rak kolczystokomórkowy": 100,
+  "Rak podstawnokomórkowy": 100,
+  "Znamię barwnikowe": 100
+ },
+ "pliki_otwarte": 3576,
+ "pliki_razem": 3576,
+ "duplikaty_pHash": [],
+ "A_jedna_zmiana_jeden_plik": true,
+ "B_jedna_zmiana_jedna_para": true,
+ "maks_zmian_pacjenta_A": 3,
+ "maks_zmian_pacjenta_lentigo": 4,
+ "maks_zmian_pacjenta_B": 1,
+ "przeciecie_A_B_lesion_id": 0,
+ "A_ramka_niezerowa": 0,
+ "A_przyciete": 0,
+ "lentigo_przyciete": 77,
+ "przyciecia_wg_klasy": {
+  "Brodawka łojotokowa": 0,
+  "Czerniak złośliwy": 0,
+  "Plama soczewicowata": 77,
+  "Rak kolczystokomórkowy": 0,
+  "Rak podstawnokomórkowy": 0,
+  "Znamię barwnikowe": 0
+ },
+ "przyciecia_wg_powodu": {
+  "marker": 45,
+  "ramka": 30,
+  "linijka": 2
+ },
+ "czerniak_in_situ": 135,
+ "runda_weryfikacji_2": true,
+ "podzial_A": {
+  "test": 335,
+  "train": 1575,
+  "val": 340
+ },
+ "podzial_B": {
+  "test": 75,
+  "train": 350,
+  "val": 75
+ }
+}

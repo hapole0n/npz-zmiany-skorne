@@ -1,0 +1,133 @@
+{
+ "etapy": {
+  "0": 1,
+  "1": 3,
+  "2": 5,
+  "3": 1,
+  "4": 4,
+  "5": 3
+ },
+ "N": 450,
+ "A_stan": {
+  "0": {
+   "etap": 1,
+   "dostepne_zmiany": 643,
+   "wybrane": 473,
+   "zaakceptowane": 473,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 473
+  },
+  "1": {
+   "etap": 3,
+   "dostepne_zmiany": 623,
+   "wybrane": 473,
+   "zaakceptowane": 473,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 473
+  },
+  "3": {
+   "etap": 1,
+   "dostepne_zmiany": 767,
+   "wybrane": 473,
+   "zaakceptowane": 473,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 473
+  },
+  "4": {
+   "etap": 4,
+   "dostepne_zmiany": 615,
+   "wybrane": 473,
+   "zaakceptowane": 473,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 494
+  },
+  "5": {
+   "etap": 3,
+   "dostepne_zmiany": 806,
+   "wybrane": 473,
+   "zaakceptowane": 473,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 473
+  },
+  "2": {
+   "etap": 5,
+   "dostepne_zmiany": 332,
+   "wybrane": 326,
+   "zaakceptowane": 326,
+   "do_oceny": 0,
+   "zaakceptowane_ogolem": 326
+  }
+ },
+ "A_wybrane": {
+  "0": 450,
+  "1": 450,
+  "2": 326,
+  "3": 450,
+  "4": 450,
+  "5": 450
+ },
+ "A_czerniak_podtypy": {
+  "Melanoma, NOS": 232,
+  "Melanoma in situ": 135,
+  "Melanoma Invasive": 83
+ },
+ "A_przyciecia": {
+  "0": 0,
+  "1": 0,
+  "2": 77,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "duplikaty_pHash": [
+  [
+   "ISIC_0021800.jpg",
+   "ISIC_0010533.jpg"
+  ],
+  [
+   "ISIC_0021803.jpg",
+   "ISIC_0010534.jpg"
+  ],
+  [
+   "ISIC_0023806.jpg",
+   "ISIC_0011166.jpg"
+  ],
+  [
+   "ISIC_0010089.jpg",
+   "B:ISIC_0572831"
+  ],
+  [
+   "ISIC_0023843.jpg",
+   "ISIC_0009868.jpg"
+  ],
+  [
+   "ISIC_0021473.jpg",
+   "ISIC_0010789.jpg"
+  ],
+  [
+   "ISIC_0021514.jpg",
+   "ISIC_0010992.jpg"
+  ],
+  [
+   "ISIC_0021857.jpg",
+   "ISIC_0010345.jpg"
+  ],
+  [
+   "ISIC_0023826.jpg",
+   "ISIC_0010004.jpg"
+  ],
+  [
+   "ISIC_0010111.jpg",
+   "B:ISIC_9258545"
+  ],
+  [
+   "ISIC_0010672.jpg",
+   "B:ISIC_0809957"
+  ],
+  [
+   "ISIC_6470589.jpg",
+   "ISIC_5490004.jpg"
+  ]
+ ],
+ "N_ponizej_min": false
+}
