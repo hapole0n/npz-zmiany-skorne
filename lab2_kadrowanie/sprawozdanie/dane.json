@@ -1,0 +1,466 @@
+{
+ "parametry": {
+  "DL": 512,
+  "MARGINES": 0.1,
+  "MIN_BOK": 64,
+  "MAKS_BOK": 1024,
+  "MIN_ZMIANA_PX": 40,
+  "PROG_DOTYKU": 0.04,
+  "POKRYCIE_T": 0.97,
+  "PROG_ZGODNOSCI": 0.75,
+  "PROG_KONTRASTU": 7.0,
+  "CENTRAL_FRAKCJA": 0.6,
+  "SEED": 2026
+ },
+ "tabela_klas": [
+  {
+   "wariant": "A",
+   "klasa_id": 0,
+   "klasa": "Znamię barwnikowe",
+   "wejscie": 450,
+   "pewne_auto": 427,
+   "niepewne_auto": 23,
+   "zgodnosc_med": 0.954,
+   "kontrast_med": 19.0,
+   "przyjete": 449,
+   "akc_auto": 442,
+   "akc_zmiana": 7,
+   "odrzucone": 1,
+   "tryb_Z": 386,
+   "tryb_T": 63
+  },
+  {
+   "wariant": "A",
+   "klasa_id": 1,
+   "klasa": "Brodawka łojotokowa",
+   "wejscie": 450,
+   "pewne_auto": 348,
+   "niepewne_auto": 102,
+   "zgodnosc_med": 0.921,
+   "kontrast_med": 13.5,
+   "przyjete": 414,
+   "akc_auto": 387,
+   "akc_zmiana": 27,
+   "odrzucone": 36,
+   "tryb_Z": 294,
+   "tryb_T": 120
+  },
+  {
+   "wariant": "A",
+   "klasa_id": 2,
+   "klasa": "Czerniak złośliwy",
+   "wejscie": 450,
+   "pewne_auto": 401,
+   "niepewne_auto": 49,
+   "zgodnosc_med": 0.942,
+   "kontrast_med": 18.5,
+   "przyjete": 433,
+   "akc_auto": 425,
+   "akc_zmiana": 8,
+   "odrzucone": 17,
+   "tryb_Z": 320,
+   "tryb_T": 113
+  },
+  {
+   "wariant": "A",
+   "klasa_id": 3,
+   "klasa": "Rak kolczystokomórkowy",
+   "wejscie": 450,
+   "pewne_auto": 202,
+   "niepewne_auto": 248,
+   "zgodnosc_med": 0.808,
+   "kontrast_med": 8.6,
+   "przyjete": 341,
+   "akc_auto": 306,
+   "akc_zmiana": 35,
+   "odrzucone": 109,
+   "tryb_Z": 183,
+   "tryb_T": 158
+  },
+  {
+   "wariant": "A",
+   "klasa_id": 4,
+   "klasa": "Rak podstawnokomórkowy",
+   "wejscie": 450,
+   "pewne_auto": 230,
+   "niepewne_auto": 220,
+   "zgodnosc_med": 0.817,
+   "kontrast_med": 9.2,
+   "przyjete": 362,
+   "akc_auto": 330,
+   "akc_zmiana": 32,
+   "odrzucone": 88,
+   "tryb_Z": 232,
+   "tryb_T": 130
+  },
+  {
+   "wariant": "B1",
+   "klasa_id": 0,
+   "klasa": "Znamię barwnikowe",
+   "wejscie": 100,
+   "pewne_auto": 97,
+   "niepewne_auto": 3,
+   "zgodnosc_med": 0.962,
+   "kontrast_med": 20.4,
+   "przyjete": 100,
+   "akc_auto": 100,
+   "akc_zmiana": 0,
+   "odrzucone": 0,
+   "tryb_Z": 79,
+   "tryb_T": 21
+  },
+  {
+   "wariant": "B1",
+   "klasa_id": 1,
+   "klasa": "Brodawka łojotokowa",
+   "wejscie": 100,
+   "pewne_auto": 84,
+   "niepewne_auto": 16,
+   "zgodnosc_med": 0.937,
+   "kontrast_med": 17.5,
+   "przyjete": 96,
+   "akc_auto": 90,
+   "akc_zmiana": 6,
+   "odrzucone": 4,
+   "tryb_Z": 75,
+   "tryb_T": 21
+  },
+  {
+   "wariant": "B1",
+   "klasa_id": 2,
+   "klasa": "Czerniak złośliwy",
+   "wejscie": 100,
+   "pewne_auto": 94,
+   "niepewne_auto": 6,
+   "zgodnosc_med": 0.946,
+   "kontrast_med": 22.6,
+   "przyjete": 100,
+   "akc_auto": 97,
+   "akc_zmiana": 3,
+   "odrzucone": 0,
+   "tryb_Z": 73,
+   "tryb_T": 27
+  },
+  {
+   "wariant": "B1",
+   "klasa_id": 3,
+   "klasa": "Rak kolczystokomórkowy",
+   "wejscie": 100,
+   "pewne_auto": 48,
+   "niepewne_auto": 52,
+   "zgodnosc_med": 0.8,
+   "kontrast_med": 9.2,
+   "przyjete": 87,
+   "akc_auto": 74,
+   "akc_zmiana": 13,
+   "odrzucone": 13,
+   "tryb_Z": 60,
+   "tryb_T": 27
+  },
+  {
+   "wariant": "B1",
+   "klasa_id": 4,
+   "klasa": "Rak podstawnokomórkowy",
+   "wejscie": 100,
+   "pewne_auto": 51,
+   "niepewne_auto": 49,
+   "zgodnosc_med": 0.835,
+   "kontrast_med": 9.4,
+   "przyjete": 84,
+   "akc_auto": 79,
+   "akc_zmiana": 5,
+   "odrzucone": 16,
+   "tryb_Z": 60,
+   "tryb_T": 24
+  },
+  {
+   "wariant": "B2",
+   "klasa_id": 0,
+   "klasa": "Znamię barwnikowe",
+   "wejscie": 100,
+   "pewne_auto": 95,
+   "niepewne_auto": 5,
+   "zgodnosc_med": 0.915,
+   "kontrast_med": 13.8,
+   "przyjete": 98,
+   "akc_auto": 98,
+   "akc_zmiana": 0,
+   "odrzucone": 2,
+   "tryb_Z": 97,
+   "tryb_T": 1
+  },
+  {
+   "wariant": "B2",
+   "klasa_id": 1,
+   "klasa": "Brodawka łojotokowa",
+   "wejscie": 100,
+   "pewne_auto": 77,
+   "niepewne_auto": 23,
+   "zgodnosc_med": 0.754,
+   "kontrast_med": 10.6,
+   "przyjete": 97,
+   "akc_auto": 93,
+   "akc_zmiana": 4,
+   "odrzucone": 3,
+   "tryb_Z": 94,
+   "tryb_T": 3
+  },
+  {
+   "wariant": "B2",
+   "klasa_id": 2,
+   "klasa": "Czerniak złośliwy",
+   "wejscie": 100,
+   "pewne_auto": 91,
+   "niepewne_auto": 9,
+   "zgodnosc_med": 0.887,
+   "kontrast_med": 14.0,
+   "przyjete": 100,
+   "akc_auto": 99,
+   "akc_zmiana": 1,
+   "odrzucone": 0,
+   "tryb_Z": 98,
+   "tryb_T": 2
+  },
+  {
+   "wariant": "B2",
+   "klasa_id": 3,
+   "klasa": "Rak kolczystokomórkowy",
+   "wejscie": 100,
+   "pewne_auto": 29,
+   "niepewne_auto": 71,
+   "zgodnosc_med": 0.455,
+   "kontrast_med": 5.6,
+   "przyjete": 90,
+   "akc_auto": 88,
+   "akc_zmiana": 2,
+   "odrzucone": 10,
+   "tryb_Z": 82,
+   "tryb_T": 8
+  },
+  {
+   "wariant": "B2",
+   "klasa_id": 4,
+   "klasa": "Rak podstawnokomórkowy",
+   "wejscie": 100,
+   "pewne_auto": 35,
+   "niepewne_auto": 65,
+   "zgodnosc_med": 0.639,
+   "kontrast_med": 6.0,
+   "przyjete": 87,
+   "akc_auto": 86,
+   "akc_zmiana": 1,
+   "odrzucone": 13,
+   "tryb_Z": 83,
+   "tryb_T": 4
+  },
+  {
+   "wariant": "L",
+   "klasa_id": 5,
+   "klasa": "Plama soczewicowata",
+   "wejscie": 326,
+   "pewne_auto": 209,
+   "niepewne_auto": 117,
+   "zgodnosc_med": 0.886,
+   "kontrast_med": 9.8,
+   "przyjete": 298,
+   "akc_auto": 280,
+   "akc_zmiana": 18,
+   "odrzucone": 28,
+   "tryb_Z": 197,
+   "tryb_T": 101
+  }
+ ],
+ "wejscie": 3576,
+ "pewne_auto": 2518,
+ "niepewne_auto": 1058,
+ "powody_niepewnosci": {
+  "granica o niskim kontraście": 733,
+  "metody niezgodne": 540,
+  "maska postrzępiona": 148,
+  "kwadrat tekstury mały względem zmiany": 97,
+  "mały kwadrat tekstury": 19,
+  "maska zbyt duża (zdjęcie kliniczne)": 13,
+  "zmiana bardzo mała": 2,
+  "ciemne piksele w kadrze (winieta/ramka)": 1
+ },
+ "wybor_auto_metoda": {
+  "3": 1138,
+  "4": 935,
+  "1": 851,
+  "2": 652
+ },
+ "odrzucenia_kody": {
+  "granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)": 334,
+  "zmiana zbyt mała lub słabo widoczna": 3,
+  "linijka/podziałka przy zmianie lub w kadrze": 2,
+  "pęcherzyki powietrza/żelu zasłaniają zmianę": 1
+ },
+ "arkusze": 140,
+ "przyklady_kandydaci": [
+  "A:ISIC_0030817",
+  "A:ISIC_8591122",
+  "B2:ISIC_1412212"
+ ],
+ "zbior_A": {
+  "pliki": 1999,
+  "bok_px_min": 107,
+  "bok_px_med": 480.0,
+  "bok_px_max": 1024,
+  "bok_zrodlowy_med": 480.0,
+  "zmniejszone": 525,
+  "tryb": {
+   "Z": 1415,
+   "T": 584
+  },
+  "kandydat": {
+   "3": 685,
+   "1": 514,
+   "2": 414,
+   "4": 357,
+   "C": 15,
+   "T": 14
+  },
+  "zmiana_kandydata": 109,
+  "wg_klas": {
+   "0": 449,
+   "1": 414,
+   "2": 433,
+   "3": 341,
+   "4": 362
+  }
+ },
+ "zbior_L": {
+  "pliki": 298,
+  "bok_px_min": 143,
+  "bok_px_med": 768.0,
+  "bok_px_max": 1024,
+  "bok_zrodlowy_med": 768.0,
+  "zmniejszone": 124,
+  "tryb": {
+   "Z": 197,
+   "T": 101
+  },
+  "kandydat": {
+   "3": 110,
+   "1": 85,
+   "4": 49,
+   "2": 46,
+   "C": 4,
+   "T": 4
+  },
+  "zmiana_kandydata": 18,
+  "wg_klas": {
+   "5": 298
+  }
+ },
+ "zbior_B": {
+  "pliki": 902,
+  "bok_px_min": 64,
+  "bok_px_med": 263.5,
+  "bok_px_max": 450,
+  "bok_zrodlowy_med": 263.5,
+  "zmniejszone": 0,
+  "tryb": {
+   "Z": 775,
+   "T": 127
+  },
+  "kandydat": {
+   "4": 506,
+   "3": 146,
+   "1": 140,
+   "2": 104,
+   "C": 6
+  },
+  "zmiana_kandydata": 35,
+  "wg_klas": {
+   "0": 196,
+   "1": 186,
+   "2": 200,
+   "3": 164,
+   "4": 156
+  }
+ },
+ "budowa_podsumowanie": {
+  "A_wariant_glowny_crop": {
+   "kadry": 1999,
+   "wejscie": 2250,
+   "odrzucone": 251,
+   "wg_klas": {
+    "Znamię barwnikowe": 449,
+    "Brodawka łojotokowa": 414,
+    "Czerniak złośliwy": 433,
+    "Rak kolczystokomórkowy": 341,
+    "Rak podstawnokomórkowy": 362
+   },
+   "zip_MB": 351.6
+  },
+  "A_uzupelnienie_lentigo_crop": {
+   "kadry": 298,
+   "wejscie": 326,
+   "odrzucone": 28,
+   "wg_klas": {
+    "Plama soczewicowata": 298
+   },
+   "zip_MB": 70.7
+  },
+  "B_dermatoskop_vs_klinika_crop": {
+   "kadry": 902,
+   "wejscie": 1000,
+   "odrzucone": 98,
+   "wg_klas": {
+    "Znamię barwnikowe": 196,
+    "Brodawka łojotokowa": 186,
+    "Czerniak złośliwy": 200,
+    "Rak kolczystokomórkowy": 164,
+    "Rak podstawnokomórkowy": 156
+   },
+   "zip_MB": 38.4
+  }
+ },
+ "kontrola_koncowa": {
+  "A_wariant_glowny_crop": {
+   "pliki_png": 1999,
+   "wpisy_legendy": 1999,
+   "legenda_rowna_plikom": true,
+   "png_8bit_skala_szarosci_kwadrat": true,
+   "sha256_zgodne": true,
+   "isic_unikalne": true,
+   "brak_duplikatow_tresci": true,
+   "wszystkie_wejscia_rozliczone": true,
+   "bok_min": 107,
+   "bok_max": 1024,
+   "zip_test_crc": true,
+   "zip_zgodny_z_katalogiem": true
+  },
+  "A_uzupelnienie_lentigo_crop": {
+   "pliki_png": 298,
+   "wpisy_legendy": 298,
+   "legenda_rowna_plikom": true,
+   "png_8bit_skala_szarosci_kwadrat": true,
+   "sha256_zgodne": true,
+   "isic_unikalne": true,
+   "brak_duplikatow_tresci": true,
+   "wszystkie_wejscia_rozliczone": true,
+   "bok_min": 143,
+   "bok_max": 1024,
+   "zip_test_crc": true,
+   "zip_zgodny_z_katalogiem": true
+  },
+  "B_dermatoskop_vs_klinika_crop": {
+   "pliki_png": 902,
+   "wpisy_legendy": 902,
+   "legenda_rowna_plikom": true,
+   "png_8bit_skala_szarosci_kwadrat": true,
+   "sha256_zgodne": true,
+   "isic_unikalne": true,
+   "brak_duplikatow_tresci": true,
+   "wszystkie_wejscia_rozliczone": true,
+   "bok_min": 64,
+   "bok_max": 450,
+   "pary_kompletne": true,
+   "zip_test_crc": true,
+   "zip_zgodny_z_katalogiem": true
+  },
+  "wszystko_ok": true
+ }
+}

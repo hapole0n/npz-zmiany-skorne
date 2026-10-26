@@ -11,3 +11,7 @@ Rozpoznajemy 5 typów zmian skórnych na obrazach dermoskopowych z archiwum ISIC
 5 klas: znamię barwnikowe, brodawka łojotokowa, czerniak, rak kolczystokomórkowy (SCC), rak podstawnokomórkowy (BCC) –
 po 450 obrazów. Obrazy z ISIC Archive przeszły filtry jakości i kontrolę wizualną (odrzucone m.in. czarne ramki, włosy,
 markery, linijki). Folder: `lab1_zbior_obrazow/`.
+
+## Lab 2 – kadrowanie (26.10.2026)
+Segmentacja czterema klasycznymi metodami, kwadratowy kadr (tryb Z: zmiana z marginesem, tryb T: kwadrat we wnętrzu
+zmiany), konwersja do 8 bitów. Wynik: 1999 kadrów, współrzędne w `lab2_kadrowanie/legenda.csv`.
