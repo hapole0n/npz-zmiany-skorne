@@ -1,0 +1,8 @@
+# minimalne wersje; dokładne wersje po instalacji: pip freeze > src/requirements-lock.txt
+numpy>=2.0
+opencv-python-headless>=4.10
+pillow>=10.4
+pandas>=2.2
+matplotlib>=3.9
+reportlab>=4.2
+pymupdf>=1.24
