@@ -1,0 +1,286 @@
+{
+ "status": {
+  "status": "ok",
+  "gotowe": 7,
+  "oczekiwane": 7,
+  "czas_s": 59.0,
+  "komunikaty": []
+ },
+ "raporty": [
+  {
+   "plik": "qc\\test_par\\klasa0-par\\314.par",
+   "bok_px": 500,
+   "cech": 302,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 20
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 95.29618,
+   "mean_bmp": 94.29618,
+   "roznica_mean": 1.0,
+   "naglowek": {
+    "Image File": "314.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "500 x 500",
+    "Min. lum.": "41",
+    "Max. lum.": "206",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa1-par\\338.par",
+   "bok_px": 987,
+   "cech": 306,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 24
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 171.72928,
+   "mean_bmp": 170.729277,
+   "roznica_mean": 1.000003,
+   "naglowek": {
+    "Image File": "338.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "987 x 987",
+    "Min. lum.": "39",
+    "Max. lum.": "237",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa2-par\\288.par",
+   "bok_px": 480,
+   "cech": 302,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 20
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 144.72412,
+   "mean_bmp": 143.724123,
+   "roznica_mean": 0.999997,
+   "naglowek": {
+    "Image File": "288.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "480 x 480",
+    "Min. lum.": "26",
+    "Max. lum.": "247",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa3-par\\310.par",
+   "bok_px": 402,
+   "cech": 302,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 20
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 144.2009,
+   "mean_bmp": 143.200898,
+   "roznica_mean": 1.000002,
+   "naglowek": {
+    "Image File": "310.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "402 x 402",
+    "Min. lum.": "14",
+    "Max. lum.": "201",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa4-par\\184.par",
+   "bok_px": 107,
+   "cech": 294,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 12
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 118.21434,
+   "mean_bmp": 117.214342,
+   "roznica_mean": 0.999998,
+   "naglowek": {
+    "Image File": "184.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "107 x 107",
+    "Min. lum.": "36",
+    "Max. lum.": "154",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa4-par\\251.par",
+   "bok_px": 377,
+   "cech": 302,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 20
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 134.14939,
+   "mean_bmp": 133.149392,
+   "roznica_mean": 0.999998,
+   "naglowek": {
+    "Image File": "251.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "377 x 377",
+    "Min. lum.": "9",
+    "Max. lum.": "255",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  },
+  {
+   "plik": "qc\\test_par\\klasa4-par\\358.par",
+   "bok_px": 1024,
+   "cech": 306,
+   "grupy": {
+    "pomocnicze": 23,
+    "histogram": 9,
+    "COM": 220,
+    "RLM": 20,
+    "gradient": 5,
+    "AR": 5,
+    "falkowe": 24
+   },
+   "kolumny_roi": 1,
+   "duplikaty": [],
+   "nieskonczone": [],
+   "mean_par": 128.30005,
+   "mean_bmp": 127.300046,
+   "roznica_mean": 1.000004,
+   "naglowek": {
+    "Image File": "358.bmp",
+    "ROI File": "allred.roi",
+    "Image size": "1024 x 1024",
+    "Min. lum.": "18",
+    "Max. lum.": "254",
+    "Bits/pixel": "8",
+    "Normalisation": "No",
+    "Histogram analysis": "Yes",
+    "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+    "RL matrix analysis": "Yes, Dimension = 6",
+    "Gradient analysis": "Yes, Max pixel value = 16",
+    "AR model analysis": "Yes",
+    "Wavelet analysis": "Yes"
+   },
+   "nierozpoznane": [
+    "--------------- CLASS NAMES ----------------",
+    "----------------- FEATURES -----------------"
+   ]
+  }
+ ],
+ "listy_cech_zgodne": true,
+ "czas_na_obraz_s": 8.43
+}

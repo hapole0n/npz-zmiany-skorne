@@ -1,0 +1,78 @@
+MaZda: C:\MaZda\MaZda.exe
+PID 11484
+
+Okna procesu (widoczne i ukryte):
+  0xe0770 [Tmazda] „MaZda” widoczne=True (718,273)-(1203,808) menu=True
+  0x2077c [TFFSpace] „Feature space” widoczne=False (98,98)-(751,597) menu=False
+  0x12073c [TBlock] „Block” widoczne=False (251,244)-(501,467) menu=False
+  0x10074a [TRawOptions] „Raw options” widoczne=False (114,284)-(474,535) menu=False
+  0xd06fe [TTransformation] „Transformation” widoczne=False (920,251)-(1246,507) menu=False
+  0x5076e [TForm1] „Geometryczne_test” widoczne=False (891,338)-(1186,699) menu=False
+  0x260434 [TOpZiarna] „Opcje Segmentacji Ziaren” widoczne=False (1170,336)-(1560,801) menu=False
+  0xd06f6 [TImageLoadOptions] „3D load options” widoczne=False (698,634)-(992,802) menu=False
+  0x90722 [TOptions] „3D analysis options” widoczne=False (343,120)-(773,669) menu=False
+  0x1d070c [TVoiEditor] „3D Editor” widoczne=False (65,65)-(619,749) menu=True
+  0x70766 [TFormColor] „Color conversion” widoczne=False (655,219)-(1145,522) menu=False
+  0xa0790 [TImageInfoView] „Image Info” widoczne=False (33,33)-(563,559) menu=False
+  0x6075a [TOptionsClass] „Class Name” widoczne=False (789,396)-(1188,621) menu=False
+  0x110054c [THistogram] „Histogram” widoczne=False (11,39)-(529,285) menu=False
+  0x20778 [TImageHeader] „ImageHeader” widoczne=False (449,344)-(852,603) menu=False
+  0x20776 [TRoiRemark] „Remark” widoczne=False (789,633)-(1188,733) menu=False
+  0xd1062c [TImageView] „Image View” widoczne=False (685,661)-(1118,1151) menu=True
+  0x20786 [TReport] „Report” widoczne=False (228,228)-(947,889) menu=True
+  0x1206fc [TProgress] „Progress” widoczne=False (1251,29)-(1532,147) menu=False
+  0x80788 [TApplication] „MaZda” widoczne=True (960,540)-(960,540) menu=False
+  0x6072c [ComboLBox] „” widoczne=False (0,26)-(73,29) menu=True
+  0x80760 [TPUtilWindow] „” widoczne=False (0,0)-(0,0) menu=False
+  0xa0762 [MSCTFIME UI] „MSCTFIME UI” widoczne=False (0,0)-(0,0) menu=False
+  0x130792 [IME] „Default IME” widoczne=False (0,0)-(0,0) menu=False
+
+Menu głównego okna (poziom, tekst, id):
+  '&File' id=-1
+    '&Load image...\tCtrl+L' id=2
+    'Raw options...' id=3
+    'Color conversion...' id=4
+    '&Save as...\tCtrl+S' id=5
+    '' id=6
+    'Load ROI ...' id=7
+    'Save ROI ...' id=8
+    '' id=9
+    'Run macro...' id=10
+    '' id=11
+    'Exit\tAlt+F4' id=12
+  '&Edit' id=-1
+    '&Undo\tAlt+BkSp' id=14
+    '&Redo\tShift+Alt+BkSp' id=15
+    '' id=16
+    'Reset ROI' id=17
+    'Clear ROI' id=18
+  '&View' id=-1
+    '3D Editor\tCtrl+3' id=20
+    'Histogram\tCtrl+H' id=21
+    'Report\tCtrl+R' id=22
+    'Image View\tCtrl+I' id=23
+    'Image Info\tCtrl+F' id=24
+    '' id=25
+    '&Zoom' id=-1
+      '1:4' id=27
+      '1:2' id=28
+      '' id=29
+      '1:1' id=30
+      '' id=31
+      '2:1' id=32
+      '4:1' id=33
+      '8:1' id=34
+      '16:1' id=35
+  '&Analysis' id=-1
+    'Run\tCtrl+A' id=37
+    'Options...\tCtrl+O' id=38
+    '' id=39
+    'Load options...' id=40
+    'Save options...' id=41
+  '&Tools' id=-1
+    'Color analysis' id=75
+    'Report2notepad' id=76
+  '&Help' id=-1
+    '&Contents\tF1' id=61
+    '' id=62
+    '&About...\tCtrl+F1' id=63
