@@ -1,0 +1,37 @@
+{
+ "A_wariant_glowny_crop": {
+  "kadry": 1999,
+  "wejscie": 2250,
+  "odrzucone": 251,
+  "wg_klas": {
+   "Znamię barwnikowe": 449,
+   "Brodawka łojotokowa": 414,
+   "Czerniak złośliwy": 433,
+   "Rak kolczystokomórkowy": 341,
+   "Rak podstawnokomórkowy": 362
+  },
+  "zip_MB": 351.6
+ },
+ "A_uzupelnienie_lentigo_crop": {
+  "kadry": 298,
+  "wejscie": 326,
+  "odrzucone": 28,
+  "wg_klas": {
+   "Plama soczewicowata": 298
+  },
+  "zip_MB": 70.7
+ },
+ "B_dermatoskop_vs_klinika_crop": {
+  "kadry": 902,
+  "wejscie": 1000,
+  "odrzucone": 98,
+  "wg_klas": {
+   "Znamię barwnikowe": 196,
+   "Brodawka łojotokowa": 186,
+   "Czerniak złośliwy": 200,
+   "Rak kolczystokomórkowy": 164,
+   "Rak podstawnokomórkowy": 156
+  },
+  "zip_MB": 38.4
+ }
+}
