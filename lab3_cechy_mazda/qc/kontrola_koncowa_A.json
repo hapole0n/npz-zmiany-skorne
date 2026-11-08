@@ -1,0 +1,20 @@
+{
+ "bmp_poprawne": 1999,
+ "bmp_sha256_zgodne": 1999,
+ "pliki_obce": [],
+ "kontrola_par_ok": true,
+ "data_full_istnieje": true,
+ "porownanie_zgodne": true,
+ "legenda_wierszy": {
+  "wiersze": 1999,
+  "dopasowane": 1999
+ },
+ "zip_test_crc": true,
+ "zip_pliki": 4003,
+ "zip_MB": 505.4,
+ "zbior": "A",
+ "obrazy": 1999,
+ "bledy": [],
+ "wszystko_ok": true,
+ "czas": "2026-11-08 22:59:19"
+}

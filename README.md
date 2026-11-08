@@ -15,3 +15,7 @@ markery, linijki). Folder: `lab1_zbior_obrazow/`.
 ## Lab 2 – kadrowanie (26.10.2026)
 Segmentacja czterema klasycznymi metodami, kwadratowy kadr (tryb Z: zmiana z marginesem, tryb T: kwadrat we wnętrzu
 zmiany), konwersja do 8 bitów. Wynik: 1999 kadrów, współrzędne w `lab2_kadrowanie/legenda.csv`.
+
+## Lab 3 – cechy tekstury (08.11.2026)
+Kadry w BMP; MaZda 4.6 liczy 283 cechy tekstury na obraz (histogram, gradient, macierze współwystąpień, długości serii,
+falki). Raporty połączone w `lab3_cechy_mazda/dane/data_full.csv` (1999 wierszy).
