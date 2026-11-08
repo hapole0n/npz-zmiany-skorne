@@ -1,0 +1,473 @@
+{
+ "zbior": "A",
+ "katalog": "zbiory\\A_mazda",
+ "klasy": [
+  {
+   "klasa": 0,
+   "katalog_bmp": "klasa0",
+   "katalog_par": "klasa0-par",
+   "nazwa_pl": "Znamię barwnikowe",
+   "nazwa_en": "melanocytic nevus",
+   "liczba": 449,
+   "bok_min": 144,
+   "bok_mediana": 500.0,
+   "bok_max": 1024,
+   "MB_bmp": 209.8
+  },
+  {
+   "klasa": 1,
+   "katalog_bmp": "klasa1",
+   "katalog_par": "klasa1-par",
+   "nazwa_pl": "Brodawka łojotokowa",
+   "nazwa_en": "seborrheic keratosis",
+   "liczba": 414,
+   "bok_min": 139,
+   "bok_mediana": 985.5,
+   "bok_max": 1024,
+   "MB_bmp": 286.7
+  },
+  {
+   "klasa": 2,
+   "katalog_bmp": "klasa2",
+   "katalog_par": "klasa2-par",
+   "nazwa_pl": "Czerniak złośliwy",
+   "nazwa_en": "malignant melanoma",
+   "liczba": 433,
+   "bok_min": 150,
+   "bok_mediana": 480.0,
+   "bok_max": 1024,
+   "MB_bmp": 199.0
+  },
+  {
+   "klasa": 3,
+   "katalog_bmp": "klasa3",
+   "katalog_par": "klasa3-par",
+   "nazwa_pl": "Rak kolczystokomórkowy",
+   "nazwa_en": "squamous cell carcinoma",
+   "liczba": 341,
+   "bok_min": 118,
+   "bok_mediana": 402.0,
+   "bok_max": 1024,
+   "MB_bmp": 110.1
+  },
+  {
+   "klasa": 4,
+   "katalog_bmp": "klasa4",
+   "katalog_par": "klasa4-par",
+   "nazwa_pl": "Rak podstawnokomórkowy",
+   "nazwa_en": "basal cell carcinoma",
+   "liczba": 362,
+   "bok_min": 107,
+   "bok_mediana": 377.0,
+   "bok_max": 1024,
+   "MB_bmp": 101.6
+  }
+ ],
+ "obrazy": 1999,
+ "MB_bmp": 907.2,
+ "bok": {
+  "min": 107,
+  "mediana": 480.0,
+  "max": 1024
+ },
+ "cechy": {
+  "wszystkie": 306,
+  "tekstury": 283,
+  "wg_grup": {
+   "COM": 220,
+   "falkowe": 24,
+   "pomocnicze": 23,
+   "RLM": 20,
+   "histogram": 9,
+   "gradient": 5,
+   "AR": 5
+  },
+  "pomocnicze": [
+   "_Area",
+   "_Area_S(1,0)",
+   "_Area_S(0,1)",
+   "_Area_S(1,1)",
+   "_Area_S(1,-1)",
+   "_Area_S(2,0)",
+   "_Area_S(0,2)",
+   "_Area_S(2,2)",
+   "_Area_S(2,-2)",
+   "_Area_S(3,0)",
+   "_Area_S(0,3)",
+   "_Area_S(3,3)",
+   "_Area_S(3,-3)",
+   "_Area_S(4,0)",
+   "_Area_S(0,4)",
+   "_Area_S(4,4)",
+   "_Area_S(4,-4)",
+   "_Area_S(5,0)",
+   "_Area_S(0,5)",
+   "_Area_S(5,5)",
+   "_Area_S(5,-5)",
+   "_AreaGr",
+   "_AreaARM"
+  ],
+  "niestale_skonczone": 271
+ },
+ "naglowek_par": {
+  "Image File": "1.bmp",
+  "ROI File": "allred.roi",
+  "Image size": "1024 x 1024",
+  "Min. lum.": "29",
+  "Max. lum.": "217",
+  "Bits/pixel": "8",
+  "Normalisation": "No",
+  "Histogram analysis": "Yes",
+  "CO matrix analysis": "Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5",
+  "RL matrix analysis": "Yes, Dimension = 6",
+  "Gradient analysis": "Yes, Max pixel value = 16",
+  "AR model analysis": "Yes",
+  "Wavelet analysis": "Yes"
+ },
+ "mazda": {
+  "partie": 9,
+  "czas_s": 7679.7,
+  "s_na_obraz": 3.6921634615384615,
+  "test": 8.43,
+  "opcje_z_pliku": false
+ },
+ "kontrola_par": {
+  "zbior": "A",
+  "raporty_oczekiwane": 1999,
+  "raporty_ok": 1999,
+  "problemy": {},
+  "liczba_cech": 306,
+  "przesuniecie_sredniej": 1.0,
+  "histogram_dostepny": true,
+  "naglowek_z_nazwa_obrazu": 1999,
+  "roi_caly_kadr": 1999,
+  "skale_falkowe": {
+   "3": 6,
+   "4": 237,
+   "5": 793,
+   "6": 963
+  },
+  "obce_pliki_par": [],
+  "liczba_obcych": 0,
+  "wg_klas": {
+   "0": 449,
+   "1": 414,
+   "2": 433,
+   "3": 341,
+   "4": 362
+  },
+  "wszystko_ok": true,
+  "czas": "2026-11-08 22:50:30"
+ },
+ "porownanie": {
+  "plik": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+  "separator": ";",
+  "dziesietny": ".",
+  "kodowanie": "utf-8-sig",
+  "uklad": "wiersze = obrazy",
+  "wiersze_data_full": 1999,
+  "obrazy_kontrolne": 1999,
+  "kolumny_data_full": 307,
+  "kolumny_liczbowe": 307,
+  "cechy_kontrolne": 306,
+  "mapowanie_kolumn": "po nazwach cech",
+  "cechy_zmapowane": 306,
+  "cechy_bez_kolumny_w_data_full": [],
+  "kolumny_data_full_bez_cechy": [
+   "F"
+  ],
+  "wiersze_dopasowane": 1999,
+  "wiersze_niedopasowane": 0,
+  "wiersze_niejednoznaczne": 0,
+  "obrazy_powtorzone": 0,
+  "obrazy_bez_wiersza": 0,
+  "przyklady_bez_wiersza": [],
+  "wartosci_poza_zaokragleniem": 0,
+  "max_roznica_wzgl_do_zakresu": 4.76837158203125e-06,
+  "pola_puste_zgodnie": 5140,
+  "kolumna_etykiety_klasy": "F",
+  "kolumna_numeru_obrazu": null,
+  "kolejnosc_wierszy": "klasami, w klasie rosnąco wg numeru (1, 2, 3, …)",
+  "zgodne": true
+ },
+ "data_full": {
+  "istnieje": true,
+  "MB": 4.84
+ },
+ "fisher_top": [
+  {
+   "cecha": "S(5,-5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.22011257959047736,
+   "rho_bok": 0.526789177660343,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.21541515131968014,
+   "rho_bok": 0.5272908768096837,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,-4)Correlat",
+   "grupa": "COM",
+   "fisher": 0.20632413412465342,
+   "rho_bok": 0.5175842946609699,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,0)Correlat",
+   "grupa": "COM",
+   "fisher": 0.20446687189921695,
+   "rho_bok": 0.5089786626214264,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,4)Correlat",
+   "grupa": "COM",
+   "fisher": 0.2031055913914209,
+   "rho_bok": 0.5184946954205998,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,0)Correlat",
+   "grupa": "COM",
+   "fisher": 0.190304438508877,
+   "rho_bok": 0.5069608803160968,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(3,-3)Correlat",
+   "grupa": "COM",
+   "fisher": 0.18988316805114058,
+   "rho_bok": 0.5111779541044682,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(3,3)Correlat",
+   "grupa": "COM",
+   "fisher": 0.1881251690187762,
+   "rho_bok": 0.5128263063694805,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(0,5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.18700365750907266,
+   "rho_bok": 0.522931283572921,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,-5)SumEntrp",
+   "grupa": "COM",
+   "fisher": 0.17727355882998155,
+   "rho_bok": 0.15240673293929002,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,5)SumEntrp",
+   "grupa": "COM",
+   "fisher": 0.17657816395287293,
+   "rho_bok": 0.1519613358281606,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,-5)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.17638579610555066,
+   "rho_bok": 0.1865217121728287,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,0)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.1761810856099271,
+   "rho_bok": 0.1796380330711897,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,5)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.17610623292495983,
+   "rho_bok": 0.18615878877719272,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,-4)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.17575673928582666,
+   "rho_bok": 0.1833826454491413,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,0)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.1755866573734002,
+   "rho_bok": 0.1775816545499011,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,4)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.1755515026619344,
+   "rho_bok": 0.18299249822177083,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,-4)SumEntrp",
+   "grupa": "COM",
+   "fisher": 0.17511736276342063,
+   "rho_bok": 0.14816732384907613,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(3,-3)SumVarnc",
+   "grupa": "COM",
+   "fisher": 0.17507947304634253,
+   "rho_bok": 0.17995186377572794,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(0,4)Correlat",
+   "grupa": "COM",
+   "fisher": 0.17495491417245088,
+   "rho_bok": 0.5190324314296902,
+   "zalezna_od_rozmiaru": false
+  }
+ ],
+ "fisher_top_niezalezne": [
+  {
+   "cecha": "S(5,-5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.22011257959047736,
+   "rho_bok": 0.526789177660343,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.21541515131968014,
+   "rho_bok": 0.5272908768096837,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,-4)Correlat",
+   "grupa": "COM",
+   "fisher": 0.20632413412465342,
+   "rho_bok": 0.5175842946609699,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,0)Correlat",
+   "grupa": "COM",
+   "fisher": 0.20446687189921695,
+   "rho_bok": 0.5089786626214264,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,4)Correlat",
+   "grupa": "COM",
+   "fisher": 0.2031055913914209,
+   "rho_bok": 0.5184946954205998,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(4,0)Correlat",
+   "grupa": "COM",
+   "fisher": 0.190304438508877,
+   "rho_bok": 0.5069608803160968,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(3,-3)Correlat",
+   "grupa": "COM",
+   "fisher": 0.18988316805114058,
+   "rho_bok": 0.5111779541044682,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(3,3)Correlat",
+   "grupa": "COM",
+   "fisher": 0.1881251690187762,
+   "rho_bok": 0.5128263063694805,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(0,5)Correlat",
+   "grupa": "COM",
+   "fisher": 0.18700365750907266,
+   "rho_bok": 0.522931283572921,
+   "zalezna_od_rozmiaru": false
+  },
+  {
+   "cecha": "S(5,-5)SumEntrp",
+   "grupa": "COM",
+   "fisher": 0.17727355882998155,
+   "rho_bok": 0.15240673293929002,
+   "zalezna_od_rozmiaru": false
+  }
+ ],
+ "rozmiar": {
+  "prog": 0.7,
+  "zalezne": 8,
+  "zalezne_wg_grup": {
+   "RLM": 8
+  },
+  "zalezne_w_top20": 0,
+  "mediana_rho_wg_grup": {
+   "AR": 0.261,
+   "COM": 0.209,
+   "RLM": 0.449,
+   "falkowe": 0.464,
+   "gradient": 0.428,
+   "histogram": 0.13
+  }
+ },
+ "korelacje_top20_frakcja_par_rho_ge_0_9": 0.47368421052631576,
+ "pca_wariancja": [
+  0.4613380604741001,
+  0.22207588012785112,
+  0.10152430359701686,
+  0.07405958036001661,
+  0.03575033433469365,
+  0.028932105731561006,
+  0.015274088646247788,
+  0.010260523879274017,
+  0.008786195939887288,
+  0.007105929562355593
+ ],
+ "rozklady_cechy": [
+  "S(5,-5)Correlat",
+  "S(5,-5)SumEntrp",
+  "Perc.10%",
+  "Kurtosis"
+ ],
+ "przyklady_bmp": [
+  "klasa0/171.bmp",
+  "klasa0/173.bmp",
+  "klasa0/176.bmp",
+  "klasa0/286.bmp",
+  "klasa0/387.bmp",
+  "klasa1/26.bmp",
+  "klasa1/29.bmp",
+  "klasa1/111.bmp",
+  "klasa1/187.bmp",
+  "klasa1/222.bmp",
+  "klasa2/210.bmp",
+  "klasa2/299.bmp",
+  "klasa2/336.bmp",
+  "klasa2/367.bmp",
+  "klasa2/417.bmp",
+  "klasa3/29.bmp",
+  "klasa3/43.bmp",
+  "klasa3/103.bmp",
+  "klasa3/275.bmp",
+  "klasa3/325.bmp",
+  "klasa4/50.bmp",
+  "klasa4/64.bmp",
+  "klasa4/95.bmp",
+  "klasa4/236.bmp",
+  "klasa4/355.bmp"
+ ]
+}

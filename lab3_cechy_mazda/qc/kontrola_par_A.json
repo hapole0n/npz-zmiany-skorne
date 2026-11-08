@@ -1,0 +1,28 @@
+{
+ "zbior": "A",
+ "raporty_oczekiwane": 1999,
+ "raporty_ok": 1999,
+ "problemy": {},
+ "liczba_cech": 306,
+ "przesuniecie_sredniej": 1.0,
+ "histogram_dostepny": true,
+ "naglowek_z_nazwa_obrazu": 1999,
+ "roi_caly_kadr": 1999,
+ "skale_falkowe": {
+  "3": 6,
+  "4": 237,
+  "5": 793,
+  "6": 963
+ },
+ "obce_pliki_par": [],
+ "liczba_obcych": 0,
+ "wg_klas": {
+  "0": 449,
+  "1": 414,
+  "2": 433,
+  "3": 341,
+  "4": 362
+ },
+ "wszystko_ok": true,
+ "czas": "2026-11-08 22:50:30"
+}

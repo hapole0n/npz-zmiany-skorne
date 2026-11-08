@@ -1,0 +1,31 @@
+{
+ "plik": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+ "separator": ";",
+ "dziesietny": ".",
+ "kodowanie": "utf-8-sig",
+ "uklad": "wiersze = obrazy",
+ "wiersze_data_full": 1999,
+ "obrazy_kontrolne": 1999,
+ "kolumny_data_full": 307,
+ "kolumny_liczbowe": 307,
+ "cechy_kontrolne": 306,
+ "mapowanie_kolumn": "po nazwach cech",
+ "cechy_zmapowane": 306,
+ "cechy_bez_kolumny_w_data_full": [],
+ "kolumny_data_full_bez_cechy": [
+  "F"
+ ],
+ "wiersze_dopasowane": 1999,
+ "wiersze_niedopasowane": 0,
+ "wiersze_niejednoznaczne": 0,
+ "obrazy_powtorzone": 0,
+ "obrazy_bez_wiersza": 0,
+ "przyklady_bez_wiersza": [],
+ "wartosci_poza_zaokragleniem": 0,
+ "max_roznica_wzgl_do_zakresu": 4.76837158203125e-06,
+ "pola_puste_zgodnie": 5140,
+ "kolumna_etykiety_klasy": "F",
+ "kolumna_numeru_obrazu": null,
+ "kolejnosc_wierszy": "klasami, w klasie rosnąco wg numeru (1, 2, 3, …)",
+ "zgodne": true
+}
