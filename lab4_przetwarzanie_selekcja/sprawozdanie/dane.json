@@ -1,0 +1,1658 @@
+{
+ "dane": {
+  "N": 1999,
+  "cechy_lab3": 306,
+  "cechy": 271,
+  "grupy": {
+   "COM": 220,
+   "RLM": 20,
+   "falkowe": 12,
+   "histogram": 9,
+   "gradient": 5,
+   "AR": 5
+  },
+  "usuniete": 35,
+  "usuniete_wg_powodu": {
+   "pomocnicza MaZda": 23,
+   "braki wartości": 12
+  },
+  "klasy": {
+   "0": 449,
+   "1": 414,
+   "2": 433,
+   "3": 341,
+   "4": 362
+  }
+ },
+ "podzial": {
+  "licznosci": {
+   "N": 1999,
+   "train": 1399,
+   "test": 600,
+   "train_oczekiwane": 1399,
+   "test_oczekiwane": 600,
+   "udzial_test": 0.3002
+  },
+  "klasy": {
+   "0": {
+    "wszystkie": 449,
+    "train": 303,
+    "test": 146
+   },
+   "1": {
+    "wszystkie": 414,
+    "train": 297,
+    "test": 117
+   },
+   "2": {
+    "wszystkie": 433,
+    "train": 307,
+    "test": 126
+   },
+   "3": {
+    "wszystkie": 341,
+    "train": 232,
+    "test": 109
+   },
+   "4": {
+    "wszystkie": 362,
+    "train": 260,
+    "test": 102
+   }
+  },
+  "stratyfikacja": false,
+  "mapowanie": "odtworzenie train_test_split(test_size=0.3, random_state=100, bez stratyfikacji)",
+  "pacjenci": {
+   "zdjecia_z_id_pacjenta": 624,
+   "pacjenci_train": 411,
+   "pacjenci_test": 164,
+   "pacjenci_wspolni": 30,
+   "zdjecia_test_pacjenta_z_train": 32,
+   "zdjecia_train_pacjenta_z_test": 36
+  },
+  "statystyki": {
+   "train_max_abs_srednia": 1.026418870514114e-07,
+   "train_max_abs_odch_minus_1": 5.430441595288826e-07,
+   "test_srednie_min": -0.07222810482499999,
+   "test_srednie_max": 0.040157490516666665,
+   "test_odch_min": 0.8421147249582843,
+   "test_odch_max": 1.1558315159468633,
+   "train_min": -21.4099,
+   "train_max": 22.8665,
+   "test_min": -6.58839,
+   "test_max": 14.1842
+  },
+  "parametry": [
+   {
+    "plik": "MEANS.csv",
+    "etykieta": "MEANS",
+    "typ_wg_nazwy": "mean",
+    "zgodny_z": [
+     "mean"
+    ],
+    "tolerancja": {
+     "mean": 1e-12
+    }
+   },
+   {
+    "plik": "VARIANCES.csv",
+    "etykieta": "VARIANCES",
+    "typ_wg_nazwy": "var",
+    "zgodny_z": [
+     "var"
+    ],
+    "tolerancja": {
+     "var": 1e-12
+    }
+   }
+  ],
+  "tolerancja": {
+   "train": 0.0001,
+   "test": 0.0001
+  },
+  "przeciek": {
+   "train_zgodny_ze_skalerem_train": 0.0001,
+   "test_zgodny_ze_skalerem_train": 0.0001,
+   "train_zgodny_ze_skalerem_calosci": null,
+   "test_zgodny_ze_skalerem_calosci": null,
+   "test_zgodny_ze_skalerem_test": null
+  }
+ },
+ "usuwanie_cech": {
+  "cechy_przed": 271,
+  "cechy_po": 22,
+  "usuniete": 249,
+  "stale": [],
+  "prawie_stale": [],
+  "duplikaty": [],
+  "skorelowane_liczba": 249,
+  "prog_korelacji": 0.9,
+  "odtworzone_identycznie": true,
+  "pozostale": [
+   "Mean",
+   "Variance",
+   "Skewness",
+   "Kurtosis",
+   "Perc.01%",
+   "S(1,0)AngScMom",
+   "S(1,0)Contrast",
+   "S(1,0)Correlat",
+   "S(1,0)InvDfMom",
+   "S(1,0)SumEntrp",
+   "S(0,1)Contrast",
+   "S(0,1)Correlat",
+   "Horzl_RLNonUni",
+   "Horzl_GLevNonU",
+   "Horzl_LngREmph",
+   "GrSkewness",
+   "GrKurtosis",
+   "Teta1",
+   "Teta2",
+   "Teta3",
+   "Teta4",
+   "WavEnLH_s-2"
+  ],
+  "grupy_przed": {
+   "COM": 220,
+   "RLM": 20,
+   "falkowe": 12,
+   "histogram": 9,
+   "gradient": 5,
+   "AR": 5
+  },
+  "grupy_po": {
+   "COM": 7,
+   "histogram": 5,
+   "AR": 4,
+   "RLM": 3,
+   "gradient": 2,
+   "falkowe": 1
+  }
+ },
+ "standaryzacja": {
+  "log10_sd_min": -2.0605371674844064,
+  "log10_sd_max": 4.922518963549177,
+  "sd_min": 0.008698869838245341,
+  "sd_max": 83660.21253453827,
+  "cecha_przyklad": "Variance",
+  "przyklad_train_srednia": 1.026418870514114e-07,
+  "przyklad_test_srednia": -0.03144377336666666,
+  "przyklad_test_sd": 0.9764333644534544
+ },
+ "korelacje_wejscia_selekcji": {
+  "max_abs_r": 0.8976209718241159,
+  "srednia_abs_r": 0.22223356544335615,
+  "pary_powyzej_0_7": 11
+ },
+ "pliki_przetwarzania": [
+  {
+   "plik": "DATA_TEST.csv",
+   "metoda": null,
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_TRAIN.csv",
+   "metoda": null,
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "MEANS.csv",
+   "metoda": null,
+   "rola": null,
+   "wiersze": 271,
+   "kolumny": 1,
+   "kB": 5.2,
+   "separator": ","
+  },
+  {
+   "plik": "VARIANCES.csv",
+   "metoda": null,
+   "rola": null,
+   "wiersze": 271,
+   "kolumny": 1,
+   "kB": 5.5,
+   "separator": ","
+  }
+ ],
+ "pliki_selekcji": [
+  {
+   "plik": "DATA_ANOVA_TEST.csv",
+   "metoda": "anova",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_ANOVA_TRAIN.csv",
+   "metoda": "anova",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_FISHER_TEST.csv",
+   "metoda": "fisher",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_FISHER_TRAIN.csv",
+   "metoda": "fisher",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RELIEF_TEST.csv",
+   "metoda": "relief",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RELIEF_TRAIN.csv",
+   "metoda": "relief",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RFE_TEST.csv",
+   "metoda": "rfe",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RFE_TRAIN.csv",
+   "metoda": "rfe",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_SBS_TEST.csv",
+   "metoda": "sbs",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_SBS_TRAIN.csv",
+   "metoda": "sbs",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_SFS_TEST.csv",
+   "metoda": "sfs",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_SFS_TRAIN.csv",
+   "metoda": "sfs",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "RANKING_CECH_RFE.csv",
+   "metoda": "rfe",
+   "rola": "ranking",
+   "wiersze": 0,
+   "kolumny": 22,
+   "kB": 0.2,
+   "separator": ";"
+  },
+  {
+   "plik": "RANKING_CECH_SBS.csv",
+   "metoda": "sbs",
+   "rola": "ranking",
+   "wiersze": 0,
+   "kolumny": 22,
+   "kB": 0.2,
+   "separator": ";"
+  },
+  {
+   "plik": "RANKING_CECH_SFS.csv",
+   "metoda": "sfs",
+   "rola": "ranking",
+   "wiersze": 0,
+   "kolumny": 22,
+   "kB": 0.2,
+   "separator": ";"
+  }
+ ],
+ "pliki_poprawione": [
+  {
+   "plik": "DATA_FISHER_TEST.csv",
+   "metoda": "fisher",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_FISHER_TRAIN.csv",
+   "metoda": "fisher",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RELIEF_TEST.csv",
+   "metoda": "relief",
+   "rola": "test",
+   "wiersze": 600,
+   "kolumny": 23,
+   "kB": 122.7,
+   "separator": ";"
+  },
+  {
+   "plik": "DATA_RELIEF_TRAIN.csv",
+   "metoda": "relief",
+   "rola": "train",
+   "wiersze": 1399,
+   "kolumny": 23,
+   "kB": 286.0,
+   "separator": ";"
+  }
+ ],
+ "redukcja": null,
+ "szacunek": {
+  "warianty": [
+   {
+    "wariant": "pełny zbiór cech",
+    "prog": null,
+    "cechy": 22,
+    "sfs_h_1_rdzen": 0.02,
+    "sfs_h": 0.02,
+    "sbs_h_1_rdzen": 0.02,
+    "sbs_h": 0.02,
+    "rfe_h_1_rdzen": 0.0,
+    "rfe_h": 0.0,
+    "razem_h": 0.04
+   },
+   {
+    "wariant": "bez cech nadmiarowych |r| ≥ 0.99",
+    "prog": 0.99,
+    "cechy": 22,
+    "sfs_h_1_rdzen": 0.02,
+    "sfs_h": 0.02,
+    "sbs_h_1_rdzen": 0.02,
+    "sbs_h": 0.02,
+    "rfe_h_1_rdzen": 0.0,
+    "rfe_h": 0.0,
+    "razem_h": 0.04
+   },
+   {
+    "wariant": "bez cech nadmiarowych |r| ≥ 0.98",
+    "prog": 0.98,
+    "cechy": 22,
+    "sfs_h_1_rdzen": 0.02,
+    "sfs_h": 0.02,
+    "sbs_h_1_rdzen": 0.02,
+    "sbs_h": 0.02,
+    "rfe_h_1_rdzen": 0.0,
+    "rfe_h": 0.0,
+    "razem_h": 0.04
+   },
+   {
+    "wariant": "bez cech nadmiarowych |r| ≥ 0.95",
+    "prog": 0.95,
+    "cechy": 22,
+    "sfs_h_1_rdzen": 0.02,
+    "sfs_h": 0.02,
+    "sbs_h_1_rdzen": 0.02,
+    "sbs_h": 0.02,
+    "rfe_h_1_rdzen": 0.0,
+    "rfe_h": 0.0,
+    "razem_h": 0.04
+   }
+  ],
+  "zalecenie": {
+   "wariant": "pełny zbiór cech",
+   "prog": null,
+   "cechy": 22,
+   "razem_h": 0.04
+  },
+  "rdzenie": 8,
+  "metody": {
+   "sfs": {
+    "estymator": "KNeighborsClassifier(n_neighbors=5)",
+    "cv": 0,
+    "scoring": "accuracy",
+    "k_features": "petla 1..d",
+    "floating": false,
+    "n_jobs": null,
+    "petla_po_k": true,
+    "przyspieszenie": 1.0
+   },
+   "sbs": {
+    "estymator": "KNeighborsClassifier(n_neighbors=5)",
+    "cv": 0,
+    "scoring": "accuracy",
+    "k_features": "petla 1..d",
+    "floating": false,
+    "n_jobs": null,
+    "petla_po_k": true,
+    "przyspieszenie": 1.0
+   },
+   "rfe": {
+    "estymator": "LogisticRegression()",
+    "n_features_to_select": "petla 1..d",
+    "step": 1,
+    "petla_po_k": true,
+    "przyspieszenie": 1.0
+   }
+  }
+ },
+ "czasy": [
+  {
+   "etykieta": "1_przetwarzanie",
+   "skrypt": "przetwarzanieWstepne.py",
+   "start": "2026-11-12 01:22:18",
+   "czas_s": 6.0,
+   "czas_min": 0.1,
+   "kod": 0
+  },
+  {
+   "etykieta": "2_filtry",
+   "skrypt": "selekcja_Filter.py",
+   "start": "2026-11-12 01:22:46",
+   "czas_s": 4.0,
+   "czas_min": 0.07,
+   "kod": 0
+  },
+  {
+   "etykieta": "3_wrapper",
+   "skrypt": "selekcja_Wrapper.py",
+   "start": "2026-11-12 01:35:41",
+   "czas_s": 140.0,
+   "czas_min": 2.33,
+   "kod": 0
+  },
+  {
+   "etykieta": "4_sortowanie",
+   "skrypt": "sortowanie_Wrapper.py",
+   "start": "2026-11-12 01:38:04",
+   "czas_s": 2.0,
+   "czas_min": 0.03,
+   "kod": 0
+  },
+  {
+   "etykieta": "5_filtry_poprawione",
+   "skrypt": "selekcja_Filter_poprawiony.py",
+   "start": "2026-11-12 01:38:14",
+   "czas_s": 6.0,
+   "czas_min": 0.1,
+   "kod": 0
+  }
+ ],
+ "selekcja": {
+  "cechy": 22,
+  "cechy_lista": [
+   "Mean",
+   "Variance",
+   "Skewness",
+   "Kurtosis",
+   "Perc.01%",
+   "S(1,0)AngScMom",
+   "S(1,0)Contrast",
+   "S(1,0)Correlat",
+   "S(1,0)InvDfMom",
+   "S(1,0)SumEntrp",
+   "S(0,1)Contrast",
+   "S(0,1)Correlat",
+   "Horzl_RLNonUni",
+   "Horzl_GLevNonU",
+   "Horzl_LngREmph",
+   "GrSkewness",
+   "GrKurtosis",
+   "Teta1",
+   "Teta2",
+   "Teta3",
+   "Teta4",
+   "WavEnLH_s-2"
+  ],
+  "metody": [
+   "fisher",
+   "anova",
+   "relief",
+   "sfs",
+   "sbs",
+   "rfe",
+   "fisher_popr",
+   "relief_popr"
+  ],
+  "top": 10,
+  "konsensus_k": 5,
+  "top10": {
+   "fisher": [
+    "Teta1",
+    "Mean",
+    "S(0,1)Correlat",
+    "S(1,0)Correlat",
+    "Skewness",
+    "S(1,0)InvDfMom",
+    "Teta4",
+    "Kurtosis",
+    "Horzl_GLevNonU",
+    "Variance"
+   ],
+   "anova": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2"
+   ],
+   "relief": [
+    "Mean",
+    "GrKurtosis",
+    "GrSkewness",
+    "Horzl_GLevNonU",
+    "Skewness",
+    "Variance",
+    "S(1,0)AngScMom",
+    "Perc.01%",
+    "Teta1",
+    "Kurtosis"
+   ],
+   "sfs": [
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "S(1,0)AngScMom",
+    "S(0,1)Contrast",
+    "S(1,0)Contrast",
+    "Teta1",
+    "Horzl_LngREmph",
+    "S(0,1)Correlat",
+    "GrKurtosis",
+    "Horzl_GLevNonU"
+   ],
+   "sbs": [
+    "Horzl_GLevNonU",
+    "S(1,0)SumEntrp",
+    "WavEnLH_s-2",
+    "Teta1",
+    "Teta4",
+    "Mean",
+    "GrSkewness",
+    "Skewness",
+    "Kurtosis",
+    "Horzl_RLNonUni"
+   ],
+   "rfe": [
+    "S(1,0)Correlat",
+    "GrSkewness",
+    "GrKurtosis",
+    "WavEnLH_s-2",
+    "S(1,0)SumEntrp",
+    "S(0,1)Contrast",
+    "Perc.01%",
+    "Mean",
+    "Skewness",
+    "S(1,0)InvDfMom"
+   ],
+   "fisher_popr": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2"
+   ],
+   "relief_popr": [
+    "Mean",
+    "Skewness",
+    "Teta4",
+    "Teta1",
+    "Teta3",
+    "Teta2",
+    "Perc.01%",
+    "GrSkewness",
+    "Horzl_GLevNonU",
+    "Variance"
+   ]
+  },
+  "spearman": {
+   "fisher": {
+    "fisher": 1.0,
+    "anova": -0.0401,
+    "relief": 0.0119,
+    "sfs": -0.0875,
+    "sbs": 0.1338,
+    "rfe": -0.1022,
+    "fisher_popr": -0.0401,
+    "relief_popr": 0.3111
+   },
+   "anova": {
+    "fisher": -0.0401,
+    "anova": 1.0,
+    "relief": -0.0435,
+    "sfs": -0.0254,
+    "sbs": -0.1462,
+    "rfe": 0.0028,
+    "fisher_popr": 1.0,
+    "relief_popr": -0.039
+   },
+   "relief": {
+    "fisher": 0.0119,
+    "anova": -0.0435,
+    "relief": 1.0,
+    "sfs": -0.4274,
+    "sbs": 0.2106,
+    "rfe": 0.0107,
+    "fisher_popr": -0.0435,
+    "relief_popr": 0.677
+   },
+   "sfs": {
+    "fisher": -0.0875,
+    "anova": -0.0254,
+    "relief": -0.4274,
+    "sfs": 1.0,
+    "sbs": -0.0977,
+    "rfe": -0.0503,
+    "fisher_popr": -0.0254,
+    "relief_popr": -0.6589
+   },
+   "sbs": {
+    "fisher": 0.1338,
+    "anova": -0.1462,
+    "relief": 0.2106,
+    "sfs": -0.0977,
+    "sbs": 1.0,
+    "rfe": 0.2355,
+    "fisher_popr": -0.1462,
+    "relief_popr": 0.2818
+   },
+   "rfe": {
+    "fisher": -0.1022,
+    "anova": 0.0028,
+    "relief": 0.0107,
+    "sfs": -0.0503,
+    "sbs": 0.2355,
+    "rfe": 1.0,
+    "fisher_popr": 0.0028,
+    "relief_popr": -0.1327
+   },
+   "fisher_popr": {
+    "fisher": -0.0401,
+    "anova": 1.0,
+    "relief": -0.0435,
+    "sfs": -0.0254,
+    "sbs": -0.1462,
+    "rfe": 0.0028,
+    "fisher_popr": 1.0,
+    "relief_popr": -0.039
+   },
+   "relief_popr": {
+    "fisher": 0.3111,
+    "anova": -0.039,
+    "relief": 0.677,
+    "sfs": -0.6589,
+    "sbs": 0.2818,
+    "rfe": -0.1327,
+    "fisher_popr": -0.039,
+    "relief_popr": 1.0
+   }
+  },
+  "wspolne_top": {
+   "fisher": {
+    "fisher": 10,
+    "anova": 5,
+    "relief": 6,
+    "sfs": 4,
+    "sbs": 6,
+    "rfe": 4,
+    "fisher_popr": 5,
+    "relief_popr": 6
+   },
+   "anova": {
+    "fisher": 5,
+    "anova": 10,
+    "relief": 5,
+    "sfs": 5,
+    "sbs": 4,
+    "rfe": 3,
+    "fisher_popr": 10,
+    "relief_popr": 4
+   },
+   "relief": {
+    "fisher": 6,
+    "anova": 5,
+    "relief": 10,
+    "sfs": 4,
+    "sbs": 6,
+    "rfe": 5,
+    "fisher_popr": 5,
+    "relief_popr": 7
+   },
+   "sfs": {
+    "fisher": 4,
+    "anova": 5,
+    "relief": 4,
+    "sfs": 10,
+    "sbs": 3,
+    "rfe": 3,
+    "fisher_popr": 5,
+    "relief_popr": 2
+   },
+   "sbs": {
+    "fisher": 6,
+    "anova": 4,
+    "relief": 6,
+    "sfs": 3,
+    "sbs": 10,
+    "rfe": 5,
+    "fisher_popr": 4,
+    "relief_popr": 6
+   },
+   "rfe": {
+    "fisher": 4,
+    "anova": 3,
+    "relief": 5,
+    "sfs": 3,
+    "sbs": 5,
+    "rfe": 10,
+    "fisher_popr": 3,
+    "relief_popr": 4
+   },
+   "fisher_popr": {
+    "fisher": 5,
+    "anova": 10,
+    "relief": 5,
+    "sfs": 5,
+    "sbs": 4,
+    "rfe": 3,
+    "fisher_popr": 10,
+    "relief_popr": 4
+   },
+   "relief_popr": {
+    "fisher": 6,
+    "anova": 4,
+    "relief": 7,
+    "sfs": 2,
+    "sbs": 6,
+    "rfe": 4,
+    "fisher_popr": 4,
+    "relief_popr": 10
+   }
+  },
+  "grupy_top": {
+   "wszystkie 22 cechy": {
+    "histogram": 5,
+    "gradient": 2,
+    "RLM": 3,
+    "COM": 7,
+    "AR": 4,
+    "falkowe": 1
+   },
+   "Fisher (top-10)": {
+    "histogram": 4,
+    "RLM": 1,
+    "COM": 3,
+    "AR": 2
+   },
+   "ANOVA (top-10)": {
+    "histogram": 3,
+    "RLM": 2,
+    "COM": 4,
+    "AR": 1
+   },
+   "ReliefF (top-10)": {
+    "histogram": 5,
+    "gradient": 2,
+    "RLM": 1,
+    "COM": 1,
+    "AR": 1
+   },
+   "SFS (top-10)": {
+    "gradient": 1,
+    "RLM": 3,
+    "COM": 5,
+    "AR": 1
+   },
+   "SBS (top-10)": {
+    "histogram": 3,
+    "gradient": 1,
+    "RLM": 2,
+    "COM": 1,
+    "AR": 2,
+    "falkowe": 1
+   },
+   "RFE (top-10)": {
+    "histogram": 3,
+    "gradient": 2,
+    "COM": 4,
+    "falkowe": 1
+   },
+   "Fisher (popr.) (top-10)": {
+    "histogram": 3,
+    "RLM": 2,
+    "COM": 4,
+    "AR": 1
+   },
+   "ReliefF (popr.) (top-10)": {
+    "histogram": 4,
+    "gradient": 1,
+    "RLM": 1,
+    "AR": 4
+   }
+  },
+  "redundancja": {
+   "fisher": {
+    "top5": 0.18708986011882947,
+    "top10": 0.17055741541844432,
+    "topN": 0.17055741541844432
+   },
+   "anova": {
+    "top5": 0.4043489887295323,
+    "top10": 0.29528118627036104,
+    "topN": 0.29528118627036104
+   },
+   "relief": {
+    "top5": 0.18670939342425374,
+    "top10": 0.19039338176297524,
+    "topN": 0.19039338176297524
+   },
+   "sfs": {
+    "top5": 0.3208890809877121,
+    "top10": 0.2459998219035201,
+    "topN": 0.2459998219035201
+   },
+   "sbs": {
+    "top5": 0.15641792413503572,
+    "top10": 0.15262704057574458,
+    "topN": 0.15262704057574458
+   },
+   "rfe": {
+    "top5": 0.2734203016885711,
+    "top10": 0.2884613711561612,
+    "topN": 0.2884613711561612
+   },
+   "fisher_popr": {
+    "top5": 0.4043489887295323,
+    "top10": 0.29528118627036104,
+    "topN": 0.29528118627036104
+   },
+   "relief_popr": {
+    "top5": 0.19471674278790715,
+    "top10": 0.1759158536226652,
+    "topN": 0.1759158536226652
+   }
+  },
+  "najlepsza_cecha": {
+   "fisher": "Teta1",
+   "anova": "Variance",
+   "relief": "Mean",
+   "sfs": "S(1,0)Correlat",
+   "sbs": "Horzl_GLevNonU",
+   "rfe": "S(1,0)Correlat",
+   "fisher_popr": "Variance",
+   "relief_popr": "Mean"
+  },
+  "rozmiar": {
+   "prog": 0.5,
+   "cechy_zalezne": 2,
+   "wszystkie": 22,
+   "zalezne": [
+    "Horzl_GLevNonU",
+    "Horzl_RLNonUni"
+   ],
+   "top": 10,
+   "w_top": {
+    "fisher": 1,
+    "anova": 2,
+    "relief": 1,
+    "sfs": 2,
+    "sbs": 2,
+    "rfe": 0,
+    "fisher_popr": 2,
+    "relief_popr": 1
+   },
+   "najsilniejsze": [
+    [
+     "Horzl_GLevNonU",
+     0.932
+    ],
+    [
+     "Horzl_RLNonUni",
+     0.806
+    ],
+    [
+     "WavEnLH_s-2",
+     -0.482
+    ],
+    [
+     "S(0,1)Correlat",
+     0.462
+    ],
+    [
+     "S(1,0)Correlat",
+     0.46
+    ],
+    [
+     "S(0,1)Contrast",
+     -0.388
+    ],
+    [
+     "S(1,0)InvDfMom",
+     0.382
+    ],
+    [
+     "S(1,0)Contrast",
+     -0.376
+    ],
+    [
+     "Horzl_LngREmph",
+     0.359
+    ],
+    [
+     "Teta4",
+     0.294
+    ]
+   ]
+  },
+  "konsensus": [
+   [
+    "S(1,0)Correlat",
+    4,
+    [
+     "Fisher",
+     "ANOVA",
+     "SFS",
+     "RFE"
+    ]
+   ],
+   [
+    "S(1,0)SumEntrp",
+    3,
+    [
+     "ANOVA",
+     "SBS",
+     "RFE"
+    ]
+   ]
+  ],
+  "krzywe": {
+   "sfs": {
+    "k_max": 18,
+    "wynik_max": 0.5918513223731237,
+    "wynik_k1": 0.5025017869907077,
+    "wynik_wszystkie": 0.5668334524660472,
+    "wyniki": [
+     0.5025,
+     0.5318,
+     0.549,
+     0.5618,
+     0.5575,
+     0.5575,
+     0.5583,
+     0.5661,
+     0.5711,
+     0.5747,
+     0.5697,
+     0.5704,
+     0.574,
+     0.5768,
+     0.5754,
+     0.5833,
+     0.5883,
+     0.5919,
+     0.5897,
+     0.5897,
+     0.584,
+     0.5668
+    ],
+    "cv": 0,
+    "estymator": "KNeighborsClassifier(n_neighbors=5)"
+   },
+   "sbs": {
+    "k_max": 19,
+    "wynik_max": 0.6054324517512509,
+    "wynik_k1": 0.48034310221586846,
+    "wynik_wszystkie": 0.5668334524660472,
+    "wyniki": [
+     0.4803,
+     0.5175,
+     0.5297,
+     0.5475,
+     0.5633,
+     0.5647,
+     0.5726,
+     0.5797,
+     0.5804,
+     0.5947,
+     0.5976,
+     0.5933,
+     0.594,
+     0.589,
+     0.5904,
+     0.5919,
+     0.5969,
+     0.6033,
+     0.6054,
+     0.6019,
+     0.5897,
+     0.5668
+    ],
+    "cv": 0,
+    "estymator": "KNeighborsClassifier(n_neighbors=5)"
+   }
+  },
+  "oceny_top": {
+   "Fisher (współczynnik)": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2",
+    "Horzl_LngREmph",
+    "Skewness",
+    "Teta3",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2"
+   ],
+   "ANOVA (statystyka F)": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2",
+    "Horzl_LngREmph",
+    "Skewness",
+    "Teta3",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2"
+   ],
+   "ReliefF (skfeature, k = 5)": [
+    "Mean",
+    "Skewness",
+    "Teta4",
+    "Teta1",
+    "Teta3",
+    "Teta2",
+    "Perc.01%",
+    "GrSkewness",
+    "Horzl_GLevNonU",
+    "Variance",
+    "Kurtosis",
+    "GrKurtosis",
+    "S(1,0)SumEntrp",
+    "Horzl_RLNonUni",
+    "S(1,0)AngScMom"
+   ]
+  },
+  "ranking_pelny": {
+   "fisher": [
+    "Teta1",
+    "Mean",
+    "S(0,1)Correlat",
+    "S(1,0)Correlat",
+    "Skewness",
+    "S(1,0)InvDfMom",
+    "Teta4",
+    "Kurtosis",
+    "Horzl_GLevNonU",
+    "Variance",
+    "Teta2",
+    "S(1,0)Contrast",
+    "Perc.01%",
+    "S(1,0)AngScMom",
+    "S(0,1)Contrast",
+    "GrSkewness",
+    "WavEnLH_s-2",
+    "GrKurtosis",
+    "S(1,0)SumEntrp",
+    "Horzl_RLNonUni",
+    "Teta3",
+    "Horzl_LngREmph"
+   ],
+   "anova": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2",
+    "Horzl_LngREmph",
+    "Skewness",
+    "Teta3",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2",
+    "GrSkewness",
+    "Teta1",
+    "Mean",
+    "S(0,1)Contrast",
+    "Teta4",
+    "S(1,0)Contrast",
+    "GrKurtosis"
+   ],
+   "relief": [
+    "Mean",
+    "GrKurtosis",
+    "GrSkewness",
+    "Horzl_GLevNonU",
+    "Skewness",
+    "Variance",
+    "S(1,0)AngScMom",
+    "Perc.01%",
+    "Teta1",
+    "Kurtosis",
+    "Teta3",
+    "Horzl_LngREmph",
+    "Teta2",
+    "S(1,0)SumEntrp",
+    "Teta4",
+    "Horzl_RLNonUni",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2",
+    "S(0,1)Contrast",
+    "S(0,1)Correlat",
+    "S(1,0)Contrast",
+    "S(1,0)Correlat"
+   ],
+   "sfs": [
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "S(1,0)AngScMom",
+    "S(0,1)Contrast",
+    "S(1,0)Contrast",
+    "Teta1",
+    "Horzl_LngREmph",
+    "S(0,1)Correlat",
+    "GrKurtosis",
+    "Horzl_GLevNonU",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2",
+    "Skewness",
+    "Kurtosis",
+    "Teta3",
+    "GrSkewness",
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Teta2",
+    "Perc.01%",
+    "Teta4",
+    "Mean"
+   ],
+   "sbs": [
+    "Horzl_GLevNonU",
+    "S(1,0)SumEntrp",
+    "WavEnLH_s-2",
+    "Teta1",
+    "Teta4",
+    "Mean",
+    "GrSkewness",
+    "Skewness",
+    "Kurtosis",
+    "Horzl_RLNonUni",
+    "S(1,0)Correlat",
+    "GrKurtosis",
+    "S(1,0)InvDfMom",
+    "Teta3",
+    "S(1,0)AngScMom",
+    "S(0,1)Contrast",
+    "Horzl_LngREmph",
+    "S(0,1)Correlat",
+    "S(1,0)Contrast",
+    "Variance",
+    "Teta2",
+    "Perc.01%"
+   ],
+   "rfe": [
+    "S(1,0)Correlat",
+    "GrSkewness",
+    "GrKurtosis",
+    "WavEnLH_s-2",
+    "S(1,0)SumEntrp",
+    "S(0,1)Contrast",
+    "Perc.01%",
+    "Mean",
+    "Skewness",
+    "S(1,0)InvDfMom",
+    "Horzl_RLNonUni",
+    "Kurtosis",
+    "Variance",
+    "S(0,1)Correlat",
+    "Teta3",
+    "Teta4",
+    "S(1,0)AngScMom",
+    "S(1,0)Contrast",
+    "Horzl_GLevNonU",
+    "Teta1",
+    "Horzl_LngREmph",
+    "Teta2"
+   ],
+   "fisher_popr": [
+    "Variance",
+    "S(1,0)SumEntrp",
+    "Perc.01%",
+    "S(1,0)Correlat",
+    "Horzl_RLNonUni",
+    "Horzl_GLevNonU",
+    "S(0,1)Correlat",
+    "Kurtosis",
+    "S(1,0)AngScMom",
+    "Teta2",
+    "Horzl_LngREmph",
+    "Skewness",
+    "Teta3",
+    "S(1,0)InvDfMom",
+    "WavEnLH_s-2",
+    "GrSkewness",
+    "Teta1",
+    "Mean",
+    "S(0,1)Contrast",
+    "Teta4",
+    "S(1,0)Contrast",
+    "GrKurtosis"
+   ],
+   "relief_popr": [
+    "Mean",
+    "Skewness",
+    "Teta4",
+    "Teta1",
+    "Teta3",
+    "Teta2",
+    "Perc.01%",
+    "GrSkewness",
+    "Horzl_GLevNonU",
+    "Variance",
+    "Kurtosis",
+    "GrKurtosis",
+    "S(1,0)SumEntrp",
+    "Horzl_RLNonUni",
+    "S(1,0)AngScMom",
+    "S(1,0)InvDfMom",
+    "S(1,0)Correlat",
+    "Horzl_LngREmph",
+    "S(0,1)Correlat",
+    "WavEnLH_s-2",
+    "S(0,1)Contrast",
+    "S(1,0)Contrast"
+   ]
+  }
+ },
+ "kontrole": {
+  "przetwarzanie": true,
+  "selekcja": true,
+  "pliki_selekcji": 15,
+  "filtry": {
+   "fisher_wzor_vs_skfeature_identyczne": true,
+   "fisher": {
+    "identyczny": false,
+    "zgodny_z_ocenami": false,
+    "naruszenia_kolejnosci": 10,
+    "pierwsza_roznica": 0,
+    "spearman": -0.040090344438170535,
+    "kendall": -0.021645021645021644,
+    "top5_wspolne": 1,
+    "top10_wspolne": 5,
+    "unikalne_oceny": 22,
+    "top5_prowadzacy": [
+     17,
+     0,
+     11,
+     7,
+     2
+    ],
+    "top5_wzorcowy": [
+     1,
+     9,
+     4,
+     7,
+     12
+    ],
+    "rozpoznanie": [
+     "np.argsort(wyniku w trybie 'rank')[::-1] = odwrotna permutacja rankingu (pozycje cech użyte jako indeksy kolumn)"
+    ],
+    "tylko_informacyjnie": false,
+    "znana_rozbieznosc": "tryb 'rank' skfeature-chappers zwraca (d−1) − indeks zamiast ocen; wariant poprawiony – ZADANIE p. 7.5"
+   },
+   "anova": {
+    "identyczny": true,
+    "zgodny_z_ocenami": true,
+    "naruszenia_kolejnosci": 0,
+    "pierwsza_roznica": null,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "top5_wspolne": 5,
+    "top10_wspolne": 10,
+    "unikalne_oceny": 22,
+    "top5_prowadzacy": [
+     1,
+     9,
+     4,
+     7,
+     12
+    ],
+    "top5_wzorcowy": [
+     1,
+     9,
+     4,
+     7,
+     12
+    ],
+    "tylko_informacyjnie": false,
+    "znana_rozbieznosc": null
+   },
+   "relief": {
+    "identyczny": false,
+    "zgodny_z_ocenami": false,
+    "naruszenia_kolejnosci": 6,
+    "pierwsza_roznica": 0,
+    "spearman": 0.31789949181253535,
+    "kendall": 0.22943722943722944,
+    "top5_wspolne": 1,
+    "top10_wspolne": 6,
+    "unikalne_oceny": 7,
+    "top5_prowadzacy": [
+     0,
+     16,
+     15,
+     13,
+     2
+    ],
+    "top5_wzorcowy": [
+     21,
+     16,
+     17,
+     12,
+     14
+    ],
+    "rozpoznanie": [
+     "np.argsort(wyniku w trybie 'rank') – bez odwrócenia = np.argsort(indeksów najlepszych cech, np. top_features)[::-1] – sortowanie indeksów zamiast ocen"
+    ],
+    "tylko_informacyjnie": false,
+    "znana_rozbieznosc": "pakiet ReliefF porównuje wartości operatorem równości; sortowanie indeksów zamiast ocen; wariant poprawiony – ZADANIE p. 7.5"
+   },
+   "fisher_popr": {
+    "identyczny": true,
+    "zgodny_z_ocenami": true,
+    "naruszenia_kolejnosci": 0,
+    "pierwsza_roznica": null,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "top5_wspolne": 5,
+    "top10_wspolne": 10,
+    "unikalne_oceny": 22,
+    "top5_prowadzacy": [
+     1,
+     9,
+     4,
+     7,
+     12
+    ],
+    "top5_wzorcowy": [
+     1,
+     9,
+     4,
+     7,
+     12
+    ]
+   },
+   "relief_popr": {
+    "identyczny": true,
+    "zgodny_z_ocenami": true,
+    "naruszenia_kolejnosci": 0,
+    "pierwsza_roznica": null,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "top5_wspolne": 5,
+    "top10_wspolne": 10,
+    "unikalne_oceny": 22,
+    "top5_prowadzacy": [
+     0,
+     2,
+     20,
+     17,
+     19
+    ],
+    "top5_wzorcowy": [
+     0,
+     2,
+     20,
+     17,
+     19
+    ]
+   }
+  },
+  "wrapper": {
+   "rfe": {
+    "zgodne": true,
+    "identyczne": true,
+    "spearman": 1.0,
+    "deterministyczny": true,
+    "top10_wspolne": 10
+   },
+   "sfs": {
+    "kroki": [
+     {
+      "krok": 1,
+      "wybrana": 7,
+      "ranking": 7,
+      "wynik_cv": 0.5025017869907077,
+      "remis": true
+     },
+     {
+      "krok": 2,
+      "wybrana": 12,
+      "ranking": 12,
+      "wynik_cv": 0.5318084345961401,
+      "remis": false
+     },
+     {
+      "krok": 3,
+      "wybrana": 5,
+      "ranking": 5,
+      "wynik_cv": 0.5489635453895639,
+      "remis": false
+     }
+    ],
+    "zgodne": true,
+    "deterministyczny": true
+   },
+   "sbs": {
+    "kroki": [
+     {
+      "z_cech": 4,
+      "usunieta": 17,
+      "ranking": 17,
+      "wynik_cv": 0.5296640457469621,
+      "remis": false
+     },
+     {
+      "z_cech": 3,
+      "usunieta": 21,
+      "ranking": 21,
+      "wynik_cv": 0.5175125089349535,
+      "remis": false
+     },
+     {
+      "z_cech": 2,
+      "usunieta": 9,
+      "ranking": 9,
+      "wynik_cv": 0.48034310221586846,
+      "remis": false
+     }
+    ],
+    "zgodne": true,
+    "deterministyczny": true
+   }
+  },
+  "uwagi": [
+   "Fisher: kolejność cech niezgodna z niezależnie policzonymi ocenami (Spearman -0.040, pierwsza różnica na pozycji 0); rozpoznanie: [\"np.argsort(wyniku w trybie 'rank')[::-1] = odwrotna permutacja rankingu (pozycje cech użyte jako indeksy kolumn)\"] – ZNANA ROZBIEŻNOŚĆ (DECYZJE.md): tryb 'rank' skfeature-chappers zwraca (d−1) − indeks zamiast ocen; wariant poprawiony – ZADANIE p. 7.5",
+   "ReliefF: kolejność cech niezgodna z niezależnie policzonymi ocenami (Spearman 0.318, pierwsza różnica na pozycji 0); rozpoznanie: [\"np.argsort(wyniku w trybie 'rank') – bez odwrócenia = np.argsort(indeksów najlepszych cech, np. top_features)[::-1] – sortowanie indeksów zamiast ocen\"] – ZNANA ROZBIEŻNOŚĆ (DECYZJE.md): pakiet ReliefF porównuje wartości operatorem równości; sortowanie indeksów zamiast ocen; wariant poprawiony – ZADANIE p. 7.5"
+  ],
+  "wariant_poprawiony": {
+   "fisher_popr": {
+    "train": "DATA_FISHER_TRAIN.csv",
+    "test": "DATA_FISHER_TEST.csv",
+    "wiersze": [
+     1399,
+     600
+    ],
+    "separator": ";",
+    "naglowek": true,
+    "tolerancja_wartosci": [
+     0.0,
+     0.0
+    ]
+   },
+   "relief_popr": {
+    "train": "DATA_RELIEF_TRAIN.csv",
+    "test": "DATA_RELIEF_TEST.csv",
+    "wiersze": [
+     1399,
+     600
+    ],
+    "separator": ";",
+    "naglowek": true,
+    "tolerancja_wartosci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "parametry_skryptow": {
+  "przetwarzanie": {
+   "wejscie": "DATA_FULL.csv",
+   "test_size": 0.3,
+   "random_state": 100,
+   "stratify": null,
+   "skaler": "StandardScaler",
+   "usuwanie_cech": "stałe (VarianceThreshold 0), prawie stałe (VarianceThreshold 0,01), zduplikowane, skorelowane |r| > 0,9",
+   "wyjscie": [
+    "DATA_TRAIN.csv",
+    "DATA_TEST.csv",
+    "MEANS.csv",
+    "VARIANCES.csv"
+   ]
+  },
+  "filtry": {
+   "fisher": {
+    "funkcja": "skfeature fisher_score (tryb domyślny 'rank') + np.argsort(...)[::-1]",
+    "znana_rozbieznosc": "tryb 'rank' skfeature-chappers zwraca (d−1) − indeks zamiast ocen; wariant poprawiony – ZADANIE p. 7.5"
+   },
+   "anova": {
+    "funkcja": "sklearn SelectKBest(f_classif)"
+   },
+   "relief": {
+    "funkcja": "pakiet ReliefF: ReliefF(n_neighbors=100) + np.argsort(top_features)[::-1]",
+    "k": 100,
+    "znana_rozbieznosc": "pakiet ReliefF porównuje wartości operatorem równości; sortowanie indeksów zamiast ocen; wariant poprawiony – ZADANIE p. 7.5"
+   },
+   "relief_popr": {
+    "funkcja": "skfeature reliefF",
+    "tryb": "index",
+    "k": 5
+   }
+  },
+  "wrapper": {
+   "biblioteka": "mlxtend",
+   "sfs": {
+    "estymator": "KNeighborsClassifier(n_neighbors=5)",
+    "cv": 0,
+    "scoring": "accuracy",
+    "k_features": "petla 1..d",
+    "floating": false,
+    "n_jobs": null,
+    "petla_po_k": true
+   },
+   "sbs": {
+    "estymator": "KNeighborsClassifier(n_neighbors=5)",
+    "cv": 0,
+    "scoring": "accuracy",
+    "k_features": "petla 1..d",
+    "floating": false,
+    "n_jobs": null,
+    "petla_po_k": true
+   },
+   "rfe": {
+    "estymator": "LogisticRegression()",
+    "n_features_to_select": "petla 1..d",
+    "step": 1,
+    "petla_po_k": true
+   }
+  }
+ },
+ "srodowisko": {
+  "python": "3.13.14",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "skfeature-chappers": "1.2.1",
+  "ReliefF": "0.1.2",
+  "mlxtend": "0.25.0",
+  "seaborn": "0.13.2",
+  "matplotlib": "3.11.2",
+  "reportlab": "5.1.0"
+ }
+}

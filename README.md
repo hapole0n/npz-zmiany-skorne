@@ -19,3 +19,8 @@ zmiany), konwersja do 8 bitów. Wynik: 1999 kadrów, współrzędne w `lab2_kadr
 ## Lab 3 – cechy tekstury (08.11.2026)
 Kadry w BMP; MaZda 4.6 liczy 283 cechy tekstury na obraz (histogram, gradient, macierze współwystąpień, długości serii,
 falki). Raporty połączone w `lab3_cechy_mazda/dane/data_full.csv` (1999 wierszy).
+
+## Lab 4 – przygotowanie danych i selekcja cech (12.11.2026)
+Podział 70/30 (random_state = 100): 1399 obrazów treningowych, 600 testowych; standaryzacja parametrami z treningu.
+Po usunięciu cech stałych, prawie stałych, duplikatów i skorelowanych: 271 → 22 cechy. Rankingi 6 metod selekcji:
+Fisher, ANOVA, ReliefF (filtry), SFS, SBS, RFE (wrappery).
