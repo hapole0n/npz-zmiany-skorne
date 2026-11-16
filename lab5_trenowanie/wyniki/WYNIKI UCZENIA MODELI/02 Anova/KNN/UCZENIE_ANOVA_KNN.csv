@@ -1,0 +1,22 @@
+N;ACC;Par
+2;0.29;{'clf__n_neighbors': 8}
+3;0.30;{'clf__n_neighbors': 10}
+4;0.29;{'clf__n_neighbors': 5}
+5;0.35;{'clf__n_neighbors': 8}
+6;0.37;{'clf__n_neighbors': 7}
+7;0.37;{'clf__n_neighbors': 10}
+8;0.37;{'clf__n_neighbors': 10}
+9;0.37;{'clf__n_neighbors': 9}
+10;0.35;{'clf__n_neighbors': 7}
+11;0.36;{'clf__n_neighbors': 8}
+12;0.37;{'clf__n_neighbors': 10}
+13;0.38;{'clf__n_neighbors': 10}
+14;0.37;{'clf__n_neighbors': 10}
+15;0.37;{'clf__n_neighbors': 10}
+16;0.38;{'clf__n_neighbors': 8}
+17;0.38;{'clf__n_neighbors': 8}
+18;0.39;{'clf__n_neighbors': 10}
+19;0.39;{'clf__n_neighbors': 10}
+20;0.39;{'clf__n_neighbors': 10}
+21;0.39;{'clf__n_neighbors': 10}
+22;0.39;{'clf__n_neighbors': 8}
