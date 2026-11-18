@@ -24,3 +24,7 @@ falki). Raporty połączone w `lab3_cechy_mazda/dane/data_full.csv` (1999 wiersz
 Podział 70/30 (random_state = 100): 1399 obrazów treningowych, 600 testowych; standaryzacja parametrami z treningu.
 Po usunięciu cech stałych, prawie stałych, duplikatów i skorelowanych: 271 → 22 cechy. Rankingi 6 metod selekcji:
 Fisher, ANOVA, ReliefF (filtry), SFS, SBS, RFE (wrappery).
+
+## Lab 5 – trenowanie (18.11.2026)
+6 klasyfikatorów (LDA, SVM, KNN, DT, MLP, RF) × 6 rankingów = 36 serii. W każdej serii N = 2…22 pierwszych cech rankingu,
+GridSearchCV z 10-krotną walidacją krzyżową – razem 240 660 trenowań. Najlepsze modele i krzywe: `lab5_trenowanie/wyniki/`.
