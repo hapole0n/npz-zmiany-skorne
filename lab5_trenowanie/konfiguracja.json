@@ -1,0 +1,125 @@
+{
+ "zatwierdzone": true,
+ "skrypt_uczenia": "PROGRAMY/uczenieModeli.py",
+ "skrypt_wykresu": "PROGRAMY/wykresUczenia.py",
+ "sha256_skryptu_uczenia": "3df95dad81340d2efd4320a9bb4c682a49a3f52968384d865d05074d4082f6fc",
+ "funkcje": {
+  "LDA": "lda",
+  "SVM": "svm",
+  "KNN": "knn",
+  "DT": "dt",
+  "MLP": "mlp",
+  "RF": "rf"
+ },
+ "odpowiedzi_uczenie": {
+  "FISHER": [
+   "1",
+   "t"
+  ],
+  "ANOVA": [
+   "2",
+   "t"
+  ],
+  "RELIEF": [
+   "3",
+   "t"
+  ],
+  "SFS": [
+   "4",
+   "t"
+  ],
+  "SBS": [
+   "5",
+   "t"
+  ],
+  "RFE": [
+   "6",
+   "t"
+  ]
+ },
+ "odpowiedzi_wykres": {
+  "FISHER": [
+   "1",
+   "t"
+  ],
+  "ANOVA": [
+   "2",
+   "t"
+  ],
+  "RELIEF": [
+   "3",
+   "t"
+  ],
+  "SFS": [
+   "4",
+   "t"
+  ],
+  "SBS": [
+   "5",
+   "t"
+  ],
+  "RFE": [
+   "6",
+   "t"
+  ]
+ },
+ "plik_danych": "DATA_{M}_TRAIN.csv",
+ "kopiuj_test": false,
+ "kopiuj_wszystkie_dane": false,
+ "plik_danych_test": "DATA_{M}_TEST.csv",
+ "wzorzec_modelu": "MODEL_{k}_{M}_{K}.sav",
+ "wzorzec_uczenia": "UCZENIE_{M}_{K}.csv",
+ "kody_metod_w_nazwach": {
+  "FISHER": "FISHER",
+  "ANOVA": "ANOVA",
+  "RELIEF": "RELIEF",
+  "SFS": "SFS",
+  "SBS": "SBS",
+  "RFE": "RFE"
+ },
+ "kody_klasyfikatorow_w_nazwach": {
+  "LDA": "LDA",
+  "SVM": "SVM",
+  "KNN": "KNN",
+  "DT": "DT",
+  "MLP": "MLP",
+  "RF": "RF"
+ },
+ "pliki_wykresu": "UCZENIE_{M}_{K}.csv",
+ "k_min": 2,
+ "k_max_przesuniecie": 0,
+ "cv": 10,
+ "scoring": "accuracy",
+ "wycisz_ostrzezenia": true,
+ "limit_serii_h": 30.0,
+ "kolejnosc_klasyfikatorow": [
+  "LDA",
+  "KNN",
+  "DT",
+  "RF",
+  "SVM",
+  "MLP"
+ ],
+ "foldery_metod": {
+  "FISHER": "01 Fisher",
+  "ANOVA": "02 Anova",
+  "RELIEF": "03 Relief",
+  "SFS": "04 Sfs",
+  "SBS": "05 Sbs",
+  "RFE": "06 Rfe"
+ },
+ "foldery_klasyfikatorow": {
+  "DT": "DT",
+  "KNN": "KNN",
+  "LDA": "LDA",
+  "MLP": "MLP",
+  "RF": "RF",
+  "SVM": "SVM"
+ },
+ "najlepsze_modele_zakres": "serie",
+ "uwagi": [],
+ "ustalenia": [
+  "pętla range(2, LICZBA_KOLUMN): LICZBA_KOLUMN = liczba kolumn tabeli z etykietą (d + 1) → k = 2…d"
+ ],
+ "liczba_cech_d": 22
+}
