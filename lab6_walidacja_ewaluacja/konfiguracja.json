@@ -1,0 +1,74 @@
+{
+ "zatwierdzone": true,
+ "skrypt_walidacji": "Lab07 – Zmiany skórne – ewaluacja modeli/PROGRAMY/wykresyWalidacji.py",
+ "skrypt_ewaluacji": "Lab07 – Zmiany skórne – ewaluacja modeli/PROGRAMY/ewaluacjaModeli.py",
+ "sha256_skryptu_walidacji": "af04e9d23706e712b84f6844a94ed35cacada33bd19a6441cf5a2ef573270c24",
+ "sha256_skryptu_ewaluacji": "9e0c5ab3df04b2777b646bdd5651a84d8df07c307ca384fe9e40e2be6c89198d",
+ "odpowiedzi_walidacja": [],
+ "odpowiedzi_ewaluacja": [],
+ "podstawienia_walidacja": {
+  "models": "symbole",
+  "ACC": "acc",
+  "ACC_LABEL": "etykiety",
+  "LABEL_POSITION": "pozycje"
+ },
+ "podstawienia_wywolan_walidacja": {
+  "plt.ylim": "zakres_y"
+ },
+ "podstawienia_ewaluacja": {
+  "models": "slownik_modeli",
+  "classes": "symbole_klas"
+ },
+ "klucze_slownika_modeli": {
+  "MODEL_NAME": "nazwy_modeli",
+  "COLUMN_RANGE": "liczby_cech",
+  "TEST_FILE": "pliki_testowe"
+ },
+ "ksztalt_wartosci": "lista",
+ "format_symbolu": "{N}_{M}_{K}",
+ "kolejnosc_wykresu": "liczba_cech",
+ "format_acc": "int",
+ "format_etykiety": "{acc}",
+ "zakres_y_marginesy": [
+  1,
+  1
+ ],
+ "zakres_y_min_szerokosc": 5,
+ "format_nazwy_modelu": "MODEL_{N}_{M}_{K}.sav",
+ "format_pliku_testowego": "DATA_{M}_TEST.csv",
+ "rozszerzenia_modeli": [
+  ".sav"
+ ],
+ "podkatalog_modeli": "",
+ "podkatalog_danych": "",
+ "podkatalog_modeli_w_nazwie": "",
+ "podkatalog_danych_w_nazwie": "",
+ "kopia_reczna_walidacji": null,
+ "kopia_reczna_ewaluacji": null,
+ "symbole_klas": [
+  "N",
+  "SK",
+  "MM",
+  "SCC",
+  "BCC"
+ ],
+ "regula_walidacji": "acc_n",
+ "agregacja": "auto",
+ "prog_nierownowagi_pp": 10.0,
+ "wycisz_ostrzezenia": true,
+ "rysunki_dpi": 144,
+ "rysunki_rozmiar": [
+  8.0,
+  6.0
+ ],
+ "nazwa_wydruku_ewaluacji": "Evaluation_results.txt",
+ "uwagi": [
+  "walidacja: zakres osi Y ustawiony na sztywno: plt.ylim(77, 82) (w. 13) – dobrany do danych prowadzącego; podstawiamy zakres dla naszych dokładności (ten sam margines: min − 1, max + 1, nie węższy niż 5 – jak u prowadzącego)",
+  "walidacja: skrypt nie wywołuje plt.show() (Spyder pokazuje rysunek po zakończeniu) – uruchamiacz zapisuje otwarte rysunki na końcu skryptu",
+  "ewaluacja: zmienna models przypisana ponownie (np. models = pd.DataFrame(models)) – podstawiamy tylko literał słownika",
+  "ewaluacja: skróty klas (classes w confusionMatrix): ['N', 'SK', 'MM', 'SCC'] → ['N', 'SK', 'MM', 'SCC', 'BCC'] (skróty prowadzącego przypisane naszym klasom 0…4; dopisano brakujące: 4: BCC)"
+ ],
+ "miejsca_etykiety": 0,
+ "separator_etykiety": ".",
+ "skala_etykiety": "procent"
+}

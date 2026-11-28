@@ -1,0 +1,7 @@
+metoda_selekcji;model;symbol;klasyfikator;ACC;ACC_proc;N;hiperparametry_czytelnie;najlepszy_ogolnie
+FISHER;MODEL_22_FISHER_SVM;22_FISHER_SVM;SVM;0.45;45.0;22;"C = 10.0; gamma = scale; kernel = rbf";False
+ANOVA;MODEL_18_ANOVA_RF;18_ANOVA_RF;RF;0.45;45.0;18;"max_depth = 10; n_estimators = 50";False
+RELIEF;MODEL_13_RELIEF_RF;13_RELIEF_RF;RF;0.45;45.0;13;"max_depth = 8; n_estimators = 100";False
+SFS;MODEL_20_SFS_RF;20_SFS_RF;RF;0.45;45.0;20;"max_depth = 8; n_estimators = 100";False
+SBS;MODEL_12_SBS_RF;12_SBS_RF;RF;0.45;45.0;12;"max_depth = 7; n_estimators = 100";True
+RFE;MODEL_18_RFE_MLP;18_RFE_MLP;MLP;0.45;45.0;18;"activation = relu; alpha = 0.001; hidden_layer_sizes = (6,); max_iter = 1000; solver = lbfgs";False

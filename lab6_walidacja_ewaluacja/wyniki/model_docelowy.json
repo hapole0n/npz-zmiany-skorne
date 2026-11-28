@@ -1,0 +1,57 @@
+{
+ "model": "MODEL_12_SBS_RF",
+ "plik": "wyniki/WYNIKI WALIDACJI/MODEL_12_SBS_RF.sav",
+ "sha256": "317bd9c9ba1ace5ceb264cd55656c112b0648fca314b2c664e2094ad91d4462d",
+ "symbol": "12_SBS_RF",
+ "metoda_selekcji": "SBS",
+ "klasyfikator": "RF",
+ "liczba_cech": 12,
+ "cechy": [
+  "Horzl_GLevNonU",
+  "S(1,0)SumEntrp",
+  "WavEnLH_s-2",
+  "Teta1",
+  "Teta4",
+  "Mean",
+  "GrSkewness",
+  "Skewness",
+  "Kurtosis",
+  "Horzl_RLNonUni",
+  "S(1,0)Correlat",
+  "GrKurtosis"
+ ],
+ "hiperparametry": "max_depth = 7; n_estimators = 100",
+ "klasy": {
+  "0": "Znamię barwnikowe",
+  "1": "Brodawka łojotokowa",
+  "2": "Czerniak złośliwy",
+  "3": "Rak kolczystokomórkowy",
+  "4": "Rak podstawnokomórkowy"
+ },
+ "symbole_klas": [
+  "N",
+  "SK",
+  "MM",
+  "SCC",
+  "BCC"
+ ],
+ "dokladnosc_walidacji": 0.45,
+ "dokladnosc_testowa": 0.4116666666666667,
+ "metryki_testowe": {
+  "macro": {
+   "precision": 0.4152276986186901,
+   "recall": 0.40814413744796907,
+   "f1-score": 0.4068494478788292,
+   "support": 600.0
+  },
+  "accuracy": 0.4116666666666667,
+  "agregacja": "macro"
+ },
+ "wersje": {
+  "python": "3.13.14",
+  "scikit_learn": "1.9.1",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5"
+ },
+ "uzycie": "model = pickle.load(open(plik, 'rb')); X = 12 kolumn z listy „cechy” (ta kolejność; dane przetworzone jak w lab 4); model.predict(X) → klasa 0…4"
+}
