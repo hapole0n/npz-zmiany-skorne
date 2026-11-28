@@ -28,3 +28,8 @@ Fisher, ANOVA, ReliefF (filtry), SFS, SBS, RFE (wrappery).
 ## Lab 5 – trenowanie (18.11.2026)
 6 klasyfikatorów (LDA, SVM, KNN, DT, MLP, RF) × 6 rankingów = 36 serii. W każdej serii N = 2…22 pierwszych cech rankingu,
 GridSearchCV z 10-krotną walidacją krzyżową – razem 240 660 trenowań. Najlepsze modele i krzywe: `lab5_trenowanie/wyniki/`.
+
+## Lab 6 – walidacja i ewaluacja (28.11.2026)
+Najlepsze modele wszystkich metod selekcji miały w walidacji 0,45; przy remisie wygrywa model z mniejszą liczbą cech:
+12_SBS_RF (las losowy, 12 cech). Ewaluacja raz, na zbiorze testowym (600 obrazów): dokładność
+0,41; średnie makro: precyzja 0,42, czułość 0,41, F1 0,41.
