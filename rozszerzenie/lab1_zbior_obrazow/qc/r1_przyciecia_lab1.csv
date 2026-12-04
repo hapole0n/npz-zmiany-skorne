@@ -1,0 +1,13 @@
+klasa_id,przyciecie_powod,typ,pliki,zmiany,ocenione,akc
+2,linijka,_crop2,8,8,8,1
+2,linijka,_crop2b,11,11,10,1
+2,marker,_crop2,64,64,43,31
+2,marker,_crop2b,64,64,27,14
+2,ramka,_crop,72,61,51,30
+4,linijka,_crop2,61,61,8,4
+4,linijka,_crop2b,65,65,3,0
+4,marker,_crop2,23,23,7,2
+4,marker,_crop2b,25,25,4,0
+4,ramka,_crop,158,114,27,16
+4,tekst,_crop2,6,6,1,0
+4,tekst,_crop2b,7,7,0,0

@@ -1,0 +1,136 @@
+{
+ "N_na_klase": {
+  "0": 550,
+  "1": 550,
+  "2": 550,
+  "3": 536,
+  "4": 550
+ },
+ "klasy": {
+  "0": {
+   "nazwa": "Znamię barwnikowe",
+   "N": 550,
+   "stare": 450,
+   "nowe": 100,
+   "nowe_przyciecia": 0,
+   "nowe_juz_zaakceptowane_w_lab1": 23,
+   "ocenione_na_arkuszach_R1": 219,
+   "zaakceptowane_R1": 80,
+   "odrzucone_R1": 139,
+   "odrzucenia_wg_przyczyn": {
+    "linijka": 70,
+    "ramka/winieta": 47,
+    "znaczniki/marker": 33,
+    "owłosienie": 14,
+    "zmiana słabo widoczna": 12,
+    "tekst/naklejka": 8,
+    "pęcherzyki powietrza/żelu": 3,
+    "krew/opatrunek": 1,
+    "zmiana ucięta krawędzią": 1
+   },
+   "etap_drabiny": 3
+  },
+  "1": {
+   "nazwa": "Brodawka łojotokowa",
+   "N": 550,
+   "stare": 450,
+   "nowe": 100,
+   "nowe_przyciecia": 44,
+   "nowe_juz_zaakceptowane_w_lab1": 23,
+   "ocenione_na_arkuszach_R1": 277,
+   "zaakceptowane_R1": 81,
+   "odrzucone_R1": 196,
+   "odrzucenia_wg_przyczyn": {
+    "ramka/winieta": 83,
+    "linijka": 64,
+    "znaczniki/marker": 32,
+    "zmiana słabo widoczna": 27,
+    "owłosienie": 20,
+    "tekst/naklejka": 7,
+    "pęcherzyki powietrza/żelu": 5,
+    "krew/opatrunek": 4,
+    "rozmycie": 3,
+    "ekspozycja/odblask": 1
+   },
+   "etap_drabiny": 4
+  },
+  "2": {
+   "nazwa": "Czerniak złośliwy",
+   "N": 550,
+   "stare": 450,
+   "nowe": 100,
+   "nowe_przyciecia": 0,
+   "nowe_juz_zaakceptowane_w_lab1": 1,
+   "ocenione_na_arkuszach_R1": 216,
+   "zaakceptowane_R1": 100,
+   "odrzucone_R1": 116,
+   "odrzucenia_wg_przyczyn": {
+    "linijka": 70,
+    "owłosienie": 31,
+    "ramka/winieta": 29,
+    "duplikat": 4,
+    "tekst/naklejka": 4,
+    "zmiana ucięta krawędzią": 4,
+    "zmiana słabo widoczna": 3,
+    "rozmycie": 2,
+    "krew/opatrunek": 1,
+    "znaczniki/marker": 1
+   },
+   "etap_drabiny": 1
+  },
+  "3": {
+   "nazwa": "Rak kolczystokomórkowy",
+   "N": 536,
+   "stare": 450,
+   "nowe": 86,
+   "nowe_przyciecia": 57,
+   "nowe_juz_zaakceptowane_w_lab1": 44,
+   "ocenione_na_arkuszach_R1": 207,
+   "zaakceptowane_R1": 45,
+   "odrzucone_R1": 162,
+   "odrzucenia_wg_przyczyn": {
+    "linijka": 93,
+    "znaczniki/marker": 40,
+    "tekst/naklejka": 35,
+    "ramka/winieta": 23,
+    "zmiana słabo widoczna": 17,
+    "duplikat": 12,
+    "owłosienie": 5,
+    "zmiana ucięta krawędzią": 4,
+    "pęcherzyki powietrza/żelu": 3,
+    "rozmycie": 3
+   },
+   "etap_drabiny": 4
+  },
+  "4": {
+   "nazwa": "Rak podstawnokomórkowy",
+   "N": 550,
+   "stare": 450,
+   "nowe": 100,
+   "nowe_przyciecia": 0,
+   "nowe_juz_zaakceptowane_w_lab1": 6,
+   "ocenione_na_arkuszach_R1": 227,
+   "zaakceptowane_R1": 94,
+   "odrzucone_R1": 133,
+   "odrzucenia_wg_przyczyn": {
+    "linijka": 71,
+    "ramka/winieta": 33,
+    "zmiana słabo widoczna": 33,
+    "znaczniki/marker": 15,
+    "tekst/naklejka": 8,
+    "owłosienie": 7,
+    "rozmycie": 3,
+    "krew/opatrunek": 3,
+    "pęcherzyki powietrza/żelu": 2,
+    "duplikat": 1
+   },
+   "etap_drabiny": 3
+  }
+ },
+ "czerniak_in_situ": {
+  "liczba": 165,
+  "z": 550,
+  "udzial": 0.3
+ },
+ "pobrane_w_R1": 5706
+}

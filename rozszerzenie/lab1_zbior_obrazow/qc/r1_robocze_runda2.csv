@@ -1,0 +1,1004 @@
+klasa_id,ranga,status,plik_zrodlowy,isic_id,zmiana,pacjent,diagnosis_3,score,przyciecie,przyciecie_powod,znaczniki_flaga,seg_niepewna,r2_akc,dec_runda,dec,dec_powod,r1_dec,r1_powod,phash
+0,0,zaakceptowany,ISIC_0031857.jpg,ISIC_0031857,IL_8269268,brak_IL_8269268,Nevus,0.6454,0,,0,0,1,2.0,akceptuj,,,,e4cd996664999336
+0,1,zaakceptowany,ISIC_0031822.jpg,ISIC_0031822,IL_3723848,brak_IL_3723848,Nevus,0.644,0,,1,0,1,2.0,akceptuj,,,,e1969e694c27329e
+0,2,zaakceptowany,ISIC_0072846.jpg,ISIC_0072846,IL_7615567,brak_IL_7615567,Nevus,0.644,0,,0,0,1,2.0,akceptuj,,,,a499997601df549b
+0,3,zaakceptowany,ISIC_0035898.jpg,ISIC_0035898,IL_8216045,brak_IL_8216045,Nevus,0.6438,0,,0,0,1,2.0,akceptuj,,,,f3368c1c3323cb99
+0,4,zaakceptowany,ISIC_0061005.jpg,ISIC_0061005,IL_4084237,brak_IL_4084237,Nevus,0.6438,0,,0,0,1,2.0,akceptuj,,,,b626c1c96426ddd9
+0,5,zaakceptowany,ISIC_0062730.jpg,ISIC_0062730,IL_9096421,brak_IL_9096421,Nevus,0.6437,0,,0,0,1,2.0,akceptuj,,,,f3d99b24ce968c82
+0,6,zaakceptowany,ISIC_0030422.jpg,ISIC_0030422,IL_4084911,brak_IL_4084911,Nevus,0.6416,0,,0,0,1,2.0,akceptuj,,,,bce087977813688f
+0,7,zaakceptowany,ISIC_8872225.jpg,ISIC_8872225,brak_ISIC_8872225,brak_brak_ISIC_8872225,Nevus,0.6416,0,,0,0,1,2.0,akceptuj,,,,8459193766dd515d
+0,8,zaakceptowany,ISIC_0067140.jpg,ISIC_0067140,IL_0892078,brak_IL_0892078,Nevus,0.6412,0,,0,0,1,2.0,akceptuj,,,,b6c8c326cc36dc93
+0,9,zaakceptowany,ISIC_0064187.jpg,ISIC_0064187,IL_0352728,brak_IL_0352728,Nevus,0.6411,0,,0,0,1,2.0,akceptuj,,,,f7d41d7266d84423
+0,10,zaakceptowany,ISIC_0035485.jpg,ISIC_0035485,IL_6588650,brak_IL_6588650,Nevus,0.6398,0,,0,0,1,2.0,akceptuj,,,,f1ccce3130ccc733
+0,11,zaakceptowany,ISIC_0022218.jpg,ISIC_0022218,brak_ISIC_0022218,IP_3156222,Nevus,0.6397,0,,0,0,1,2.0,akceptuj,,,,90ce4f1919676e39
+0,12,zaakceptowany,ISIC_0026359.jpg,ISIC_0026359,IL_4085198,brak_IL_4085198,Nevus,0.6395,0,,0,0,1,2.0,akceptuj,,,,c45d99676499932d
+0,13,zaakceptowany,ISIC_0064918.jpg,ISIC_0064918,IL_1489586,brak_IL_1489586,Nevus,0.6375,0,,0,0,1,2.0,akceptuj,,,,b03bc5cf3038c3c7
+0,14,zaakceptowany,ISIC_0010226.jpg,ISIC_0010226,brak_ISIC_0010226,brak_brak_ISIC_0010226,Nevus,0.6367,0,,0,0,1,2.0,akceptuj,,,,c464199b66ee9c71
+0,15,zaakceptowany,ISIC_0032904.jpg,ISIC_0032904,IL_2788163,brak_IL_2788163,Nevus,0.6365,0,,0,0,1,2.0,akceptuj,,,,b470cbcb3c3c3331
+0,16,zaakceptowany,ISIC_5619717.jpg,ISIC_5619717,brak_ISIC_5619717,brak_brak_ISIC_5619717,Nevus,0.6365,0,,1,0,1,2.0,akceptuj,,,,911d4c75338d0e3f
+0,17,zaakceptowany,ISIC_0034749.jpg,ISIC_0034749,IL_5496093,brak_IL_5496093,Nevus,0.6361,0,,0,0,1,2.0,akceptuj,,,,c1cd9e3313cc64d6
+0,18,zaakceptowany,ISIC_0026608.jpg,ISIC_0026608,IL_1843751,brak_IL_1843751,Nevus,0.6359,0,,1,0,1,2.0,akceptuj,,,,b2cdcf3038c1e3cc
+0,19,zaakceptowany,ISIC_0021132.jpg,ISIC_0021132,brak_ISIC_0021132,IP_3325484,Nevus,0.6357,0,,0,0,1,2.0,akceptuj,,,,9131ccce66dc3933
+0,20,zaakceptowany,ISIC_3130146.jpg,ISIC_3130146,IL_4010754,IP_5143517,Nevus,0.6354,0,,0,0,1,2.0,akceptuj,,,,e4750b9bdb12a2c6
+0,21,zaakceptowany,ISIC_0064487.jpg,ISIC_0064487,IL_0060377,brak_IL_0060377,Nevus,0.6351,0,,0,0,1,2.0,akceptuj,,,,e5cc92326c6dcdb0
+0,22,zaakceptowany,ISIC_0249688.jpg,ISIC_0249688,brak_ISIC_0249688,brak_brak_ISIC_0249688,Nevus,0.6346,0,,0,0,1,2.0,akceptuj,,,,d54b077117cc7c61
+0,23,zaakceptowany,ISIC_0069641.jpg,ISIC_0069641,IL_5345300,brak_IL_5345300,Nevus,0.6345,0,,0,0,1,2.0,akceptuj,,,,b438c3c24dce32f6
+0,24,zaakceptowany,ISIC_0024936.jpg,ISIC_0024936,IL_5897627,brak_IL_5897627,Nevus,0.6335,0,,1,0,1,2.0,akceptuj,,,,eac3811e955c95ba
+0,25,zaakceptowany,ISIC_0023235.jpg,ISIC_0023235,brak_ISIC_0023235,IP_8957904,Nevus,0.6325,0,,0,0,1,2.0,akceptuj,,,,c869959346b64b6d
+0,26,zaakceptowany,ISIC_0068837.jpg,ISIC_0068837,IL_7592590,brak_IL_7592590,Nevus,0.6302,0,,0,0,1,2.0,akceptuj,,,,b388cd3336d4874d
+0,27,zaakceptowany,ISIC_0057694.jpg,ISIC_0057694,IL_3390226,brak_IL_3390226,Nevus,0.6294,0,,0,0,1,2.0,akceptuj,,,,fb9081379f58c0cb
+0,28,zaakceptowany,ISIC_0015398.jpg,ISIC_0015398,IL_6719866,IP_6616274,Nevus,0.6289,0,,1,0,1,2.0,akceptuj,,,,e466989c9b996993
+0,29,zaakceptowany,ISIC_0028290.jpg,ISIC_0028290,IL_5631451,brak_IL_5631451,Nevus,0.6274,0,,0,0,1,2.0,akceptuj,,,,a639dccc237299cc
+0,30,zaakceptowany,ISIC_0034297.jpg,ISIC_0034297,IL_0424747,brak_IL_0424747,Nevus,0.6261,0,,0,0,1,2.0,akceptuj,,,,f2cccf623c32238d
+0,31,zaakceptowany,ISIC_1009475.jpg,ISIC_1009475,IL_3609983,brak_IL_3609983,Nevus,0.626,0,,1,0,1,2.0,akceptuj,,,,ad95d4da92c98e61
+0,32,zaakceptowany,ISIC_0021999.jpg,ISIC_0021999,brak_ISIC_0021999,IP_0795392,Nevus,0.6249,0,,0,0,1,2.0,akceptuj,,,,951b9360d0e54be7
+0,33,zaakceptowany,ISIC_0033194.jpg,ISIC_0033194,IL_7977795,brak_IL_7977795,Nevus,0.6231,0,,0,0,1,2.0,akceptuj,,,,b3d9cd669c0dcd04
+0,34,zaakceptowany,ISIC_0010053.jpg,ISIC_0010053,brak_ISIC_0010053,brak_brak_ISIC_0010053,Nevus,0.6226,0,,0,0,1,2.0,akceptuj,,,,d1d6ccdd33468e09
+0,35,zaakceptowany,ISIC_0022593.jpg,ISIC_0022593,brak_ISIC_0022593,IP_2842635,Nevus,0.6201,0,,0,0,1,2.0,akceptuj,,,,f6e789dc26b23224
+0,36,zaakceptowany,ISIC_3539380.jpg,ISIC_3539380,IL_1444982,IP_3118804,Nevus,0.6188,0,,0,0,1,2.0,akceptuj,,,,90c7453931c747fa
+0,37,zaakceptowany,ISIC_0061374.jpg,ISIC_0061374,IL_5931594,brak_IL_5931594,Nevus,0.6186,0,,0,0,1,2.0,akceptuj,,,,bfe4c119116634f6
+0,38,zaakceptowany,ISIC_0033775.jpg,ISIC_0033775,IL_0646560,brak_IL_0646560,Nevus,0.6179,0,,0,0,1,2.0,akceptuj,,,,a79398646598ce67
+0,39,zaakceptowany,ISIC_0055233.jpg,ISIC_0055233,IL_2409491,brak_IL_2409491,Nevus,0.6174,0,,0,0,1,2.0,akceptuj,,,,aac191fcd8f8d234
+0,40,zaakceptowany,ISIC_0010219.jpg,ISIC_0010219,brak_ISIC_0010219,brak_brak_ISIC_0010219,Nevus,0.6172,0,,0,0,1,2.0,akceptuj,,,,d4b5cdce34362782
+0,41,zaakceptowany,ISIC_0061564.jpg,ISIC_0061564,IL_8215184,brak_IL_8215184,Nevus,0.6163,0,,0,0,1,2.0,akceptuj,,,,eb6bc0a49e96b198
+0,42,zaakceptowany,ISIC_0062779.jpg,ISIC_0062779,IL_4187172,brak_IL_4187172,Nevus,0.616,0,,0,0,1,2.0,akceptuj,,,,eead95529ab66608
+0,43,zaakceptowany,ISIC_0073232.jpg,ISIC_0073232,IL_1201388,brak_IL_1201388,Nevus,0.6152,0,,0,0,1,2.0,akceptuj,,,,b43cc7c3189c3771
+0,44,zaakceptowany,ISIC_4672749.jpg,ISIC_4672749,IL_1276376,IP_0963996,Nevus,0.6147,0,,0,1,1,2.0,akceptuj,,,,801f193c323a7d7d
+0,45,zaakceptowany,ISIC_0028715.jpg,ISIC_0028715,IL_5004588,brak_IL_5004588,Nevus,0.6144,0,,0,0,1,2.0,akceptuj,,,,c6e0d99b27658c93
+0,46,zaakceptowany,ISIC_0058352.jpg,ISIC_0058352,IL_8444474,brak_IL_8444474,Nevus,0.6125,0,,0,0,1,2.0,akceptuj,,,,bf3fc0c00f07f0f0
+0,47,zaakceptowany,ISIC_0032914.jpg,ISIC_0032914,IL_5948263,brak_IL_5948263,Nevus,0.612,0,,1,0,1,2.0,akceptuj,,,,a408999b7337654f
+0,48,zaakceptowany,ISIC_0031306.jpg,ISIC_0031306,IL_1493204,brak_IL_1493204,Nevus,0.6081,0,,0,0,1,2.0,akceptuj,,,,e0ee97b0304ecd95
+0,49,zaakceptowany,ISIC_0030845.jpg,ISIC_0030845,IL_6126058,brak_IL_6126058,Nevus,0.6059,0,,1,0,1,2.0,akceptuj,,,,e1999e666998326b
+0,50,zaakceptowany,ISIC_0010858.jpg,ISIC_0010858,brak_ISIC_0010858,brak_brak_ISIC_0010858,Nevus,0.6049,0,,0,1,1,2.0,akceptuj,,,,d1ad4a7465d8cda2
+0,51,zaakceptowany,ISIC_0022283.jpg,ISIC_0022283,brak_ISIC_0022283,IP_3833862,Nevus,0.6032,0,,0,0,1,2.0,akceptuj,,,,9350cc4a331ecdaf
+0,52,zaakceptowany,ISIC_0061736.jpg,ISIC_0061736,IL_0091179,brak_IL_0091179,Nevus,0.6021,0,,0,0,1,2.0,akceptuj,,,,eb9b95389267486c
+0,53,zaakceptowany,ISIC_0069202.jpg,ISIC_0069202,IL_1765946,brak_IL_1765946,Nevus,0.6015,0,,0,0,1,2.0,akceptuj,,,,afd0d0295f34c9d2
+0,54,zaakceptowany,ISIC_0068765.jpg,ISIC_0068765,IL_8140491,brak_IL_8140491,Nevus,0.6003,0,,0,0,1,2.0,akceptuj,,,,bc81c22f6cf0364f
+0,55,zaakceptowany,ISIC_0034577.jpg,ISIC_0034577,IL_2163456,brak_IL_2163456,Nevus,0.5989,0,,0,0,1,2.0,akceptuj,,,,e5f09ac965319666
+0,56,zaakceptowany,ISIC_0026124.jpg,ISIC_0026124,IL_7068961,brak_IL_7068961,Nevus,0.5975,0,,0,1,1,2.0,akceptuj,,,,93984d27363b5c59
+0,57,zaakceptowany,ISIC_0061795.jpg,ISIC_0061795,IL_5820913,brak_IL_5820913,Nevus,0.5961,0,,0,0,1,2.0,akceptuj,,,,abbd9142c65b8c69
+0,58,zaakceptowany,ISIC_0030802.jpg,ISIC_0030802,IL_5020024,brak_IL_5020024,Nevus,0.5912,0,,0,0,1,2.0,akceptuj,,,,e5ca1631da6619d6
+0,59,zaakceptowany,ISIC_0015155.jpg,ISIC_0015155,IL_0174747,IP_2727075,Nevus,0.591,0,,0,0,1,2.0,akceptuj,,,,b4c7cb1c9c30c733
+0,60,zaakceptowany,ISIC_0067124.jpg,ISIC_0067124,IL_5145478,brak_IL_5145478,Nevus,0.5895,0,,0,0,1,2.0,akceptuj,,,,e996945966279a9c
+0,61,zaakceptowany,ISIC_4927149.jpg,ISIC_4927149,IL_3883867,brak_IL_3883867,Nevus,0.5844,0,,0,0,1,2.0,akceptuj,,,,e99196662c9b74d8
+0,62,zaakceptowany,ISIC_0033214.jpg,ISIC_0033214,IL_2547802,brak_IL_2547802,Nevus,0.5805,0,,0,0,1,2.0,akceptuj,,,,e5659a9b39383227
+0,63,zaakceptowany,ISIC_8040056.jpg,ISIC_8040056,IL_7748792,brak_IL_7748792,Nevus,0.5732,0,,0,0,1,2.0,akceptuj,,,,f732cccc8399982d
+0,64,zaakceptowany,ISIC_0028464.jpg,ISIC_0028464,IL_0525732,brak_IL_0525732,Nevus,0.5715,0,,0,0,1,2.0,akceptuj,,,,f199ce664c997131
+0,65,zaakceptowany,ISIC_0028737.jpg,ISIC_0028737,IL_1139294,brak_IL_1139294,Nevus,0.5714,0,,1,0,1,2.0,akceptuj,,,,e68289d96666dcca
+0,66,zaakceptowany,ISIC_0072394.jpg,ISIC_0072394,IL_4251520,brak_IL_4251520,Nevus,0.5702,0,,0,1,1,2.0,akceptuj,,,,b31cc0e3cc2f338e
+0,67,zaakceptowany,ISIC_0009997.jpg,ISIC_0009997,brak_ISIC_0009997,brak_brak_ISIC_0009997,Nevus,0.5639,0,,0,0,1,2.0,akceptuj,,,,b0d3c74f6c3541c3
+0,68,zaakceptowany,ISIC_0029566.jpg,ISIC_0029566,IL_0871935,brak_IL_0871935,Nevus,0.5637,0,,0,0,1,2.0,akceptuj,,,,b47e92f3d899c860
+0,69,zaakceptowany,ISIC_1064824.jpg,ISIC_1064824,IL_3383259,brak_IL_3383259,Nevus,0.5596,0,,0,1,1,2.0,akceptuj,,,,bb756d9cd0704664
+0,70,zaakceptowany,ISIC_0032035.jpg,ISIC_0032035,IL_2857674,brak_IL_2857674,Nevus,0.5589,0,,1,0,1,2.0,akceptuj,,,,a633996466991b37
+0,71,zaakceptowany,ISIC_0065898.jpg,ISIC_0065898,IL_5994550,brak_IL_5994550,Nevus,0.5577,0,,0,0,1,2.0,akceptuj,,,,fb2ee05081e6d785
+0,72,zaakceptowany,ISIC_0031681.jpg,ISIC_0031681,IL_5278609,brak_IL_5278609,Nevus,0.5558,0,,0,1,1,2.0,akceptuj,,,,90e6cc1912ffd38c
+0,73,zaakceptowany,ISIC_2775534.jpg,ISIC_2775534,IL_9324505,brak_IL_9324505,Nevus,0.5508,0,,0,1,1,2.0,akceptuj,,,,c1a5c7d29ed91949
+0,74,zaakceptowany,ISIC_9333062.jpg,ISIC_9333062,IL_8899158,IP_6809738,Nevus,0.549,0,,0,0,1,2.0,akceptuj,,,,b18dce3931c6cc39
+0,75,zaakceptowany,ISIC_0034041.jpg,ISIC_0034041,IL_0681349,brak_IL_0681349,Nevus,0.5433,0,,1,0,1,2.0,akceptuj,,,,b399cd66cc633289
+0,76,zaakceptowany,ISIC_0026008.jpg,ISIC_0026008,IL_3943059,brak_IL_3943059,Nevus,0.5245,0,,0,0,1,2.0,akceptuj,,,,a1c8de73218dcb33
+0,77,zaakceptowany,ISIC_0057537.jpg,ISIC_0057537,IL_2776589,brak_IL_2776589,Nevus,0.5125,0,,0,0,1,2.0,akceptuj,,,,bfa7d0998dc03e05
+0,78,zaakceptowany,ISIC_0010820.jpg,ISIC_0010820,brak_ISIC_0010820,brak_brak_ISIC_0010820,Nevus,0.5031,0,,0,1,1,2.0,akceptuj,,,,804d489975e76fb1
+0,79,zaakceptowany,ISIC_0070662.jpg,ISIC_0070662,IL_0829600,brak_IL_0829600,Nevus,0.502,0,,0,0,1,2.0,akceptuj,,,,bf1ec0e08d93669c
+0,80,zaakceptowany,ISIC_0035870.jpg,ISIC_0035870,IL_0895417,brak_IL_0895417,Nevus,0.4961,0,,0,0,1,2.0,akceptuj,,,,b276cd9c3066e133
+0,81,zaakceptowany,ISIC_0035738.jpg,ISIC_0035738,IL_2502151,brak_IL_2502151,Nevus,0.4931,0,,1,0,1,2.0,akceptuj,,,,f332ccc833e61333
+0,82,zaakceptowany,ISIC_0059714.jpg,ISIC_0059714,IL_3722055,brak_IL_3722055,Nevus,0.4923,0,,0,0,1,2.0,akceptuj,,,,adc8c0359c379ce5
+0,83,zaakceptowany,ISIC_0035067.jpg,ISIC_0035067,IL_6524019,brak_IL_6524019,Nevus,0.4868,0,,1,0,1,2.0,akceptuj,,,,f328dd8875aad542
+0,84,zaakceptowany,ISIC_3428523.jpg,ISIC_3428523,IL_7253707,IP_6764319,Nevus,0.4665,0,,0,0,1,2.0,akceptuj,,,,f38ccd32369946cc
+0,85,zaakceptowany,ISIC_0032574.jpg,ISIC_0032574,IL_3295486,brak_IL_3295486,Nevus,0.4627,0,,0,0,1,2.0,akceptuj,,,,b332ccce31338d3a
+0,86,zaakceptowany,ISIC_0010073.jpg,ISIC_0010073,brak_ISIC_0010073,brak_brak_ISIC_0010073,Nevus,0.4613,0,,0,1,1,2.0,akceptuj,,,,c40a5acf0ddf19e8
+0,87,zaakceptowany,ISIC_0010419.jpg,ISIC_0010419,brak_ISIC_0010419,brak_brak_ISIC_0010419,Nevus,0.449,0,,0,0,1,2.0,akceptuj,,,,ed9992666d4c9389
+0,88,zaakceptowany,ISIC_0034017.jpg,ISIC_0034017,IL_5607644,brak_IL_5607644,Nevus,0.4335,0,,1,1,1,2.0,akceptuj,,,,84fe1db140cbc58f
+0,89,zaakceptowany,ISIC_0022677.jpg,ISIC_0022677,brak_ISIC_0022677,IP_4364065,Nevus,0.4161,0,,1,1,1,2.0,akceptuj,,,,d0bc65a6969bb162
+0,90,zaakceptowany,ISIC_0010565.jpg,ISIC_0010565,brak_ISIC_0010565,brak_brak_ISIC_0010565,Nevus,0.4028,0,,0,1,1,2.0,akceptuj,,,,c41b9a655906fb2e
+0,91,zaakceptowany,ISIC_9890254.jpg,ISIC_9890254,IL_0909755,brak_IL_0909755,Nevus,0.3813,0,,1,0,1,2.0,akceptuj,,,,e4b5986ab759ac84
+0,92,zaakceptowany,ISIC_0023158.jpg,ISIC_0023158,brak_ISIC_0023158,IP_2822924,Nevus,0.3181,0,,1,1,1,2.0,akceptuj,,,,8493176c53b23dc7
+0,93,do oceny,ISIC_9103289.jpg,ISIC_9103289,IL_4479456,IP_3755407,Nevus,0.9388,0,,0,0,0,1.0,odrzuć,zmiana słabo widoczna,odrzuć,zmiana słabo widoczna,90c74933456177be
+0,94,do oceny,ISIC_0011719.jpg,ISIC_0011719,IL_3299724,IP_7642528,Nevus,0.9019,0,,0,0,0,,,,,,e99497db0c41fc38
+0,95,do oceny,ISIC_0056243.jpg,ISIC_0056243,IL_8307735,brak_IL_8307735,Nevus,0.9008,0,,0,0,0,,,,,,f0d3d19310df15d4
+0,96,do oceny,ISIC_3002185.jpg,ISIC_3002185,IL_5249630,brak_IL_5249630,Nevus,0.898,0,,0,0,0,,,,,,f64ec8d9624d1a53
+0,97,do oceny,ISIC_0073036.jpg,ISIC_0073036,IL_2038784,brak_IL_2038784,Nevus,0.8757,0,,0,0,0,,,,,,ab62d51dc89a31a7
+0,98,do oceny,ISIC_0011415.jpg,ISIC_0011415,IL_7114869,IP_2654668,Nevus,0.8703,0,,0,0,0,,,,,,b23ccd37338cdc11
+0,99,do oceny,ISIC_6403341.jpg,ISIC_6403341,IL_6106939,brak_IL_6106939,Nevus,0.8643,0,,0,0,0,,,,,,b39accc033c3ccdc
+0,100,do oceny,ISIC_4130540.jpg,ISIC_4130540,IL_1138805,IP_3690477,Nevus,0.8562,0,,0,0,0,,,,,,d5ddccb232888d2b
+0,101,do oceny,ISIC_0014759.jpg,ISIC_0014759,IL_9287667,IP_7607571,Nevus,0.8341,0,,0,0,0,,,,,,fba88195b5978496
+0,102,do oceny,ISIC_8255784.jpg,ISIC_8255784,brak_ISIC_8255784,brak_brak_ISIC_8255784,Nevus,0.8329,0,,0,0,0,,,,,,94044973366e99fd
+0,103,do oceny,ISIC_0010075.jpg,ISIC_0010075,brak_ISIC_0010075,brak_brak_ISIC_0010075,Nevus,0.8237,0,,0,0,0,,,,,,e5b25b219b6d14cc
+0,104,do oceny,ISIC_2736340.jpg,ISIC_2736340,IL_3428268,IP_2422802,Nevus,0.8223,0,,0,0,0,,,,,,b0fa0cce153351cf
+0,105,do oceny,ISIC_6741865.jpg,ISIC_6741865,brak_ISIC_6741865,brak_brak_ISIC_6741865,Nevus,0.8209,0,,0,1,0,1.0,odrzuć,zmiana słabo widoczna,odrzuć,zmiana słabo widoczna,c0e61df9466e51a3
+0,106,do oceny,ISIC_0014026.jpg,ISIC_0014026,IL_8308133,brak_IL_8308133,Nevus,0.8207,0,,0,0,0,,,,,,f3858c3333ccd433
+0,107,do oceny,ISIC_6066990.jpg,ISIC_6066990,IL_3226437,IP_0484521,Nevus,0.8153,0,,0,0,0,,,,,,84521364669b6f6f
+0,108,do oceny,ISIC_3405916.jpg,ISIC_3405916,IL_5961437,IP_6087703,Nevus,0.8133,0,,0,0,0,,,,,,d39c4c331bc831f3
+0,109,do oceny,ISIC_6023795.jpg,ISIC_6023795,IL_2526122,IP_6512345,Nevus,0.8103,0,,0,0,0,,,,,,b3abccce4533618c
+0,110,do oceny,ISIC_0012871.jpg,ISIC_0012871,IL_2090835,brak_IL_2090835,Nevus,0.8091,0,,0,0,0,,,,,,a2ca8cbb1538c53f
+0,111,do oceny,ISIC_0012827.jpg,ISIC_0012827,IL_7558231,brak_IL_7558231,Nevus,0.809,0,,0,0,0,,,,,,e6cf992e222b9866
+0,112,do oceny,ISIC_0012891.jpg,ISIC_0012891,IL_4528751,brak_IL_4528751,Nevus,0.8077,0,,0,0,0,,,,,,a29c884b22cd99ff
+0,113,do oceny,ISIC_0029775.jpg,ISIC_0029775,IL_2010634,brak_IL_2010634,Nevus,0.8065,0,,1,0,0,,,,,,f06dcbb23c6132c6
+0,114,do oceny,ISIC_0015450.jpg,ISIC_0015450,IL_8447745,IP_2579316,Nevus,0.8062,0,,0,0,0,,,,,,f4e5469dc7330c2a
+0,115,do oceny,ISIC_4100970.jpg,ISIC_4100970,IL_1187003,IP_6245507,Nevus,0.8016,0,,0,0,0,,,,,,83e38ccc7733998c
+0,116,do oceny,ISIC_0055198.jpg,ISIC_0055198,IL_9161114,brak_IL_9161114,Nevus,0.8011,0,,0,0,0,,,,,,e9e98afa3246f016
+0,117,do oceny,ISIC_4196059.jpg,ISIC_4196059,brak_ISIC_4196059,brak_brak_ISIC_4196059,Nevus,0.7968,0,,0,0,0,,,,,,811f04f833af8df1
+0,118,do oceny,ISIC_7726675.jpg,ISIC_7726675,IL_5115181,IP_1576187,Nevus,0.7953,0,,0,0,0,,,,,,91e60c7373cccc33
+0,119,do oceny,ISIC_5815193.jpg,ISIC_5815193,IL_1621308,IP_9918026,Nevus,0.7942,0,,0,0,0,,,,,,d1512c8f467e71b2
+0,120,do oceny,ISIC_0015029.jpg,ISIC_0015029,IL_2950715,IP_4281851,Nevus,0.7935,0,,0,0,0,,,,,,fc24b034933b9d36
+0,121,do oceny,ISIC_1196376.jpg,ISIC_1196376,IL_6724805,IP_3008149,Nevus,0.7867,0,,0,0,0,,,,,,84d9196666db1d66
+0,122,do oceny,ISIC_1856063.jpg,ISIC_1856063,brak_ISIC_1856063,brak_brak_ISIC_1856063,Nevus,0.7758,0,,0,0,0,,,,,,8215012a767f9d7e
+0,123,do oceny,ISIC_7670737.jpg,ISIC_7670737,IL_2085686,IP_1330994,Nevus,0.7718,0,,0,0,0,,,,,,c55892f06d6f9351
+0,124,do oceny,ISIC_0012987.jpg,ISIC_0012987,IL_6642290,brak_IL_6642290,Nevus,0.7697,0,,0,0,0,,,,,,d0575548567353ce
+0,125,do oceny,ISIC_0011106.jpg,ISIC_0011106,brak_ISIC_0011106,brak_brak_ISIC_0011106,Nevus,0.7696,0,,0,1,0,1.0,odrzuć,zmiana słabo widoczna,odrzuć,zmiana słabo widoczna,913015c75c9f6679
+0,126,do oceny,ISIC_6015221.jpg,ISIC_6015221,brak_ISIC_6015221,brak_brak_ISIC_6015221,Nevus,0.7667,0,,0,0,0,,,,,,92621dd9593366cd
+0,127,do oceny,ISIC_3249158.jpg,ISIC_3249158,IL_2852986,IP_0393526,Nevus,0.7632,0,,0,0,0,,,,,,e57196b693269964
+0,128,do oceny,ISIC_2172532.jpg,ISIC_2172532,IL_8912897,IP_3473819,Nevus,0.7611,0,,0,0,0,,,,,,d14c4c7373cc1e33
+0,129,do oceny,ISIC_0012374.jpg,ISIC_0012374,brak_ISIC_0012374,brak_brak_ISIC_0012374,Nevus,0.7585,0,,0,0,0,,,,,,e08859d9366c9d5d
+0,130,do oceny,ISIC_7683745.jpg,ISIC_7683745,brak_ISIC_7683745,brak_brak_ISIC_7683745,Nevus,0.7542,0,,0,0,0,,,,,,914d04337bcc5b73
+0,131,do oceny,ISIC_2793989.jpg,ISIC_2793989,IL_9733324,IP_6078411,Nevus,0.7535,0,,0,0,0,,,,,,80ca0c70677f5dd9
+0,132,do oceny,ISIC_0013486.jpg,ISIC_0013486,IL_7265542,brak_IL_7265542,Nevus,0.7533,0,,0,0,0,,,,,,a21fdd6262d9cd24
+0,133,do oceny,ISIC_0013009.jpg,ISIC_0013009,IL_0654569,brak_IL_0654569,Nevus,0.752,0,,0,0,0,,,,,,a693dd483629d9ac
+0,134,do oceny,ISIC_0012855.jpg,ISIC_0012855,IL_5013574,brak_IL_5013574,Nevus,0.7516,0,,0,0,0,,,,,,f655d99973264498
+0,135,do oceny,ISIC_9452568.jpg,ISIC_9452568,brak_ISIC_9452568,brak_brak_ISIC_9452568,Nevus,0.75,0,,0,0,0,,,,,,91460cb933474f3f
+0,136,do oceny,ISIC_0013039.jpg,ISIC_0013039,IL_3226157,brak_IL_3226157,Nevus,0.7485,0,,0,0,0,,,,,,f7555dd177801c88
+0,137,do oceny,ISIC_0010590.jpg,ISIC_0010590,brak_ISIC_0010590,brak_brak_ISIC_0010590,Nevus,0.7423,0,,0,0,0,,,,,,d5d85d2673994466
+0,138,do oceny,ISIC_2377804.jpg,ISIC_2377804,IL_8445805,IP_4938382,Nevus,0.7421,0,,0,0,0,,,,,,c49b496677991c66
+0,139,do oceny,ISIC_5095052.jpg,ISIC_5095052,brak_ISIC_5095052,brak_brak_ISIC_5095052,Nevus,0.7409,0,,0,0,0,,,,,,91994e8731744e77
+0,140,do oceny,ISIC_2721975.jpg,ISIC_2721975,brak_ISIC_2721975,brak_brak_ISIC_2721975,Nevus,0.7403,0,,0,0,0,,,,,,c3481c3767cc1977
+0,141,do oceny,ISIC_0025684.jpg,ISIC_0025684,IL_4364811,brak_IL_4364811,Nevus,0.7372,0,,0,0,0,,,,,,c45b1b646c9b1766
+0,142,do oceny,ISIC_0054814.jpg,ISIC_0054814,IL_8278318,brak_IL_8278318,Nevus,0.7347,0,,0,0,0,,,,,,ea4d85299eb2962b
+0,143,do oceny,ISIC_2902504.jpg,ISIC_2902504,IL_9085122,IP_9563768,Nevus,0.7345,0,,0,0,0,,,,,,943c1919666659df
+0,144,do oceny,ISIC_0009869.jpg,ISIC_0009869,brak_ISIC_0009869,brak_brak_ISIC_0009869,Nevus,0.7342,0,,0,0,0,,,,,,d7180d6637994c76
+0,145,do oceny,ISIC_0011665.jpg,ISIC_0011665,IL_7643933,IP_7086396,Nevus,0.7335,0,,0,0,0,,,,,,e8b4922c9cd1d7b2
+0,146,do oceny,ISIC_7898061.jpg,ISIC_7898061,brak_ISIC_7898061,brak_brak_ISIC_7898061,Nevus,0.7332,0,,0,0,0,,,,,,d0134c6667db1d66
+0,147,do oceny,ISIC_5257528.jpg,ISIC_5257528,brak_ISIC_5257528,brak_brak_ISIC_5257528,Nevus,0.7313,0,,0,0,0,,,,,,813649dd32671cdd
+0,148,do oceny,ISIC_7451381.jpg,ISIC_7451381,IL_7501139,IP_0411876,Nevus,0.731,0,,0,0,0,,,,,,e35d0c3358cc3673
+0,149,do oceny,ISIC_0010263.jpg,ISIC_0010263,brak_ISIC_0010263,brak_brak_ISIC_0010263,Nevus,0.7308,0,,0,0,0,,,,,,d18e4e3333ce4e31
+0,150,do oceny,ISIC_8675566.jpg,ISIC_8675566,IL_3046907,IP_7817315,Nevus,0.7259,0,,0,0,0,,,,,,c52c145b05d65fd5
+0,151,do oceny,ISIC_0012107.jpg,ISIC_0012107,brak_ISIC_0012107,brak_brak_ISIC_0012107,Nevus,0.7256,0,,0,0,0,,,,,,b1e7dd985041457e
+0,152,do oceny,ISIC_0015152.jpg,ISIC_0015152,IL_4727068,IP_8401841,Nevus,0.7244,0,,0,0,0,,,,,,e7e299b330c5ec88
+0,153,do oceny,ISIC_0010968.jpg,ISIC_0010968,brak_ISIC_0010968,brak_brak_ISIC_0010968,Nevus,0.7236,0,,0,0,0,,,,,,ec24939b93345ecc
+0,154,do oceny,ISIC_4707779.jpg,ISIC_4707779,IL_8138486,IP_0326123,Nevus,0.7232,0,,0,0,0,,,,,,a69d543651cc473b
+0,155,do oceny,ISIC_3176566.jpg,ISIC_3176566,IL_5395147,IP_2987599,Nevus,0.7226,0,,0,0,0,,,,,,b688d9c3ce0cc3e6
+0,156,do oceny,ISIC_5872609.jpg,ISIC_5872609,IL_9405536,IP_1146714,Nevus,0.7224,0,,0,0,0,,,,,,91c64c3833dbc86f
+1,0,zaakceptowany,ISIC_8814398_crop2b.jpg,ISIC_8814398,IL_7875074,IP_7079700,Seborrheic keratosis,0.8588,1,linijka,0,0,1,2.0,akceptuj,,,,bcb3c14ccf898ec4
+1,1,zaakceptowany,ISIC_5399828_crop2.jpg,ISIC_5399828,IL_9448273,IP_7753447,Seborrheic keratosis,0.85,1,marker,0,0,1,2.0,akceptuj,,,,e8e1879cd8e127b2
+1,2,zaakceptowany,ISIC_8576258_crop2b.jpg,ISIC_8576258,brak_ISIC_8576258,brak_brak_ISIC_8576258,Seborrheic keratosis,0.8365,1,linijka,0,0,1,2.0,akceptuj,,,,ec30d3c79b8ec618
+1,3,zaakceptowany,ISIC_7887766_crop2b.jpg,ISIC_7887766,brak_ISIC_7887766,brak_brak_ISIC_7887766,Seborrheic keratosis,0.8234,1,marker,0,0,1,2.0,akceptuj,,,,b9e3961a689ccec4
+1,4,zaakceptowany,ISIC_0024139_crop2b.jpg,ISIC_0024139,brak_ISIC_0024139,IP_1881052,Seborrheic keratosis,0.8179,1,linijka,0,0,1,2.0,akceptuj,,,,bc6ec10d8bd399b0
+1,5,zaakceptowany,ISIC_2875622_crop2b.jpg,ISIC_2875622,IL_0604586,IP_8224538,Seborrheic keratosis,0.8012,1,linijka,0,0,1,2.0,akceptuj,,,,a3caccb999636236
+1,6,zaakceptowany,ISIC_0022352_crop2b.jpg,ISIC_0022352,brak_ISIC_0022352,IP_9433461,Seborrheic keratosis,0.7981,1,linijka,0,0,1,2.0,akceptuj,,,,ebc4941ed27952a9
+1,7,zaakceptowany,ISIC_5426068_crop2.jpg,ISIC_5426068,brak_ISIC_5426068,brak_brak_ISIC_5426068,Seborrheic keratosis,0.7587,1,marker,0,0,1,2.0,akceptuj,,,,b459c317474b3c87
+1,8,zaakceptowany,ISIC_9430639_crop2.jpg,ISIC_9430639,IL_3694051,IP_6975468,Seborrheic keratosis,0.7329,1,marker,0,0,1,2.0,akceptuj,,,,ec31c34a9e274bc5
+1,9,zaakceptowany,ISIC_0014139_crop2.jpg,ISIC_0014139,IL_1806222,brak_IL_1806222,Seborrheic keratosis,0.7274,1,linijka,0,0,1,2.0,akceptuj,,,,e91c96631996665b
+1,10,zaakceptowany,ISIC_0022580_crop.jpg,ISIC_0022580,brak_ISIC_0022580,IP_9558045,Seborrheic keratosis,0.7188,1,ramka,0,0,1,2.0,akceptuj,,,,e017916b2fb3915c
+1,11,zaakceptowany,ISIC_2778113_crop2b.jpg,ISIC_2778113,IL_7580880,IP_8171635,Seborrheic keratosis,0.7181,1,linijka,0,0,1,2.0,akceptuj,,,,b3569c2cc333cccc
+1,12,zaakceptowany,ISIC_5847839_crop.jpg,ISIC_5847839,IL_4084143,IP_9382003,Seborrheic keratosis,0.7161,1,ramka,0,0,1,2.0,akceptuj,,,,bf37c1c0c8cd5133
+1,13,zaakceptowany,ISIC_0562430_crop2.jpg,ISIC_0562430,IL_4402384,IP_1294580,Seborrheic keratosis,0.709,1,linijka,0,1,1,2.0,akceptuj,,,,a8d3931c337b684b
+1,14,zaakceptowany,ISIC_0023537.jpg,ISIC_0023537,brak_ISIC_0023537,IP_3675881,Seborrheic keratosis,0.7064,0,,0,0,1,2.0,akceptuj,,,,90a54339075e3de7
+1,15,zaakceptowany,ISIC_5708658_crop2.jpg,ISIC_5708658,IL_5122204,IP_1969685,Seborrheic keratosis,0.6911,1,linijka,0,0,1,2.0,akceptuj,,,,ec4a933826d369f4
+1,16,zaakceptowany,ISIC_0780544_crop2.jpg,ISIC_0780544,IL_0496664,brak_IL_0496664,Seborrheic keratosis,0.6794,1,linijka,0,0,1,2.0,akceptuj,,,,f4649392169e9bc9
+1,17,zaakceptowany,ISIC_0961888_crop2b.jpg,ISIC_0961888,IL_8453873,IP_6661651,Seborrheic keratosis,0.6729,1,linijka,0,0,1,2.0,akceptuj,,,,bc15936b61961e4d
+1,18,zaakceptowany,ISIC_0021346_crop2.jpg,ISIC_0021346,brak_ISIC_0021346,IP_8343327,Seborrheic keratosis,0.6648,1,tekst,0,0,1,2.0,akceptuj,,,,e1939f6c9cc43193
+1,19,zaakceptowany,ISIC_4354896_crop2b.jpg,ISIC_4354896,IL_2699204,IP_3743865,Seborrheic keratosis,0.6632,1,linijka,0,0,1,2.0,akceptuj,,,,fc9cc262cfe16852
+1,20,zaakceptowany,ISIC_0013931_crop2b.jpg,ISIC_0013931,IL_0308852,brak_IL_0308852,Seborrheic keratosis,0.6591,1,linijka,0,0,1,2.0,akceptuj,,,,ea489436cb9596da
+1,21,zaakceptowany,ISIC_0012845_crop2.jpg,ISIC_0012845,IL_6979890,brak_IL_6979890,Seborrheic keratosis,0.6563,1,linijka,0,0,1,2.0,akceptuj,,,,ec9c86629ac57995
+1,22,zaakceptowany,ISIC_3330773_crop2.jpg,ISIC_3330773,IL_4552404,IP_0258738,Seborrheic keratosis,0.6508,1,marker,0,0,1,2.0,akceptuj,,,,bbc3c44f989ac81d
+1,23,zaakceptowany,ISIC_0013580_crop2.jpg,ISIC_0013580,IL_7104373,brak_IL_7104373,Seborrheic keratosis,0.6506,1,tekst,0,0,1,2.0,akceptuj,,,,ec1893c799c76638
+1,24,zaakceptowany,ISIC_0014568_crop.jpg,ISIC_0014568,brak_ISIC_0014568,brak_brak_ISIC_0014568,Seborrheic keratosis,0.647,1,ramka,0,0,1,2.0,akceptuj,,,,903347fa3cdc4c33
+1,25,zaakceptowany,ISIC_9977122_crop2b.jpg,ISIC_9977122,IL_8889739,IP_6123331,Seborrheic keratosis,0.6461,1,linijka,0,0,1,2.0,akceptuj,,,,fd39c4c19561594e
+1,26,zaakceptowany,ISIC_4449211_crop2b.jpg,ISIC_4449211,IL_2103677,IP_3520387,Seborrheic keratosis,0.6401,1,marker,0,0,1,2.0,akceptuj,,,,a43a96419b2d37b5
+1,27,zaakceptowany,ISIC_0013731_crop2.jpg,ISIC_0013731,IL_2234555,brak_IL_2234555,Seborrheic keratosis,0.629,1,linijka,0,0,1,2.0,akceptuj,,,,a7e3983833c4e473
+1,28,zaakceptowany,ISIC_0013625_crop2.jpg,ISIC_0013625,IL_7896755,brak_IL_7896755,Seborrheic keratosis,0.6261,1,linijka,0,0,1,2.0,akceptuj,,,,fc6cc3915a73314c
+1,29,zaakceptowany,ISIC_3522554_crop.jpg,ISIC_3522554,IL_1310078,IP_6006409,Seborrheic keratosis,0.6256,1,ramka,0,1,1,2.0,akceptuj,,,,d44d0db2158d3776
+1,30,zaakceptowany,ISIC_0013331_crop2.jpg,ISIC_0013331,IL_1933096,brak_IL_1933096,Seborrheic keratosis,0.6153,1,linijka,0,0,1,2.0,akceptuj,,,,b165ce9a99647863
+1,31,zaakceptowany,ISIC_0014029_crop2b.jpg,ISIC_0014029,IL_1401376,brak_IL_1401376,Seborrheic keratosis,0.6131,1,linijka,0,0,1,2.0,akceptuj,,,,ea4a95950d7af285
+1,32,zaakceptowany,ISIC_6709150_crop.jpg,ISIC_6709150,IL_0730129,IP_2738587,Seborrheic keratosis,0.6108,1,ramka,0,1,1,2.0,akceptuj,,,,80bf1ad05d7912de
+1,33,zaakceptowany,ISIC_3577410_crop.jpg,ISIC_3577410,IL_8241675,IP_9329623,Seborrheic keratosis,0.609,1,ramka,0,1,1,2.0,akceptuj,,,,c5b21bd86547d266
+1,34,zaakceptowany,ISIC_0383988_crop2b.jpg,ISIC_0383988,brak_ISIC_0383988,brak_brak_ISIC_0383988,Seborrheic keratosis,0.5933,1,tekst,0,0,1,2.0,akceptuj,,,,f3d5c73ec8601343
+1,35,zaakceptowany,ISIC_0014646_crop.jpg,ISIC_0014646,brak_ISIC_0014646,brak_brak_ISIC_0014646,Seborrheic keratosis,0.5876,1,ramka,0,0,1,2.0,akceptuj,,,,c70e19856499dbce
+1,36,zaakceptowany,ISIC_4046072_crop.jpg,ISIC_4046072,IL_1006903,IP_8831789,Seborrheic keratosis,0.5796,1,ramka,0,1,1,2.0,akceptuj,,,,94d559c564f72919
+1,37,zaakceptowany,ISIC_0514385.jpg,ISIC_0514385,brak_ISIC_0514385,brak_brak_ISIC_0514385,Seborrheic keratosis,0.5667,0,,0,0,1,2.0,akceptuj,,,,8018976e4da3799f
+1,38,zaakceptowany,ISIC_9185856.jpg,ISIC_9185856,brak_ISIC_9185856,brak_brak_ISIC_9185856,Seborrheic keratosis,0.5661,0,,0,0,1,2.0,akceptuj,,,,81325fc17333719d
+1,39,zaakceptowany,ISIC_0069354.jpg,ISIC_0069354,IL_9256246,brak_IL_9256246,Seborrheic keratosis,0.5655,0,,0,0,1,2.0,akceptuj,,,,e36a9c9d9b502627
+1,40,zaakceptowany,ISIC_6657890.jpg,ISIC_6657890,IL_6662747,brak_IL_6662747,Seborrheic keratosis,0.5636,0,,0,0,1,2.0,akceptuj,,,,b3338dcd27174626
+1,41,zaakceptowany,ISIC_0060847.jpg,ISIC_0060847,IL_8525775,brak_IL_8525775,Seborrheic keratosis,0.5615,0,,0,0,1,2.0,akceptuj,,,,c597916b4497496e
+1,42,zaakceptowany,ISIC_4914130_crop.jpg,ISIC_4914130,brak_ISIC_4914130,brak_brak_ISIC_4914130,Seborrheic keratosis,0.5579,1,ramka,0,1,1,2.0,akceptuj,,,,c499196564de0b7b
+1,43,zaakceptowany,ISIC_5199996.jpg,ISIC_5199996,brak_ISIC_5199996,brak_brak_ISIC_5199996,Seborrheic keratosis,0.5549,0,,0,0,1,2.0,akceptuj,,,,e66dd95666519924
+1,44,zaakceptowany,ISIC_0023121.jpg,ISIC_0023121,brak_ISIC_0023121,IP_5310750,Seborrheic keratosis,0.5537,0,,0,0,1,2.0,akceptuj,,,,b309ccb333bd8b84
+1,45,zaakceptowany,ISIC_1536379.jpg,ISIC_1536379,IL_9950953,brak_IL_9950953,Seborrheic keratosis,0.5534,0,,0,1,1,2.0,akceptuj,,,,997366c889b33956
+1,46,zaakceptowany,ISIC_0014571_crop2.jpg,ISIC_0014571,brak_ISIC_0014571,brak_brak_ISIC_0014571,Seborrheic keratosis,0.551,1,tekst,0,0,1,2.0,akceptuj,,,,a5fcd6a38a814e9c
+1,47,zaakceptowany,ISIC_8821098_crop2b.jpg,ISIC_8821098,brak_ISIC_8821098,brak_brak_ISIC_8821098,Seborrheic keratosis,0.5508,1,tekst,0,0,1,2.0,akceptuj,,,,b8fbc3948dc648cc
+1,48,zaakceptowany,ISIC_0015321.jpg,ISIC_0015321,IL_7461083,IP_1538242,Seborrheic keratosis,0.5495,0,,0,0,1,2.0,akceptuj,,,,ea38b59582f292b9
+1,49,zaakceptowany,ISIC_6428520_crop.jpg,ISIC_6428520,IL_6671594,IP_1657399,Seborrheic keratosis,0.5468,1,ramka,0,0,1,2.0,akceptuj,,,,f75cc7621c3965c0
+1,50,zaakceptowany,ISIC_0965546.jpg,ISIC_0965546,IL_2190163,brak_IL_2190163,Seborrheic keratosis,0.5459,0,,0,0,1,2.0,akceptuj,,,,ead38d01faaf80b4
+1,51,zaakceptowany,ISIC_2340494.jpg,ISIC_2340494,IL_8723146,brak_IL_8723146,Seborrheic keratosis,0.5454,0,,0,1,1,2.0,akceptuj,,,,cc73234f0cac8d73
+1,52,zaakceptowany,ISIC_8650326.jpg,ISIC_8650326,IL_0684409,brak_IL_0684409,Seborrheic keratosis,0.5442,0,,0,0,1,2.0,akceptuj,,,,de46a9b5954e3628
+1,53,zaakceptowany,ISIC_9925177_crop.jpg,ISIC_9925177,IL_5189268,IP_8062300,Seborrheic keratosis,0.5435,1,ramka,0,0,1,2.0,akceptuj,,,,cd6d9296656d4992
+1,54,zaakceptowany,ISIC_3895185_crop.jpg,ISIC_3895185,IL_0534164,IP_4427711,Seborrheic keratosis,0.5435,1,ramka,0,1,1,2.0,akceptuj,,,,c43f186667d80d67
+1,55,zaakceptowany,ISIC_0060490.jpg,ISIC_0060490,IL_8473714,brak_IL_8473714,Seborrheic keratosis,0.5434,0,,0,1,1,2.0,akceptuj,,,,e143c5c9106f51df
+1,56,zaakceptowany,ISIC_0022659.jpg,ISIC_0022659,brak_ISIC_0022659,IP_3762651,Seborrheic keratosis,0.5401,0,,0,1,1,2.0,akceptuj,,,,903087cd1a5e7dad
+1,57,zaakceptowany,ISIC_0064408.jpg,ISIC_0064408,IL_1282586,brak_IL_1282586,Seborrheic keratosis,0.5399,0,,0,1,1,2.0,akceptuj,,,,c6a5c15c13db4c6e
+1,58,zaakceptowany,ISIC_5275192.jpg,ISIC_5275192,IL_6787106,brak_IL_6787106,Seborrheic keratosis,0.5396,0,,0,1,1,2.0,akceptuj,,,,c472c7c51a7d682b
+1,59,zaakceptowany,ISIC_0055894.jpg,ISIC_0055894,IL_7396980,brak_IL_7396980,Seborrheic keratosis,0.5383,0,,0,0,1,2.0,akceptuj,,,,b699893233e46c9b
+1,60,zaakceptowany,ISIC_0054336.jpg,ISIC_0054336,IL_8019460,brak_IL_8019460,Seborrheic keratosis,0.5365,0,,0,1,1,2.0,akceptuj,,,,a1fe827e5a0c2db4
+1,61,zaakceptowany,ISIC_2932845.jpg,ISIC_2932845,brak_ISIC_2932845,brak_brak_ISIC_2932845,Seborrheic keratosis,0.5365,0,,0,0,1,2.0,akceptuj,,,,e4ed99d22628ce6c
+1,62,zaakceptowany,ISIC_8457619.jpg,ISIC_8457619,IL_9983114,brak_IL_9983114,Seborrheic keratosis,0.5323,0,,0,0,1,2.0,akceptuj,,,,b272ccd8455755d4
+1,63,zaakceptowany,ISIC_3658597.jpg,ISIC_3658597,IL_2587941,brak_IL_2587941,Seborrheic keratosis,0.5298,0,,0,1,1,2.0,akceptuj,,,,c46411b94efc999b
+1,64,zaakceptowany,ISIC_0023031.jpg,ISIC_0023031,brak_ISIC_0023031,IP_1159951,Seborrheic keratosis,0.5282,0,,0,1,1,2.0,akceptuj,,,,95cf13a64d3c86d1
+1,65,zaakceptowany,ISIC_5550212.jpg,ISIC_5550212,IL_2531904,brak_IL_2531904,Seborrheic keratosis,0.5274,0,,0,1,1,2.0,akceptuj,,,,c4ca82b05da273fb
+1,66,zaakceptowany,ISIC_0060923.jpg,ISIC_0060923,IL_8972838,brak_IL_8972838,Seborrheic keratosis,0.5273,0,,0,1,1,2.0,akceptuj,,,,b7c3cc273fd08819
+1,67,zaakceptowany,ISIC_1718630.jpg,ISIC_1718630,IL_0201884,brak_IL_0201884,Seborrheic keratosis,0.5266,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,90f645f715995558
+1,68,zaakceptowany,ISIC_1692214.jpg,ISIC_1692214,IL_1927976,brak_IL_1927976,Seborrheic keratosis,0.5258,0,,0,1,1,2.0,akceptuj,,,,80c479371f197735
+1,69,zaakceptowany,ISIC_5967889.jpg,ISIC_5967889,IL_3507872,brak_IL_3507872,Seborrheic keratosis,0.5225,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,c436d3e259dc0d8d
+1,70,zaakceptowany,ISIC_0073248.jpg,ISIC_0073248,IL_9270243,brak_IL_9270243,Seborrheic keratosis,0.5223,0,,0,1,1,2.0,akceptuj,,,,c43611e1555e54bf
+1,71,zaakceptowany,ISIC_9613721.jpg,ISIC_9613721,IL_5992819,brak_IL_5992819,Seborrheic keratosis,0.5187,0,,0,1,1,2.0,akceptuj,,,,b2997d24b23687a9
+1,72,zaakceptowany,ISIC_0068361_crop.jpg,ISIC_0068361,IL_4894432,brak_IL_4894432,Seborrheic keratosis,0.5173,1,ramka,0,0,1,2.0,akceptuj,,,,81d3153d512745df
+1,73,zaakceptowany,ISIC_0022801.jpg,ISIC_0022801,brak_ISIC_0022801,IP_2697035,Seborrheic keratosis,0.5162,0,,0,1,1,2.0,akceptuj,,,,861c0d1774cd576b
+1,74,zaakceptowany,ISIC_0014639.jpg,ISIC_0014639,brak_ISIC_0014639,brak_brak_ISIC_0014639,Seborrheic keratosis,0.516,0,,0,0,1,2.0,akceptuj,,,,918f008173f75cdd
+1,75,zaakceptowany,ISIC_7910863.jpg,ISIC_7910863,IL_0636154,brak_IL_0636154,Seborrheic keratosis,0.516,0,,0,0,1,2.0,akceptuj,,akceptuj,,e132968e39657378
+1,76,zaakceptowany,ISIC_8939939.jpg,ISIC_8939939,IL_6558411,brak_IL_6558411,Seborrheic keratosis,0.516,0,,0,1,1,2.0,akceptuj,,,,c05ad4b535ac4d73
+1,77,zaakceptowany,ISIC_0069876_crop.jpg,ISIC_0069876,IL_0193324,brak_IL_0193324,Seborrheic keratosis,0.5154,1,ramka,0,0,1,2.0,akceptuj,,,,803b01ef45de05fb
+1,78,zaakceptowany,ISIC_0021010.jpg,ISIC_0021010,brak_ISIC_0021010,IP_4546189,Seborrheic keratosis,0.5138,0,,0,0,1,2.0,akceptuj,,,,9033cfc768063b79
+1,79,zaakceptowany,ISIC_6243656.jpg,ISIC_6243656,brak_ISIC_6243656,brak_brak_ISIC_6243656,Seborrheic keratosis,0.512,0,,1,0,1,2.0,akceptuj,,,,c11b0c7e3377069b
+1,80,zaakceptowany,ISIC_0069069_crop.jpg,ISIC_0069069,IL_2577893,brak_IL_2577893,Seborrheic keratosis,0.5114,1,ramka,0,0,1,2.0,akceptuj,,,,e437d183457c546d
+1,81,zaakceptowany,ISIC_0014120_crop2.jpg,ISIC_0014120,IL_2486881,brak_IL_2486881,Seborrheic keratosis,0.5106,1,linijka,0,1,1,2.0,akceptuj,,,,eb4393378f1026ad
+1,82,zaakceptowany,ISIC_2355114.jpg,ISIC_2355114,IL_1530235,brak_IL_1530235,Seborrheic keratosis,0.5096,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,c5ea75af50e451d0
+1,83,zaakceptowany,ISIC_0072784.jpg,ISIC_0072784,IL_8832076,brak_IL_8832076,Seborrheic keratosis,0.5076,0,,1,0,1,2.0,akceptuj,,,,e43399d84976368e
+1,84,zaakceptowany,ISIC_0058288.jpg,ISIC_0058288,IL_9363000,brak_IL_9363000,Seborrheic keratosis,0.5048,0,,0,1,1,2.0,akceptuj,,,,910ac5b74579543f
+1,85,zaakceptowany,ISIC_0068194_crop.jpg,ISIC_0068194,IL_2686595,brak_IL_2686595,Seborrheic keratosis,0.5031,1,ramka,0,1,1,2.0,akceptuj,,,,f03b445e51ed451d
+1,86,zaakceptowany,ISIC_0014457_crop2.jpg,ISIC_0014457,IL_9899251,brak_IL_9899251,Seborrheic keratosis,0.503,1,linijka,0,1,1,2.0,akceptuj,,,,efe095866b2f9094
+1,87,zaakceptowany,ISIC_0022325.jpg,ISIC_0022325,brak_ISIC_0022325,IP_2300682,Seborrheic keratosis,0.4895,0,,0,1,1,2.0,akceptuj,,,,804c3d6f774c9c27
+1,88,zaakceptowany,ISIC_0014649.jpg,ISIC_0014649,brak_ISIC_0014649,brak_brak_ISIC_0014649,Seborrheic keratosis,0.4761,0,,0,0,1,2.0,akceptuj,,,,843d11837fc544df
+1,89,zaakceptowany,ISIC_4891233.jpg,ISIC_4891233,IL_2440890,IP_8590096,Seborrheic keratosis,0.4757,0,,0,0,1,2.0,akceptuj,,,,d1dc4c3331cccf31
+1,90,zaakceptowany,ISIC_0012386.jpg,ISIC_0012386,brak_ISIC_0012386,brak_brak_ISIC_0012386,Seborrheic keratosis,0.4752,0,,0,1,1,2.0,akceptuj,,,,ea37915c8e998633
+1,91,zaakceptowany,ISIC_5042685.jpg,ISIC_5042685,IL_5240464,brak_IL_5240464,Seborrheic keratosis,0.4664,0,,1,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,85cc79604e3d4fa3
+1,92,zaakceptowany,ISIC_0021767.jpg,ISIC_0021767,brak_ISIC_0021767,IP_0372518,Seborrheic keratosis,0.4651,0,,1,0,1,2.0,akceptuj,,,,ac9ad1665be5824b
+1,93,zaakceptowany,ISIC_1597659.jpg,ISIC_1597659,IL_7970033,brak_IL_7970033,Seborrheic keratosis,0.4556,0,,1,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,908b719076f35d74
+1,94,zaakceptowany,ISIC_0070230.jpg,ISIC_0070230,IL_2396297,brak_IL_2396297,Seborrheic keratosis,0.4537,0,,0,0,1,2.0,akceptuj,,,,f02a8a74cd93c3d9
+1,95,zaakceptowany,ISIC_1832787.jpg,ISIC_1832787,IL_2869334,brak_IL_2869334,Seborrheic keratosis,0.4399,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,f0f89739148e59c6
+1,96,zaakceptowany,ISIC_2735511.jpg,ISIC_2735511,IL_4836988,brak_IL_4836988,Seborrheic keratosis,0.4353,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,81b4d54b34fb4ba4
+1,97,zaakceptowany,ISIC_9876659.jpg,ISIC_9876659,IL_5686070,IP_7015662,Seborrheic keratosis,0.4247,0,,0,1,1,2.0,akceptuj,,,,80ad12ab657235df
+1,98,zaakceptowany,ISIC_0021119.jpg,ISIC_0021119,brak_ISIC_0021119,IP_0410706,Seborrheic keratosis,0.4219,0,,1,1,1,2.0,akceptuj,,,,d47527e233315f42
+1,99,zaakceptowany,ISIC_4025658.jpg,ISIC_4025658,IL_5066256,brak_IL_5066256,Seborrheic keratosis,0.412,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,d36b4c9c32361fc2
+1,100,zaakceptowany,ISIC_0023139.jpg,ISIC_0023139,brak_ISIC_0023139,IP_5370940,Seborrheic keratosis,0.3996,0,,1,0,1,2.0,akceptuj,,,,e49a9b618e669993
+1,101,zaakceptowany,ISIC_0022558.jpg,ISIC_0022558,brak_ISIC_0022558,IP_5292047,Seborrheic keratosis,0.3959,0,,1,1,1,2.0,akceptuj,,,,81dd43254cd61d7d
+1,102,zaakceptowany,ISIC_6974497.jpg,ISIC_6974497,IL_6095350,IP_1740600,Seborrheic keratosis,0.3957,0,,0,0,1,2.0,akceptuj,,,,d517176c5c872c3a
+1,103,zaakceptowany,ISIC_7165819.jpg,ISIC_7165819,IL_1770675,IP_2102792,Seborrheic keratosis,0.3865,0,,1,0,1,2.0,akceptuj,,,,84645999677f509e
+1,104,do oceny,ISIC_0066810_crop.jpg,ISIC_0066810,IL_9665038,brak_IL_9665038,Seborrheic keratosis,0.9348,1,ramka,0,0,0,,,,,,e464c51b15dd511f
+1,105,do oceny,ISIC_1247139_crop2.jpg,ISIC_1247139,brak_ISIC_1247139,brak_brak_ISIC_1247139,Seborrheic keratosis,0.8289,1,linijka,0,0,0,,,,,,e4b39bcd991c0663
+1,106,do oceny,ISIC_0013706_crop2b.jpg,ISIC_0013706,IL_4902027,brak_IL_4902027,Seborrheic keratosis,0.8227,1,linijka,0,0,0,,,,,,a9749e9f91787860
+1,107,do oceny,ISIC_0062139_crop.jpg,ISIC_0062139,IL_9510326,brak_IL_9510326,Seborrheic keratosis,0.8175,1,ramka,0,0,0,,,,,,e592906d35f24597
+1,108,do oceny,ISIC_0022821.jpg,ISIC_0022821,brak_ISIC_0022821,IP_7799662,Seborrheic keratosis,0.7864,0,,0,0,0,,,,,,f4da836716322ccb
+1,109,do oceny,ISIC_0060881_crop.jpg,ISIC_0060881,IL_3127792,brak_IL_3127792,Seborrheic keratosis,0.7822,1,ramka,0,0,0,,,,,,e19d987264cd9473
+1,110,do oceny,ISIC_0062753_crop.jpg,ISIC_0062753,IL_7121344,brak_IL_7121344,Seborrheic keratosis,0.7814,1,ramka,0,0,0,,,,,,e49ddd7644995503
+1,111,do oceny,ISIC_0013667_crop2b.jpg,ISIC_0013667,IL_1868635,brak_IL_1868635,Seborrheic keratosis,0.7623,1,linijka,0,0,0,,,,,,e73d95c06e19354c
+1,112,do oceny,ISIC_2986485_crop2b.jpg,ISIC_2986485,brak_ISIC_2986485,brak_brak_ISIC_2986485,Seborrheic keratosis,0.7616,1,marker,0,0,0,,,,,,a7c19d3f900c37d8
+1,113,do oceny,ISIC_0012840_crop2b.jpg,ISIC_0012840,IL_8279767,brak_IL_8279767,Seborrheic keratosis,0.7612,1,linijka,0,0,0,,,,,,e821d79e949079a7
+1,114,do oceny,ISIC_0012772_crop2b.jpg,ISIC_0012772,IL_0374078,brak_IL_0374078,Seborrheic keratosis,0.7487,1,linijka,0,0,0,,,,,,fdbcc183231e2b70
+1,115,do oceny,ISIC_0014397_crop2.jpg,ISIC_0014397,IL_4184759,brak_IL_4184759,Seborrheic keratosis,0.748,1,linijka,0,0,0,,,,,,ed9494695a61cc9e
+1,116,do oceny,ISIC_4471395_crop2.jpg,ISIC_4471395,IL_1281028,IP_8666903,Seborrheic keratosis,0.7472,1,marker,1,0,0,,,,,,ad3c96c7493915d2
+1,117,do oceny,ISIC_0063308_crop.jpg,ISIC_0063308,IL_1947945,brak_IL_1947945,Seborrheic keratosis,0.7456,1,ramka,0,0,0,,,,,,e46f014f509715b7
+1,118,do oceny,ISIC_0012237_crop2.jpg,ISIC_0012237,brak_ISIC_0012237,brak_brak_ISIC_0012237,Seborrheic keratosis,0.7371,1,linijka,0,0,0,,,,,,b8d1c3b43dcba1b0
+1,119,do oceny,ISIC_0013841_crop2b.jpg,ISIC_0013841,IL_1872198,brak_IL_1872198,Seborrheic keratosis,0.7334,1,linijka,0,0,0,,,,,,acb281e51a9d38e7
+1,120,do oceny,ISIC_0012299_crop2b.jpg,ISIC_0012299,brak_ISIC_0012299,brak_brak_ISIC_0012299,Seborrheic keratosis,0.7332,1,linijka,0,0,0,,,,,,ab9dc4215ac6993e
+1,121,do oceny,ISIC_0072864_crop.jpg,ISIC_0072864,IL_8368688,brak_IL_8368688,Seborrheic keratosis,0.722,1,ramka,0,1,0,,,,,,914711dd153f417b
+1,122,do oceny,ISIC_3924603_crop2b.jpg,ISIC_3924603,brak_ISIC_3924603,brak_brak_ISIC_3924603,Seborrheic keratosis,0.7176,1,marker,0,0,0,,,,,,ba27d05a4f9dc119
+1,123,do oceny,ISIC_0065688_crop.jpg,ISIC_0065688,IL_7931854,brak_IL_7931854,Seborrheic keratosis,0.7132,1,ramka,0,0,0,,,,,,c48e5d2d747b8954
+1,124,do oceny,ISIC_1923570_crop2b.jpg,ISIC_1923570,brak_ISIC_1923570,brak_brak_ISIC_1923570,Seborrheic keratosis,0.7115,1,linijka,0,0,0,,,,,,b374d48eda91a12b
+1,125,do oceny,ISIC_8692144_crop2b.jpg,ISIC_8692144,IL_2280670,IP_2700722,Seborrheic keratosis,0.7073,1,marker,0,0,0,,,,,,bb95c23192738dcc
+1,126,do oceny,ISIC_0012199_crop2b.jpg,ISIC_0012199,brak_ISIC_0012199,brak_brak_ISIC_0012199,Seborrheic keratosis,0.7007,1,marker,0,0,0,,,,,,e43bc2a78fccc84c
+1,127,do oceny,ISIC_0012720_crop2b.jpg,ISIC_0012720,IL_1536778,brak_IL_1536778,Seborrheic keratosis,0.6951,1,linijka,0,0,0,,,,,,e62e9a95cf131d03
+1,128,do oceny,ISIC_0012440_crop2b.jpg,ISIC_0012440,brak_ISIC_0012440,brak_brak_ISIC_0012440,Seborrheic keratosis,0.6863,1,linijka,0,1,0,,,,,,b5838b3c2c4ce23f
+1,129,do oceny,ISIC_5215191_crop2b.jpg,ISIC_5215191,IL_7324322,IP_4263066,Seborrheic keratosis,0.6839,1,linijka,0,0,0,,,,,,fd5ac24dca4389a3
+1,130,do oceny,ISIC_0012719_crop2b.jpg,ISIC_0012719,IL_8015866,brak_IL_8015866,Seborrheic keratosis,0.6804,1,linijka,0,0,0,,,,,,e38fcc30308fc778
+1,131,do oceny,ISIC_0012323_crop2b.jpg,ISIC_0012323,brak_ISIC_0012323,brak_brak_ISIC_0012323,Seborrheic keratosis,0.6773,1,marker,0,0,0,,,,,,d7d2704f8aac89b8
+1,132,do oceny,ISIC_4616381_crop2b.jpg,ISIC_4616381,IL_2710987,IP_8666903,Seborrheic keratosis,0.6766,1,marker,0,0,0,,,,,,f896c3638bcc9c4c
+1,133,do oceny,ISIC_1396276_crop2b.jpg,ISIC_1396276,IL_7356025,IP_7610036,Seborrheic keratosis,0.6743,1,marker,1,0,0,,,,,,fc3887001ffc1bf0
+1,134,do oceny,ISIC_0066587_crop.jpg,ISIC_0066587,IL_3020503,brak_IL_3020503,Seborrheic keratosis,0.6732,1,ramka,0,0,0,,,,,,f592d16d15924567
+1,135,do oceny,ISIC_0065042_crop.jpg,ISIC_0065042,IL_2194487,brak_IL_2194487,Seborrheic keratosis,0.6707,1,ramka,0,0,0,,,,,,bdbfc0c1051e14cf
+1,136,do oceny,ISIC_0012103_crop2.jpg,ISIC_0012103,brak_ISIC_0012103,brak_brak_ISIC_0012103,Seborrheic keratosis,0.664,1,linijka,0,0,0,,,,,,f266ccd93136cc31
+1,137,do oceny,ISIC_0013089_crop2b.jpg,ISIC_0013089,IL_6975223,brak_IL_6975223,Seborrheic keratosis,0.6626,1,linijka,0,0,0,,,,,,e41999667598b571
+1,138,do oceny,ISIC_0061416_crop.jpg,ISIC_0061416,IL_8992666,brak_IL_8992666,Seborrheic keratosis,0.6547,1,ramka,0,0,0,,,,,,e14f94b0656f119e
+1,139,do oceny,ISIC_0012693_crop2b.jpg,ISIC_0012693,IL_1683647,brak_IL_1683647,Seborrheic keratosis,0.6542,1,linijka,0,0,0,,,,,,ef49851ed2bc3870
+1,140,do oceny,ISIC_3637224_crop2.jpg,ISIC_3637224,IL_3660522,IP_6148415,Seborrheic keratosis,0.6425,1,linijka,0,0,0,,,,,,f08f8b3234cc7b25
+1,141,do oceny,ISIC_0069454_crop.jpg,ISIC_0069454,IL_6305287,brak_IL_6305287,Seborrheic keratosis,0.6386,1,ramka,0,0,0,,,,,,b097c5e7158c513e
+1,142,do oceny,ISIC_0012757_crop2.jpg,ISIC_0012757,IL_0659394,brak_IL_0659394,Seborrheic keratosis,0.631,1,linijka,0,0,0,,,,,,ee989365339a646a
+1,143,do oceny,ISIC_2788756_crop2b.jpg,ISIC_2788756,brak_ISIC_2788756,brak_brak_ISIC_2788756,Seborrheic keratosis,0.6307,1,marker,0,0,0,,,,,,bb2e94b14c3cc2cd
+1,144,do oceny,ISIC_0012856_crop2b.jpg,ISIC_0012856,IL_3940973,brak_IL_3940973,Seborrheic keratosis,0.6286,1,linijka,0,0,0,,,,,,bbb1c4c6323ccf30
+1,145,do oceny,ISIC_0013817_crop2b.jpg,ISIC_0013817,IL_5540127,brak_IL_5540127,Seborrheic keratosis,0.6271,1,linijka,0,0,0,,,,,,ec91d0e0cfcb1c1d
+1,146,do oceny,ISIC_4155700_crop2b.jpg,ISIC_4155700,brak_ISIC_4155700,brak_brak_ISIC_4155700,Seborrheic keratosis,0.6263,1,marker,0,0,0,,,,,,e841c73e1e27c3e1
+1,147,do oceny,ISIC_0012884_crop2b.jpg,ISIC_0012884,IL_4040860,brak_IL_4040860,Seborrheic keratosis,0.6241,1,linijka,0,0,0,,,,,,b4b2cb6c9d4db01c
+1,148,do oceny,ISIC_0070082_crop.jpg,ISIC_0070082,IL_8100451,brak_IL_8100451,Seborrheic keratosis,0.6195,1,ramka,0,0,0,,,,,,957dc0b705cb107e
+1,149,do oceny,ISIC_0014264_crop2b.jpg,ISIC_0014264,IL_8223171,brak_IL_8223171,Seborrheic keratosis,0.6146,1,linijka,0,1,0,,,,,,fc64c7981e297a31
+1,150,do oceny,ISIC_0061439_crop.jpg,ISIC_0061439,IL_1888401,brak_IL_1888401,Seborrheic keratosis,0.6067,1,ramka,0,0,0,,,,,,b18fc53a10cc55d7
+1,151,do oceny,ISIC_0013493_crop2b.jpg,ISIC_0013493,IL_1745117,brak_IL_1745117,Seborrheic keratosis,0.606,1,linijka,0,0,0,,,,,,e5999a6698324d67
+1,152,do oceny,ISIC_0055955_crop.jpg,ISIC_0055955,IL_0783996,brak_IL_0783996,Seborrheic keratosis,0.6013,1,ramka,0,0,0,,,,,,b531c5cd117344f3
+1,153,do oceny,ISIC_0071573_crop.jpg,ISIC_0071573,IL_0640005,brak_IL_0640005,Seborrheic keratosis,0.591,1,ramka,0,1,0,,,,,,e49f516641db14c7
+1,154,do oceny,ISIC_0013977_crop2b.jpg,ISIC_0013977,IL_7332899,brak_IL_7332899,Seborrheic keratosis,0.5897,1,marker,1,1,0,,,,,,a7a491f33c0ff089
+1,155,do oceny,ISIC_0057789_crop.jpg,ISIC_0057789,IL_9555076,brak_IL_9555076,Seborrheic keratosis,0.5873,1,ramka,0,0,0,,,,,,b135cdc964655157
+1,156,do oceny,ISIC_0012952_crop2.jpg,ISIC_0012952,IL_4299283,brak_IL_4299283,Seborrheic keratosis,0.5811,1,marker,0,1,0,,,,,,b45a9a6025b29ecf
+1,157,do oceny,ISIC_0022739.jpg,ISIC_0022739,brak_ISIC_0022739,IP_3768420,Seborrheic keratosis,0.575,0,,0,1,0,,,,,,c5cd50b0171f3fc8
+1,158,do oceny,ISIC_0022743.jpg,ISIC_0022743,brak_ISIC_0022743,IP_3768420,Seborrheic keratosis,0.5746,0,,0,1,0,,,,,,d46e42b11d1bdbc1
+1,159,do oceny,ISIC_0012452_crop2b.jpg,ISIC_0012452,brak_ISIC_0012452,brak_brak_ISIC_0012452,Seborrheic keratosis,0.5672,1,linijka,0,0,0,,,,,,ff0e84b50e4a72a5
+1,160,do oceny,ISIC_8026339_crop2.jpg,ISIC_8026339,IL_1048989,IP_2139548,Seborrheic keratosis,0.5671,1,linijka,0,1,0,,,,,,f54e8a108fd16799
+1,161,do oceny,ISIC_0062555_crop.jpg,ISIC_0062555,IL_0957509,brak_IL_0957509,Seborrheic keratosis,0.5662,1,ramka,0,0,0,,,,,,851409d9557754df
+1,162,do oceny,ISIC_4939497.jpg,ISIC_4939497,IL_0831038,IP_8915476,Seborrheic keratosis,0.5649,0,,0,0,0,,,,,,c07719d94466579b
+1,163,do oceny,ISIC_0067740_crop.jpg,ISIC_0067740,IL_9384135,brak_IL_9384135,Seborrheic keratosis,0.558,1,ramka,0,0,0,,,,,,a45399dc651b1766
+1,164,do oceny,ISIC_8767904_crop2.jpg,ISIC_8767904,IL_4959789,IP_2248025,Seborrheic keratosis,0.5486,1,linijka,0,1,0,,,,,,a0d9c7839f4e2dc4
+1,165,do oceny,ISIC_0054037_crop2.jpg,ISIC_0054037,IL_6583023,brak_IL_6583023,Seborrheic keratosis,0.5484,1,marker,1,0,0,,,,,,f360dc8bcc733318
+1,166,do oceny,ISIC_0053614.jpg,ISIC_0053614,IL_3430261,brak_IL_3430261,Seborrheic keratosis,0.5477,0,,0,0,0,,,,,,ba6bc09c63c23e6c
+1,167,do oceny,ISIC_0064144_crop.jpg,ISIC_0064144,IL_5866827,brak_IL_5866827,Seborrheic keratosis,0.5442,1,ramka,1,0,0,,,,,,850f54394761d9f6
+1,168,do oceny,ISIC_0069981.jpg,ISIC_0069981,IL_7149776,brak_IL_7149776,Seborrheic keratosis,0.5429,0,,0,1,0,,,,,,f9f2d528c825649e
+1,169,do oceny,ISIC_0066737.jpg,ISIC_0066737,IL_5618974,brak_IL_5618974,Seborrheic keratosis,0.5343,0,,0,0,0,,,,,,ee60d56f868c7891
+1,170,do oceny,ISIC_0063156_crop.jpg,ISIC_0063156,IL_7424222,brak_IL_7424222,Seborrheic keratosis,0.5274,1,ramka,0,1,0,,,,,,c019d4b5543f05ef
+1,171,do oceny,ISIC_0014247_crop2b.jpg,ISIC_0014247,IL_3456884,brak_IL_3456884,Seborrheic keratosis,0.5268,1,linijka,0,0,0,,,,,,b938c6ce4e3131ae
+1,172,do oceny,ISIC_6098213_crop2.jpg,ISIC_6098213,IL_5683405,IP_4615697,Seborrheic keratosis,0.5264,1,linijka,0,1,0,,,,,,ed2a95936e6f1190
+1,173,do oceny,ISIC_0069623_crop.jpg,ISIC_0069623,IL_7223614,brak_IL_7223614,Seborrheic keratosis,0.5261,1,ramka,0,0,0,,,,,,b12bc03f15c1c57b
+1,174,do oceny,ISIC_0062885.jpg,ISIC_0062885,IL_2154955,brak_IL_2154955,Seborrheic keratosis,0.524,0,,0,1,0,,,,,,fd9395e445d050f8
+1,175,do oceny,ISIC_0012372_crop2b.jpg,ISIC_0012372,brak_ISIC_0012372,brak_brak_ISIC_0012372,Seborrheic keratosis,0.5224,1,marker,1,1,0,,,,,,bc1c9fc3e1e1d070
+1,176,do oceny,ISIC_3047981_crop2b.jpg,ISIC_3047981,IL_2811931,IP_9147830,Seborrheic keratosis,0.5154,1,marker,1,0,0,,,,,,b95d94b08e0f497c
+1,177,do oceny,ISIC_0012527_crop2b.jpg,ISIC_0012527,brak_ISIC_0012527,brak_brak_ISIC_0012527,Seborrheic keratosis,0.5116,1,linijka,0,1,0,,,,,,fa1ac464bbc6c199
+1,178,do oceny,ISIC_0066108_crop.jpg,ISIC_0066108,IL_0261533,brak_IL_0261533,Seborrheic keratosis,0.511,1,ramka,0,0,0,,,,,,914f453951c6477b
+1,179,do oceny,ISIC_0070127_crop.jpg,ISIC_0070127,IL_3249130,brak_IL_3249130,Seborrheic keratosis,0.5106,1,ramka,0,1,0,,,,,,b09cc55715d6156b
+1,180,do oceny,ISIC_0063646_crop.jpg,ISIC_0063646,IL_7604519,brak_IL_7604519,Seborrheic keratosis,0.5083,1,ramka,0,1,0,,,,,,d16f459931e6445b
+1,181,do oceny,ISIC_0062595_crop.jpg,ISIC_0062595,IL_7435703,brak_IL_7435703,Seborrheic keratosis,0.5081,1,ramka,1,1,0,,,,,,951654f310cc55f7
+1,182,do oceny,ISIC_0064687.jpg,ISIC_0064687,IL_0235184,brak_IL_0235184,Seborrheic keratosis,0.5059,0,,0,0,0,,,,,,b7ccc013983ec7e1
+1,183,do oceny,ISIC_0014526_crop2b.jpg,ISIC_0014526,IL_5052767,brak_IL_5052767,Seborrheic keratosis,0.504,1,linijka,0,1,0,,,,,,b6b5cbcc30b14b13
+1,184,do oceny,ISIC_0021596_crop2b.jpg,ISIC_0021596,brak_ISIC_0021596,IP_4588169,Seborrheic keratosis,0.4986,1,linijka,0,1,0,,,,,,ed3311cd069e9663
+1,185,do oceny,ISIC_0012785_crop2.jpg,ISIC_0012785,IL_3558276,brak_IL_3558276,Seborrheic keratosis,0.4984,1,linijka,0,0,0,,,,,,ed2792c36a6474b1
+1,186,do oceny,ISIC_0022434.jpg,ISIC_0022434,brak_ISIC_0022434,IP_8989384,Seborrheic keratosis,0.4968,0,,0,1,0,,,,,,91d1c6c75918dcec
+1,187,do oceny,ISIC_0737161.jpg,ISIC_0737161,brak_ISIC_0737161,brak_brak_ISIC_0737161,Seborrheic keratosis,0.4966,0,,0,0,0,,,,,,91f746d833194ecc
+1,188,do oceny,ISIC_0060432_crop.jpg,ISIC_0060432,IL_4674241,brak_IL_4674241,Seborrheic keratosis,0.4961,1,ramka,0,1,0,,,,,,95964534551b55cf
+1,189,do oceny,ISIC_0072721_crop.jpg,ISIC_0072721,IL_6433872,brak_IL_6433872,Seborrheic keratosis,0.4951,1,ramka,0,1,0,,,,,,807755d54577445e
+1,190,do oceny,ISIC_0064971.jpg,ISIC_0064971,IL_6262884,brak_IL_6262884,Seborrheic keratosis,0.4942,0,,0,1,0,,,,,,c52f90531159477f
+1,191,do oceny,ISIC_0055645_crop.jpg,ISIC_0055645,IL_0738747,brak_IL_0738747,Seborrheic keratosis,0.4904,1,ramka,0,0,0,,,,,,a1135c5751f54477
+1,192,do oceny,ISIC_0902701.jpg,ISIC_0902701,brak_ISIC_0902701,brak_brak_ISIC_0902701,Seborrheic keratosis,0.4897,0,,0,0,0,,,,,,9117562a67371d17
+1,193,do oceny,ISIC_0066721_crop.jpg,ISIC_0066721,IL_6059506,brak_IL_6059506,Seborrheic keratosis,0.4882,1,ramka,0,0,0,,,,,,e567c47c119b11d9
+1,194,do oceny,ISIC_0014535_crop2b.jpg,ISIC_0014535,IL_3052131,brak_IL_3052131,Seborrheic keratosis,0.4878,1,linijka,0,1,0,,,,,,fdea80478e98cbd0
+1,195,do oceny,ISIC_0059223_crop.jpg,ISIC_0059223,IL_3271302,brak_IL_3271302,Seborrheic keratosis,0.4864,1,ramka,0,1,0,,,,,,9415d575551754c7
+1,196,do oceny,ISIC_0056693_crop.jpg,ISIC_0056693,IL_4015565,brak_IL_4015565,Seborrheic keratosis,0.4862,1,ramka,0,0,0,,,,,,91b844e711bc54f7
+1,197,do oceny,ISIC_0058497.jpg,ISIC_0058497,IL_1231311,brak_IL_1231311,Seborrheic keratosis,0.4861,0,,0,1,0,,,,,,d515c551155f51c7
+1,198,do oceny,ISIC_0013088.jpg,ISIC_0013088,IL_1912944,brak_IL_1912944,Seborrheic keratosis,0.4851,0,,0,1,0,,,,,,f7028dc83e22bb4d
+1,199,do oceny,ISIC_0067582_crop.jpg,ISIC_0067582,IL_0930595,brak_IL_0930595,Seborrheic keratosis,0.4842,1,ramka,0,0,0,,,,,,a130dccf71395467
+1,200,do oceny,ISIC_0056331.jpg,ISIC_0056331,IL_6172373,brak_IL_6172373,Seborrheic keratosis,0.4841,0,,0,1,0,,,,,,eac2783f10af1a33
+1,201,do oceny,ISIC_0063810.jpg,ISIC_0063810,IL_9599504,brak_IL_9599504,Seborrheic keratosis,0.4837,0,,0,0,0,,,,,,afc4963bc03fc164
+1,202,do oceny,ISIC_0023030_crop.jpg,ISIC_0023030,brak_ISIC_0023030,IP_1159951,Seborrheic keratosis,0.4833,1,ramka,0,1,0,,,,,,b14d86a74c9975c6
+1,203,do oceny,ISIC_0069304_crop.jpg,ISIC_0069304,IL_4287400,brak_IL_4287400,Seborrheic keratosis,0.4831,1,ramka,0,1,0,,,,,,9537459955d45173
+1,204,do oceny,ISIC_0015928.jpg,ISIC_0015928,brak_ISIC_0015928,brak_brak_ISIC_0015928,Seborrheic keratosis,0.481,0,,1,0,0,,,,,,a135c4da5bcd4565
+1,205,do oceny,ISIC_0014273_crop2.jpg,ISIC_0014273,IL_7611023,brak_IL_7611023,Seborrheic keratosis,0.4807,1,linijka,0,1,0,,,,,,f58cc3e00dbe34c9
+1,206,do oceny,ISIC_0012134.jpg,ISIC_0012134,brak_ISIC_0012134,brak_brak_ISIC_0012134,Seborrheic keratosis,0.4805,0,,0,1,0,,,,,,bd88d08bc6c99f2c
+1,207,do oceny,ISIC_9221004.jpg,ISIC_9221004,IL_6500432,IP_7270568,Seborrheic keratosis,0.4801,0,,0,1,0,,,,,,953f552245ee4536
+1,208,do oceny,ISIC_0055472_crop.jpg,ISIC_0055472,IL_3927833,brak_IL_3927833,Seborrheic keratosis,0.4801,1,ramka,0,1,0,,,,,,91ff3704c138768d
+1,209,do oceny,ISIC_5402119.jpg,ISIC_5402119,IL_4733825,IP_7270568,Seborrheic keratosis,0.4798,0,,0,1,0,,,,,,d50355c714c54e77
+1,210,do oceny,ISIC_0012329.jpg,ISIC_0012329,brak_ISIC_0012329,brak_brak_ISIC_0012329,Seborrheic keratosis,0.4797,0,,0,1,0,,,,,,f1ec0ad02fdd21ac
+1,211,do oceny,ISIC_0014576.jpg,ISIC_0014576,brak_ISIC_0014576,brak_brak_ISIC_0014576,Seborrheic keratosis,0.4784,0,,0,0,0,,,,,,c14948495bfe96b6
+1,212,do oceny,ISIC_0013635_crop2.jpg,ISIC_0013635,IL_8655395,brak_IL_8655395,Seborrheic keratosis,0.4767,1,linijka,0,1,0,,,,,,e6f0cbc6a704b417
+1,213,do oceny,ISIC_0064136_crop.jpg,ISIC_0064136,IL_9078845,brak_IL_9078845,Seborrheic keratosis,0.4756,1,ramka,0,1,0,,,,,,a4cfd1f41133541f
+1,214,do oceny,ISIC_0061383_crop.jpg,ISIC_0061383,IL_4480615,brak_IL_4480615,Seborrheic keratosis,0.4755,1,ramka,1,0,0,,,,,,907344cf053a537f
+1,215,do oceny,ISIC_8400705_crop2.jpg,ISIC_8400705,brak_ISIC_8400705,brak_brak_ISIC_8400705,Seborrheic keratosis,0.4746,1,marker,1,0,0,,,,,,e91792e89e2cc9e1
+1,216,do oceny,ISIC_0067634_crop.jpg,ISIC_0067634,IL_0682521,brak_IL_0682521,Seborrheic keratosis,0.4742,1,ramka,0,1,0,,,,,,c4b541d5055f555d
+1,217,do oceny,ISIC_0067587_crop.jpg,ISIC_0067587,IL_9336881,brak_IL_9336881,Seborrheic keratosis,0.4739,1,ramka,0,1,0,,,,,,e09784c311fc55f3
+1,218,do oceny,ISIC_0071833.jpg,ISIC_0071833,IL_6197441,brak_IL_6197441,Seborrheic keratosis,0.4737,0,,0,1,0,,,,,,f71ddc0ac425338b
+1,219,do oceny,ISIC_1516577.jpg,ISIC_1516577,brak_ISIC_1516577,brak_brak_ISIC_1516577,Seborrheic keratosis,0.4736,0,,0,0,0,,,,,,906a5fb50d3c4d33
+1,220,do oceny,ISIC_0065399_crop.jpg,ISIC_0065399,IL_4204830,brak_IL_4204830,Seborrheic keratosis,0.4731,1,ramka,0,0,0,,,,,,9175445f115744df
+1,221,do oceny,ISIC_0014570.jpg,ISIC_0014570,brak_ISIC_0014570,brak_brak_ISIC_0014570,Seborrheic keratosis,0.4689,0,,0,0,0,,,,,,d4fd01836666d9d2
+1,222,do oceny,ISIC_0014554.jpg,ISIC_0014554,IL_8468914,brak_IL_8468914,Seborrheic keratosis,0.4674,0,,0,1,0,,,,,,c416119949db773d
+1,223,do oceny,ISIC_0023129.jpg,ISIC_0023129,brak_ISIC_0023129,IP_5370940,Seborrheic keratosis,0.4666,0,,1,0,0,,,,,,e42f9a38d99c2663
+1,224,do oceny,ISIC_1322621.jpg,ISIC_1322621,IL_7955356,IP_7826462,Seborrheic keratosis,0.4649,0,,0,1,0,,,,,,d554516a554ed6aa
+1,225,do oceny,ISIC_0062835.jpg,ISIC_0062835,IL_2207570,brak_IL_2207570,Seborrheic keratosis,0.464,0,,0,0,0,,,,,,e5989867962c5b66
+1,226,do oceny,ISIC_7575644.jpg,ISIC_7575644,IL_2287607,IP_4297939,Seborrheic keratosis,0.4615,0,,0,1,0,,,,,,e49114d6661dc77a
+1,227,do oceny,ISIC_0014504_crop2.jpg,ISIC_0014504,IL_7134185,brak_IL_7134185,Seborrheic keratosis,0.4597,1,linijka,0,1,0,,,,,,f04b9fe338413347
+1,228,do oceny,ISIC_9503013.jpg,ISIC_9503013,IL_4918224,brak_IL_4918224,Seborrheic keratosis,0.4573,0,,0,0,0,,,,,,c67e9ca5abc047a1
+1,229,do oceny,ISIC_0014578.jpg,ISIC_0014578,brak_ISIC_0014578,brak_brak_ISIC_0014578,Seborrheic keratosis,0.4562,0,,0,0,0,,,,,,d45610a9afaf505b
+1,230,do oceny,ISIC_1760258_crop.jpg,ISIC_1760258,IL_7629840,IP_0991357,Seborrheic keratosis,0.4547,1,ramka,1,0,0,,,,,,b111c5c1737666d5
+1,231,do oceny,ISIC_6478713_crop.jpg,ISIC_6478713,IL_3063049,IP_6610729,Seborrheic keratosis,0.4508,1,ramka,0,1,0,,,,,,d03b45cf40ea14fd
+1,232,do oceny,ISIC_0073048_crop.jpg,ISIC_0073048,IL_1428050,brak_IL_1428050,Seborrheic keratosis,0.4503,1,ramka,0,1,0,,,,,,85d2455f1585517f
+1,233,do oceny,ISIC_4113553.jpg,ISIC_4113553,IL_3982236,brak_IL_3982236,Seborrheic keratosis,0.4495,0,,0,1,0,,,,,,b1671ab54c987746
+1,234,do oceny,ISIC_0013083.jpg,ISIC_0013083,IL_8531029,brak_IL_8531029,Seborrheic keratosis,0.4473,0,,0,1,0,,,,,,9788fe02b2ea9ae8
+1,235,do oceny,ISIC_0061892_crop.jpg,ISIC_0061892,IL_6881599,brak_IL_6881599,Seborrheic keratosis,0.444,1,ramka,0,0,0,,,,,,8577902f059c557d
+1,236,do oceny,ISIC_9370126.jpg,ISIC_9370126,IL_6157521,brak_IL_6157521,Seborrheic keratosis,0.4312,0,,0,1,0,,,,,,d8e0a1f675b30587
+1,237,do oceny,ISIC_0023207.jpg,ISIC_0023207,brak_ISIC_0023207,IP_0711919,Seborrheic keratosis,0.4285,0,,0,0,0,,,,,,91bb4ecd18397287
+1,238,do oceny,ISIC_0012510.jpg,ISIC_0012510,brak_ISIC_0012510,brak_brak_ISIC_0012510,Seborrheic keratosis,0.4278,0,,0,1,0,,,,,,b5c5f515c591d115
+1,239,do oceny,ISIC_7743612_crop.jpg,ISIC_7743612,IL_5266256,IP_9949131,Seborrheic keratosis,0.4268,1,ramka,1,0,0,,,,,,a26c67b43f4a08f3
+1,240,do oceny,ISIC_8924472.jpg,ISIC_8924472,brak_ISIC_8924472,brak_brak_ISIC_8924472,Seborrheic keratosis,0.4256,0,,1,0,0,,,,,,d5aa8b556aa94754
+1,241,do oceny,ISIC_0061370.jpg,ISIC_0061370,IL_3943250,brak_IL_3943250,Seborrheic keratosis,0.4249,0,,1,0,0,,,,,,956a9bc4a5aa43b5
+1,242,do oceny,ISIC_0014419_crop2b.jpg,ISIC_0014419,IL_9690818,brak_IL_9690818,Seborrheic keratosis,0.4229,1,linijka,0,1,0,,,,,,c9ab919597860e5b
+1,243,do oceny,ISIC_0012359.jpg,ISIC_0012359,brak_ISIC_0012359,brak_brak_ISIC_0012359,Seborrheic keratosis,0.422,0,,0,1,0,,,,,,e5f3926286c8dd32
+1,244,do oceny,ISIC_0065770.jpg,ISIC_0065770,IL_3962035,brak_IL_3962035,Seborrheic keratosis,0.4206,0,,0,0,0,,,,,,87fc801ff007dfc0
+1,245,do oceny,ISIC_0021766.jpg,ISIC_0021766,brak_ISIC_0021766,IP_0372518,Seborrheic keratosis,0.4194,0,,0,0,0,,,,,,ecbc922df2c16c16
+1,246,do oceny,ISIC_0820400.jpg,ISIC_0820400,IL_9417612,IP_3174780,Seborrheic keratosis,0.4191,0,,1,0,0,,,,,,91391c3331cc3e77
+1,247,do oceny,ISIC_0021000.jpg,ISIC_0021000,brak_ISIC_0021000,IP_0734753,Seborrheic keratosis,0.4117,0,,0,0,0,,,,,,a64c4873cc66997e
+1,248,do oceny,ISIC_7968881_crop.jpg,ISIC_7968881,brak_ISIC_7968881,brak_brak_ISIC_7968881,Seborrheic keratosis,0.4074,1,ramka,0,1,0,,,,,,811f4f1932734df2
+1,249,do oceny,ISIC_2554103.jpg,ISIC_2554103,IL_2015219,brak_IL_2015219,Seborrheic keratosis,0.4072,0,,0,1,0,,,,,,b6d81ce643833739
+1,250,do oceny,ISIC_0014310.jpg,ISIC_0014310,IL_2921200,brak_IL_2921200,Seborrheic keratosis,0.3972,0,,0,0,0,,,,,,97885d33558c772a
+1,251,do oceny,ISIC_0058532.jpg,ISIC_0058532,IL_9105864,brak_IL_9105864,Seborrheic keratosis,0.394,0,,0,0,0,,,,,,becbf0b581b4d058
+1,252,do oceny,ISIC_0023209.jpg,ISIC_0023209,brak_ISIC_0023209,IP_0711919,Seborrheic keratosis,0.3938,0,,0,0,0,,,,,,e68799db232c88cb
+1,253,do oceny,ISIC_0069806.jpg,ISIC_0069806,IL_1604115,brak_IL_1604115,Seborrheic keratosis,0.3862,0,,0,0,0,,,,,,e59c93300ce7619f
+1,254,do oceny,ISIC_0022802.jpg,ISIC_0022802,brak_ISIC_0022802,IP_2697035,Seborrheic keratosis,0.3846,0,,1,1,0,,,,,,95dc09f027cc1d97
+1,255,do oceny,ISIC_8366863.jpg,ISIC_8366863,IL_0295689,brak_IL_0295689,Seborrheic keratosis,0.3843,0,,1,1,0,,,,,,c40c5b3f619d33e8
+1,256,do oceny,ISIC_0012704_crop2b.jpg,ISIC_0012704,IL_4229464,brak_IL_4229464,Seborrheic keratosis,0.3804,1,marker,1,1,0,,,,,,e6381a3399c6c7e1
+1,257,do oceny,ISIC_0056829.jpg,ISIC_0056829,IL_7007842,brak_IL_7007842,Seborrheic keratosis,0.3721,0,,1,1,0,,,,,,d55d55d5046e1372
+1,258,do oceny,ISIC_3784911.jpg,ISIC_3784911,IL_0476444,IP_3634181,Seborrheic keratosis,0.3659,0,,1,0,0,,,,,,c54c1693056d2dbf
+1,259,do oceny,ISIC_3661670.jpg,ISIC_3661670,IL_4676732,brak_IL_4676732,Seborrheic keratosis,0.3617,0,,0,1,0,,,,,,c4ea59e4705a99b6
+1,260,do oceny,ISIC_0066857_crop.jpg,ISIC_0066857,IL_8327938,brak_IL_8327938,Seborrheic keratosis,0.3596,1,ramka,0,1,0,,,,,,f4e5147511c5519f
+1,261,do oceny,ISIC_0014572.jpg,ISIC_0014572,brak_ISIC_0014572,brak_brak_ISIC_0014572,Seborrheic keratosis,0.3576,0,,0,0,0,,,,,,d57648c9236644df
+1,262,do oceny,ISIC_0060899.jpg,ISIC_0060899,IL_6588980,brak_IL_6588980,Seborrheic keratosis,0.3491,0,,0,0,0,,,,,,e16b05353536723b
+1,263,do oceny,ISIC_0060173.jpg,ISIC_0060173,IL_3054035,brak_IL_3054035,Seborrheic keratosis,0.344,0,,0,1,0,,,,,,818bc4f32cd55be2
+1,264,do oceny,ISIC_0063368.jpg,ISIC_0063368,IL_8747847,brak_IL_8747847,Seborrheic keratosis,0.3371,0,,0,1,0,,,,,,d547511345db16ce
+1,265,do oceny,ISIC_8738126.jpg,ISIC_8738126,IL_7749635,brak_IL_7749635,Seborrheic keratosis,0.3321,0,,0,1,0,,,,,,83981f676e163699
+1,266,do oceny,ISIC_3610783.jpg,ISIC_3610783,IL_6134694,IP_9147830,Seborrheic keratosis,0.3316,0,,1,0,0,,,,,,d1a94cb631364ced
+1,267,do oceny,ISIC_0021582.jpg,ISIC_0021582,brak_ISIC_0021582,IP_7719949,Seborrheic keratosis,0.315,0,,1,1,0,,,,,,879e4c9a229d09f7
+1,268,do oceny,ISIC_0071545_crop.jpg,ISIC_0071545,IL_3574424,brak_IL_3574424,Seborrheic keratosis,0.315,1,ramka,1,0,0,,,,,,a0bfc46f01b504df
+1,269,do oceny,ISIC_0014179_crop2b.jpg,ISIC_0014179,IL_1350827,brak_IL_1350827,Seborrheic keratosis,0.3126,1,linijka,0,1,0,,,,,,b86d863f9a92b309
+1,270,do oceny,ISIC_3086392.jpg,ISIC_3086392,IL_3118367,IP_4072087,Seborrheic keratosis,0.3116,0,,1,0,0,,,,,,85ef1d1e124f0ce3
+1,271,do oceny,ISIC_0066803_crop.jpg,ISIC_0066803,IL_8977200,brak_IL_8977200,Seborrheic keratosis,0.3092,1,ramka,0,1,0,,,,,,849a11c7457d15ef
+1,272,do oceny,ISIC_0070683.jpg,ISIC_0070683,IL_2837255,brak_IL_2837255,Seborrheic keratosis,0.3034,0,,0,1,0,,,,,,e55dd03e45d1143e
+1,273,do oceny,ISIC_0022716.jpg,ISIC_0022716,brak_ISIC_0022716,IP_5408677,Seborrheic keratosis,0.297,0,,1,1,0,,,,,,f0ce8c497f342395
+1,274,do oceny,ISIC_8726132.jpg,ISIC_8726132,IL_9331050,brak_IL_9331050,Seborrheic keratosis,0.2893,0,,0,1,0,,,,,,f5559c3958563855
+1,275,do oceny,ISIC_0061528_crop.jpg,ISIC_0061528,IL_1609296,brak_IL_1609296,Seborrheic keratosis,0.2861,1,ramka,1,0,0,,,,,,f48fc17115c7541e
+1,276,do oceny,ISIC_0012245.jpg,ISIC_0012245,brak_ISIC_0012245,brak_brak_ISIC_0012245,Seborrheic keratosis,0.2563,0,,1,1,0,,,,,,800281af8d7757bf
+1,277,do oceny,ISIC_0063460.jpg,ISIC_0063460,IL_4248644,brak_IL_4248644,Seborrheic keratosis,0.2532,0,,1,1,0,,,,,,b827c73d0e64650f
+3,0,zaakceptowany,ISIC_0018339.jpg,ISIC_0018339,brak_ISIC_0018339,IP_2305343,Melanoma in situ,0.9674,0,,0,0,1,2.0,akceptuj,,,,a5b8c4179ee21acd
+3,1,zaakceptowany,ISIC_3931577.jpg,ISIC_3931577,IL_4653785,brak_IL_4653785,Melanoma in situ,0.923,0,,0,0,1,2.0,akceptuj,,,,e576919dcc489696
+3,2,zaakceptowany,ISIC_2290741.jpg,ISIC_2290741,brak_ISIC_2290741,IP_7031883,Melanoma in situ,0.9229,0,,0,0,1,2.0,akceptuj,,,,908dc53639e325cf
+3,3,zaakceptowany,ISIC_1801591.jpg,ISIC_1801591,IL_5941947,brak_IL_5941947,Melanoma in situ,0.9021,0,,0,0,1,2.0,akceptuj,,,,fa58c13d85e187ca
+3,4,zaakceptowany,ISIC_7756238.jpg,ISIC_7756238,brak_ISIC_7756238,IP_5147061,Melanoma in situ,0.8961,0,,0,0,1,2.0,akceptuj,,,,c4dd9b66644c649b
+3,5,zaakceptowany,ISIC_0019315.jpg,ISIC_0019315,brak_ISIC_0019315,IP_9509536,Melanoma in situ,0.8854,0,,0,0,1,2.0,akceptuj,,,,c0da879d99355a66
+3,6,zaakceptowany,ISIC_0021480.jpg,ISIC_0021480,brak_ISIC_0021480,IP_0152871,Melanoma in situ,0.8824,0,,0,0,1,2.0,akceptuj,,,,f4c3cb3c646332c6
+3,7,zaakceptowany,ISIC_0020491.jpg,ISIC_0020491,brak_ISIC_0020491,IP_6711165,Melanoma in situ,0.8713,0,,0,0,1,2.0,akceptuj,,,,94a6cb9a799163c6
+3,8,zaakceptowany,ISIC_0012630.jpg,ISIC_0012630,brak_ISIC_0012630,brak_brak_ISIC_0012630,Melanoma in situ,0.8691,0,,0,0,1,2.0,akceptuj,,,,fde7d036c318c492
+3,9,zaakceptowany,ISIC_6809586.jpg,ISIC_6809586,IL_1890669,IP_1173567,Melanoma in situ,0.8656,0,,0,0,1,2.0,akceptuj,,,,90f14fce70cb6670
+3,10,zaakceptowany,ISIC_2914164.jpg,ISIC_2914164,IL_6961931,IP_4527778,Melanoma in situ,0.8595,0,,0,0,1,2.0,akceptuj,,,,e08cd87b213363ed
+3,11,zaakceptowany,ISIC_0022662.jpg,ISIC_0022662,brak_ISIC_0022662,IP_5801453,Melanoma in situ,0.8534,0,,0,0,1,2.0,akceptuj,,,,f6729dccc9793030
+3,12,zaakceptowany,ISIC_0022570.jpg,ISIC_0022570,brak_ISIC_0022570,IP_2048981,Melanoma in situ,0.8499,0,,0,0,1,2.0,akceptuj,,,,f194965b244f86b6
+3,13,zaakceptowany,ISIC_6941420.jpg,ISIC_6941420,IL_9321885,brak_IL_9321885,Melanoma in situ,0.8447,0,,0,0,1,2.0,akceptuj,,,,e43186cf99c2de2c
+3,14,zaakceptowany,ISIC_6293492.jpg,ISIC_6293492,IL_6622693,brak_IL_6622693,Melanoma in situ,0.843,0,,0,0,1,2.0,akceptuj,,,,e4de9264c3394cdc
+3,15,zaakceptowany,ISIC_0046917.jpg,ISIC_0046917,brak_ISIC_0046917,brak_brak_ISIC_0046917,Melanoma in situ,0.8339,0,,0,0,1,2.0,akceptuj,,,,b49bc1648ec73873
+3,16,zaakceptowany,ISIC_0046427.jpg,ISIC_0046427,brak_ISIC_0046427,brak_brak_ISIC_0046427,Melanoma in situ,0.8238,0,,0,0,1,2.0,akceptuj,,,,fb6a9484029bf54b
+3,17,zaakceptowany,ISIC_1751215.jpg,ISIC_1751215,brak_ISIC_1751215,IP_7031883,Melanoma in situ,0.8219,0,,0,0,1,2.0,akceptuj,,,,f15cc0371ee03d27
+3,18,zaakceptowany,ISIC_4141251.jpg,ISIC_4141251,IL_3995559,brak_IL_3995559,Melanoma in situ,0.8189,0,,0,0,1,2.0,akceptuj,,,,f364cc9932c2b95c
+3,19,zaakceptowany,ISIC_0247330.jpg,ISIC_0247330,IL_3206110,IP_3232631,Melanoma in situ,0.8178,0,,0,0,1,2.0,akceptuj,,,,8186862973766df3
+3,20,zaakceptowany,ISIC_0023787.jpg,ISIC_0023787,brak_ISIC_0023787,IP_5454096,Melanoma in situ,0.4765,0,,1,0,1,2.0,akceptuj,,,,905a4565133d357f
+3,21,do oceny,ISIC_0013744.jpg,ISIC_0013744,IL_4534612,brak_IL_4534612,Melanoma in situ,0.9132,0,,0,0,0,,,,,,b2138d69ce87f306
+3,22,do oceny,ISIC_0010730.jpg,ISIC_0010730,brak_ISIC_0010730,brak_brak_ISIC_0010730,Melanoma in situ,0.8887,0,,0,0,0,,,,,,f517cc649b1e61c4
+3,23,do oceny,ISIC_0013626.jpg,ISIC_0013626,IL_1121923,brak_IL_1121923,Melanoma in situ,0.8828,0,,0,0,0,,,,,,b191cdc566349967
+3,24,do oceny,ISIC_0022602.jpg,ISIC_0022602,brak_ISIC_0022602,IP_4257000,Melanoma in situ,0.8385,0,,0,0,0,,,,,,e4b4d9e91a9572c8
+3,25,do oceny,ISIC_0022603.jpg,ISIC_0022603,brak_ISIC_0022603,IP_4257000,Melanoma in situ,0.8261,0,,0,0,0,,,,,,e537cc68961d6b88
+3,26,do oceny,ISIC_1012044.jpg,ISIC_1012044,brak_ISIC_1012044,IP_1066817,Melanoma in situ,0.815,0,,0,0,0,,,,,,f73259d85e93580c
+3,27,do oceny,ISIC_4146139.jpg,ISIC_4146139,IL_2659865,brak_IL_2659865,Melanoma in situ,0.815,0,,0,0,0,,,,,,ace0873d18da363b
+3,28,do oceny,ISIC_0046828.jpg,ISIC_0046828,brak_ISIC_0046828,brak_brak_ISIC_0046828,Melanoma in situ,0.8144,0,,0,0,0,,,,,,f5aec5805d1b72e0
+3,29,do oceny,ISIC_0021534.jpg,ISIC_0021534,brak_ISIC_0021534,IP_8206145,Melanoma in situ,0.8141,0,,0,0,0,,,,,,e46c98936bd9846d
+3,30,do oceny,ISIC_8605723.jpg,ISIC_8605723,IL_2366313,IP_2248025,Melanoma in situ,0.8118,0,,0,0,0,,,,,,819a0c67136d1b7f
+3,31,do oceny,ISIC_0010426.jpg,ISIC_0010426,brak_ISIC_0010426,brak_brak_ISIC_0010426,Melanoma in situ,0.8117,0,,0,0,0,,,,,,f6994d6418df51c4
+3,32,do oceny,ISIC_0011288.jpg,ISIC_0011288,brak_ISIC_0011288,brak_brak_ISIC_0011288,Melanoma in situ,0.8116,0,,0,0,0,,,,,,b262cd9c34ec9587
+3,33,do oceny,ISIC_0022000.jpg,ISIC_0022000,brak_ISIC_0022000,IP_4687048,Melanoma in situ,0.811,0,,0,0,0,,,,,,a5cc9e396d3644c6
+3,34,do oceny,ISIC_0013242.jpg,ISIC_0013242,IL_7145284,brak_IL_7145284,Melanoma in situ,0.8098,0,,0,1,0,,,,,,f5a39ccc7033c25c
+3,35,do oceny,ISIC_6255113.jpg,ISIC_6255113,IL_1282802,IP_1039004,Melanoma in situ,0.809,0,,0,1,0,,,,,,f5a1548755955355
+3,36,do oceny,ISIC_7702697.jpg,ISIC_7702697,IL_6292784,brak_IL_6292784,Melanoma in situ,0.8076,0,,0,0,0,,,,akceptuj,,bb7ad28d8c96304b
+3,37,do oceny,ISIC_4931396.jpg,ISIC_4931396,brak_ISIC_4931396,IP_3668187,Melanoma in situ,0.8062,0,,0,1,0,,,,,,ef6b652c902dd035
+3,38,do oceny,ISIC_1285798.jpg,ISIC_1285798,IL_3236486,brak_IL_3236486,Melanoma in situ,0.8054,0,,0,0,0,,,,akceptuj,,f93996c9ca869c0e
+3,39,do oceny,ISIC_1685962.jpg,ISIC_1685962,brak_ISIC_1685962,brak_brak_ISIC_1685962,Melanoma in situ,0.8049,0,,0,0,0,,,,,,d51b596466db0c6c
+3,40,do oceny,ISIC_0010648.jpg,ISIC_0010648,brak_ISIC_0010648,brak_brak_ISIC_0010648,Melanoma in situ,0.8032,0,,0,0,0,,,,,,91c9ce76393625cc
+3,41,do oceny,ISIC_1601532.jpg,ISIC_1601532,brak_ISIC_1601532,brak_brak_ISIC_1601532,Melanoma in situ,0.7997,0,,0,0,0,,,,,,dd4e902f871958a7
+3,42,do oceny,ISIC_0013672.jpg,ISIC_0013672,IL_4775391,brak_IL_4775391,Melanoma in situ,0.7983,0,,0,0,0,,,,,,e194946362dd9937
+3,43,do oceny,ISIC_0014542.jpg,ISIC_0014542,IL_8604445,brak_IL_8604445,Melanoma in situ,0.7978,0,,0,1,0,,,,,,e0ef12f4047b9366
+3,44,do oceny,ISIC_1818238.jpg,ISIC_1818238,brak_ISIC_1818238,brak_brak_ISIC_1818238,Melanoma in situ,0.7963,0,,0,0,0,,,,,,d14618cc0d73373f
+3,45,do oceny,ISIC_0023575.jpg,ISIC_0023575,brak_ISIC_0023575,IP_4065148,Melanoma in situ,0.7959,0,,0,0,0,,,,,,e2f4952b59a4669c
+3,46,do oceny,ISIC_0010860.jpg,ISIC_0010860,brak_ISIC_0010860,brak_brak_ISIC_0010860,Melanoma in situ,0.7926,0,,0,0,0,,,,,,b464cb939c99396c
+3,47,do oceny,ISIC_6584579.jpg,ISIC_6584579,IL_0117335,IP_4130585,Melanoma in situ,0.7923,0,,0,0,0,,,,,,81ff097367da08cc
+3,48,do oceny,ISIC_0010466.jpg,ISIC_0010466,brak_ISIC_0010466,brak_brak_ISIC_0010466,Melanoma in situ,0.7921,0,,0,0,0,,,,,,d1cc4d3336cd3866
+3,49,do oceny,ISIC_2720971.jpg,ISIC_2720971,IL_7802385,IP_9373614,Melanoma in situ,0.7917,0,,0,0,0,,,,,,b359cd64649b3391
+3,50,do oceny,ISIC_0010796.jpg,ISIC_0010796,brak_ISIC_0010796,brak_brak_ISIC_0010796,Melanoma in situ,0.7916,0,,0,0,0,,,,,,b1cc91274e9c6769
+3,51,do oceny,ISIC_0024121.jpg,ISIC_0024121,brak_ISIC_0024121,IP_3509467,Melanoma in situ,0.7899,0,,0,0,0,,,,,,ad1bc4a782e45cc7
+3,52,do oceny,ISIC_8806986.jpg,ISIC_8806986,brak_ISIC_8806986,brak_brak_ISIC_8806986,Melanoma in situ,0.7876,0,,0,1,0,,,,,,c5a4435d53877571
+3,53,do oceny,ISIC_9445977.jpg,ISIC_9445977,IL_4402356,brak_IL_4402356,Melanoma in situ,0.7872,0,,0,0,0,,,,,,b6c7c1c6cd4ccc38
+3,54,do oceny,ISIC_0021481.jpg,ISIC_0021481,brak_ISIC_0021481,IP_0152871,Melanoma in situ,0.7867,0,,0,0,0,,,,,,d0c74fbc0c713297
+3,55,do oceny,ISIC_0022624.jpg,ISIC_0022624,brak_ISIC_0022624,IP_4052447,Melanoma in situ,0.7862,0,,0,0,0,,,,,,c47f596c739b44c0
+3,56,do oceny,ISIC_0016114.jpg,ISIC_0016114,brak_ISIC_0016114,brak_brak_ISIC_0016114,Melanoma in situ,0.7836,0,,0,0,0,,,,,,e6649966c9999399
+3,57,do oceny,ISIC_0009989.jpg,ISIC_0009989,brak_ISIC_0009989,brak_brak_ISIC_0009989,Melanoma in situ,0.7815,0,,0,1,0,,,,,,d54c41f745b4155b
+3,58,do oceny,ISIC_8912166.jpg,ISIC_8912166,IL_3058425,brak_IL_3058425,Melanoma in situ,0.7809,0,,0,0,0,,,,,,b6c9963cc3638d34
+3,59,do oceny,ISIC_0009908.jpg,ISIC_0009908,brak_ISIC_0009908,brak_brak_ISIC_0009908,Melanoma in situ,0.7808,0,,0,0,0,,,,,,c1b55573447f00fc
+3,60,zaakceptowany,ISIC_2415589.jpg,ISIC_2415589,IL_1016151,brak_IL_1016151,Melanoma Invasive,0.9665,0,,0,0,1,2.0,akceptuj,,,,ad1ac0b48707dff0
+3,61,zaakceptowany,ISIC_2515618.jpg,ISIC_2515618,brak_ISIC_2515618,IP_2981520,"Melanoma, NOS",0.965,0,,0,0,1,2.0,akceptuj,,,,b4c3d22dcf346433
+3,62,zaakceptowany,ISIC_0017486.jpg,ISIC_0017486,brak_ISIC_0017486,brak_brak_ISIC_0017486,"Melanoma, NOS",0.9622,0,,0,0,1,2.0,akceptuj,,,,f333cccd1a643313
+3,63,zaakceptowany,ISIC_0017409.jpg,ISIC_0017409,brak_ISIC_0017409,brak_brak_ISIC_0017409,"Melanoma, NOS",0.9616,0,,0,0,1,2.0,akceptuj,,,,be64c15b87243e99
+3,64,zaakceptowany,ISIC_3009877.jpg,ISIC_3009877,IL_3275308,IP_9392784,"Melanoma, NOS",0.9609,0,,0,0,1,2.0,akceptuj,,,,e49a9973718c6639
+3,65,zaakceptowany,ISIC_0066105.jpg,ISIC_0066105,IL_3288213,brak_IL_3288213,"Melanoma, NOS",0.9593,0,,0,0,1,2.0,akceptuj,,,,f44ccdc0741f7332
+3,66,zaakceptowany,ISIC_0015122.jpg,ISIC_0015122,IL_7463470,IP_9263748,"Melanoma, NOS",0.9582,0,,0,0,1,2.0,akceptuj,,,,f4b3c3cc9c6071a3
+3,67,zaakceptowany,ISIC_0000463.jpg,ISIC_0000463,brak_ISIC_0000463,brak_brak_ISIC_0000463,"Melanoma, NOS",0.9581,0,,0,0,1,2.0,akceptuj,,,,b464cf324ccb339c
+3,68,zaakceptowany,ISIC_0015565.jpg,ISIC_0015565,IL_1193673,IP_3269889,"Melanoma, NOS",0.9552,0,,0,0,1,2.0,akceptuj,,,,a438cb875e72683b
+3,69,zaakceptowany,ISIC_1952749.jpg,ISIC_1952749,IL_3483153,IP_5496892,"Melanoma, NOS",0.9549,0,,0,0,1,2.0,akceptuj,,,,a18b8c3c63307fc7
+3,70,zaakceptowany,ISIC_2232442.jpg,ISIC_2232442,IL_8619663,IP_7868912,"Melanoma, NOS",0.9545,0,,0,0,1,2.0,akceptuj,,,,a58e9065c13fcd93
+3,71,zaakceptowany,ISIC_6904082.jpg,ISIC_6904082,IL_3275726,IP_5715797,"Melanoma, NOS",0.9538,0,,0,0,1,2.0,akceptuj,,,,b0c38738d3a73c69
+3,72,zaakceptowany,ISIC_0032466.jpg,ISIC_0032466,IL_7981178,brak_IL_7981178,"Melanoma, NOS",0.9508,0,,0,0,1,2.0,akceptuj,,,,b16c9e9369d9381c
+3,73,zaakceptowany,ISIC_3057303.jpg,ISIC_3057303,brak_ISIC_3057303,IP_5626953,"Melanoma, NOS",0.9502,0,,0,0,1,2.0,akceptuj,,,,b42dc23ec9e09ec3
+3,74,zaakceptowany,ISIC_0071471.jpg,ISIC_0071471,IL_9808031,brak_IL_9808031,"Melanoma, NOS",0.9471,0,,0,0,1,2.0,akceptuj,,,,b949c1369fb49cc2
+3,75,zaakceptowany,ISIC_0011929.jpg,ISIC_0011929,IL_7185147,IP_6916514,"Melanoma, NOS",0.945,0,,0,0,1,2.0,akceptuj,,,,b4c9cb3cc8b231c7
+3,76,zaakceptowany,ISIC_0030080.jpg,ISIC_0030080,IL_9210046,brak_IL_9210046,"Melanoma, NOS",0.9437,0,,0,0,1,2.0,akceptuj,,,,e239d94e4a6619da
+3,77,zaakceptowany,ISIC_5863574.jpg,ISIC_5863574,brak_ISIC_5863574,IP_4454078,"Melanoma, NOS",0.9396,0,,0,0,1,2.0,akceptuj,,,,e38c9c1913364bde
+3,78,zaakceptowany,ISIC_2182856.jpg,ISIC_2182856,IL_9020317,IP_4762742,"Melanoma, NOS",0.939,0,,0,0,1,2.0,akceptuj,,,,b033c39c4dec1cb3
+3,79,zaakceptowany,ISIC_0866872.jpg,ISIC_0866872,IL_6511492,brak_IL_6511492,Melanoma Invasive,0.9372,0,,0,0,1,2.0,akceptuj,,,,f82483629f3bcc93
+3,80,zaakceptowany,ISIC_1330381.jpg,ISIC_1330381,IL_2787271,IP_8528869,"Melanoma, NOS",0.9348,0,,0,0,1,2.0,akceptuj,,,,e3999c64673331cc
+3,81,zaakceptowany,ISIC_0017464.jpg,ISIC_0017464,brak_ISIC_0017464,brak_brak_ISIC_0017464,"Melanoma, NOS",0.9328,0,,0,0,1,2.0,akceptuj,,,,b04fcb3d261931e6
+3,82,zaakceptowany,ISIC_0015163.jpg,ISIC_0015163,IL_6985239,IP_2172670,"Melanoma, NOS",0.9302,0,,0,0,1,2.0,akceptuj,,,,e6299a26d9639b92
+3,83,zaakceptowany,ISIC_5247508.jpg,ISIC_5247508,IL_7556638,IP_6049920,"Melanoma, NOS",0.9301,0,,0,0,1,2.0,akceptuj,,,,b2c9c5350d72639d
+3,84,zaakceptowany,ISIC_0184224.jpg,ISIC_0184224,IL_7820661,brak_IL_7820661,Melanoma Invasive,0.93,0,,0,0,1,2.0,akceptuj,,,,bccbc10f9b308f70
+3,85,zaakceptowany,ISIC_0015120.jpg,ISIC_0015120,IL_9980963,IP_8429800,"Melanoma, NOS",0.9295,0,,0,0,1,2.0,akceptuj,,,,b8c5c73c3960caa7
+3,86,zaakceptowany,ISIC_0014946.jpg,ISIC_0014946,IL_1897538,IP_2432412,"Melanoma, NOS",0.9291,0,,0,0,1,2.0,akceptuj,,,,a09cdb31cce6b0d9
+3,87,zaakceptowany,ISIC_0015189.jpg,ISIC_0015189,IL_3503592,IP_8634598,"Melanoma, NOS",0.9279,0,,0,0,1,2.0,akceptuj,,,,f14ece3a1c39a436
+3,88,zaakceptowany,ISIC_0011482.jpg,ISIC_0011482,IL_9090741,IP_7108438,"Melanoma, NOS",0.9278,0,,0,0,1,2.0,akceptuj,,,,f332db26c8954d91
+3,89,zaakceptowany,ISIC_0014826.jpg,ISIC_0014826,IL_3573306,IP_7383530,"Melanoma, NOS",0.9265,0,,0,0,1,2.0,akceptuj,,,,ec32d3319acf09cc
+3,90,zaakceptowany,ISIC_6829008.jpg,ISIC_6829008,IL_3388373,IP_9635781,"Melanoma, NOS",0.9264,0,,0,0,1,2.0,akceptuj,,,,b4cdcb661b34398c
+3,91,zaakceptowany,ISIC_0011506.jpg,ISIC_0011506,IL_1019631,IP_1522551,"Melanoma, NOS",0.9262,0,,0,0,1,2.0,akceptuj,,,,bf23c4b3920e4e96
+3,92,zaakceptowany,ISIC_8175453.jpg,ISIC_8175453,IL_3127179,IP_4218429,"Melanoma, NOS",0.9248,0,,0,0,1,2.0,akceptuj,,,,a5d69a694d0c71cb
+3,93,zaakceptowany,ISIC_0019627.jpg,ISIC_0019627,brak_ISIC_0019627,IP_8044466,Melanoma Invasive,0.923,0,,0,0,1,2.0,akceptuj,,,,91ce9a6147393cce
+3,94,zaakceptowany,ISIC_0035196.jpg,ISIC_0035196,IL_7908446,brak_IL_7908446,"Melanoma, NOS",0.9206,0,,0,0,1,2.0,akceptuj,,,,b522c3c9cb9c3cc6
+3,95,zaakceptowany,ISIC_0015045.jpg,ISIC_0015045,IL_0921435,IP_0698620,"Melanoma, NOS",0.9188,0,,0,0,1,2.0,akceptuj,,,,f06ac6b59d936898
+3,96,zaakceptowany,ISIC_7880400.jpg,ISIC_7880400,IL_7539265,IP_4390015,"Melanoma, NOS",0.9179,0,,0,0,1,2.0,akceptuj,,,,f03c8591d343cbcb
+3,97,zaakceptowany,ISIC_0011428.jpg,ISIC_0011428,IL_7298419,IP_5544188,"Melanoma, NOS",0.9154,0,,0,0,1,2.0,akceptuj,,,,b083c93eef383ac4
+3,98,zaakceptowany,ISIC_0024940.jpg,ISIC_0024940,IL_7918601,brak_IL_7918601,"Melanoma, NOS",0.9152,0,,0,0,1,2.0,akceptuj,,,,f2c68d3d68ca16a6
+3,99,zaakceptowany,ISIC_0019334.jpg,ISIC_0019334,brak_ISIC_0019334,IP_1185654,Melanoma Invasive,0.9143,0,,0,0,1,2.0,akceptuj,,,,a1c39e6c6db330d2
+3,100,zaakceptowany,ISIC_0000147.jpg,ISIC_0000147,brak_ISIC_0000147,brak_brak_ISIC_0000147,"Melanoma, NOS",0.9136,0,,0,0,1,2.0,akceptuj,,,,b8c4c73dcd8a9c58
+3,101,zaakceptowany,ISIC_0027069.jpg,ISIC_0027069,IL_5548198,brak_IL_5548198,"Melanoma, NOS",0.9131,0,,0,0,1,2.0,akceptuj,,,,ea9fa52a8161da1b
+3,102,zaakceptowany,ISIC_5869480.jpg,ISIC_5869480,IL_0714256,IP_8829018,"Melanoma, NOS",0.9105,0,,0,0,1,2.0,akceptuj,,,,b43c9a1ed8c361cd
+3,103,zaakceptowany,ISIC_0015204.jpg,ISIC_0015204,IL_4810075,IP_9644248,"Melanoma, NOS",0.9082,0,,0,0,1,2.0,akceptuj,,,,a492d8679b8d8f62
+3,104,zaakceptowany,ISIC_0020185.jpg,ISIC_0020185,brak_ISIC_0020185,IP_2479056,Melanoma Invasive,0.9078,0,,0,0,1,2.0,akceptuj,,,,b430cf2dc11b69c7
+3,105,zaakceptowany,ISIC_5391758.jpg,ISIC_5391758,IL_5025787,IP_0093378,"Melanoma, NOS",0.9026,0,,0,0,1,2.0,akceptuj,,,,91d6cc89673319d9
+3,106,zaakceptowany,ISIC_7612992.jpg,ISIC_7612992,IL_2054002,IP_3707904,"Melanoma, NOS",0.902,0,,0,0,1,2.0,akceptuj,,,,f19ace6d31926d88
+3,107,zaakceptowany,ISIC_0011863.jpg,ISIC_0011863,IL_3113493,IP_9146139,"Melanoma, NOS",0.9008,0,,0,0,1,2.0,akceptuj,,,,a5d8ce303986f665
+3,108,zaakceptowany,ISIC_0011996.jpg,ISIC_0011996,IL_3208173,IP_5506212,"Melanoma, NOS",0.9001,0,,0,0,1,2.0,akceptuj,,,,a1df8e307e13b0cc
+3,109,zaakceptowany,ISIC_6303107.jpg,ISIC_6303107,IL_3901204,IP_6890425,"Melanoma, NOS",0.8991,0,,0,0,1,2.0,akceptuj,,,,f31bccf214e67288
+3,110,zaakceptowany,ISIC_0891551.jpg,ISIC_0891551,brak_ISIC_0891551,IP_8469932,"Melanoma, NOS",0.8976,0,,0,0,1,2.0,akceptuj,,,,b5c7d2cc0bdc9c81
+3,111,zaakceptowany,ISIC_0294150.jpg,ISIC_0294150,IL_3201090,IP_8324517,"Melanoma, NOS",0.8975,0,,0,0,1,2.0,akceptuj,,,,b0cdc730cdc930cf
+3,112,zaakceptowany,ISIC_0017406.jpg,ISIC_0017406,brak_ISIC_0017406,brak_brak_ISIC_0017406,"Melanoma, NOS",0.8963,0,,0,0,1,2.0,akceptuj,,,,b2cccf333c23338c
+3,113,zaakceptowany,ISIC_0018040.jpg,ISIC_0018040,brak_ISIC_0018040,IP_5548413,Melanoma Invasive,0.8963,0,,0,0,1,2.0,akceptuj,,,,e167979c9a9cc918
+3,114,zaakceptowany,ISIC_0012048.jpg,ISIC_0012048,IL_4546070,IP_6768813,"Melanoma, NOS",0.894,0,,0,0,1,2.0,akceptuj,,,,b3e6cd914c64319e
+3,115,zaakceptowany,ISIC_2476534.jpg,ISIC_2476534,IL_3709248,IP_5038795,"Melanoma, NOS",0.8939,0,,0,0,1,2.0,akceptuj,,,,b09ace65739a3c8c
+3,116,zaakceptowany,ISIC_0015128.jpg,ISIC_0015128,IL_0629710,IP_5872993,"Melanoma, NOS",0.8905,0,,0,0,1,2.0,akceptuj,,,,b235cdcd303eb162
+3,117,zaakceptowany,ISIC_0012083.jpg,ISIC_0012083,IL_6443733,IP_7566034,"Melanoma, NOS",0.8896,0,,0,0,1,2.0,akceptuj,,,,fea68b036a5c249b
+3,118,zaakceptowany,ISIC_3286186.jpg,ISIC_3286186,IL_8317097,IP_5368914,"Melanoma, NOS",0.8884,0,,0,0,1,2.0,akceptuj,,,,a4ced091926d9f2d
+3,119,zaakceptowany,ISIC_0011125.jpg,ISIC_0011125,brak_ISIC_0011125,brak_brak_ISIC_0011125,Melanoma Invasive,0.888,0,,0,0,1,2.0,akceptuj,,,,b0ffcf08ccc97046
+3,120,zaakceptowany,ISIC_0011615.jpg,ISIC_0011615,IL_6864076,IP_4659192,"Melanoma, NOS",0.8876,0,,0,0,1,2.0,akceptuj,,,,b00fc33a8e386ce7
+3,121,zaakceptowany,ISIC_0015143.jpg,ISIC_0015143,IL_2843794,IP_0834679,"Melanoma, NOS",0.8868,0,,0,0,1,2.0,akceptuj,,,,b293c74c9c9129cf
+3,122,zaakceptowany,ISIC_4249493.jpg,ISIC_4249493,brak_ISIC_4249493,IP_3663943,"Melanoma, NOS",0.8858,0,,0,0,1,2.0,akceptuj,,,,e5ea942711d866b6
+3,123,zaakceptowany,ISIC_0011948.jpg,ISIC_0011948,IL_5711937,IP_1538242,"Melanoma, NOS",0.8855,0,,0,0,1,2.0,akceptuj,,,,b4309bcdcf920e8d
+3,124,zaakceptowany,ISIC_0066407.jpg,ISIC_0066407,IL_5359434,brak_IL_5359434,"Melanoma, NOS",0.8847,0,,0,0,1,2.0,akceptuj,,,,b2c3cd3c3c93318d
+3,125,zaakceptowany,ISIC_1706912.jpg,ISIC_1706912,IL_8226192,IP_3908059,"Melanoma, NOS",0.8845,0,,0,0,1,2.0,akceptuj,,,,b0e6cebccc9119c3
+3,126,zaakceptowany,ISIC_0014766.jpg,ISIC_0014766,IL_5067418,IP_1204192,"Melanoma, NOS",0.8837,0,,0,0,1,2.0,akceptuj,,,,b21ec939cc8627ce
+3,127,zaakceptowany,ISIC_0011510.jpg,ISIC_0011510,IL_8915480,IP_6498881,"Melanoma, NOS",0.8828,0,,0,0,1,2.0,akceptuj,,,,ed61939c8696964e
+3,128,zaakceptowany,ISIC_0015248.jpg,ISIC_0015248,IL_3213299,IP_0074642,"Melanoma, NOS",0.8815,0,,0,0,1,2.0,akceptuj,,,,e26e97b5d8926149
+3,129,zaakceptowany,ISIC_0015106.jpg,ISIC_0015106,IL_6279471,IP_9460824,"Melanoma, NOS",0.8801,0,,0,0,1,2.0,akceptuj,,,,e713d8cc28f42753
+3,130,zaakceptowany,ISIC_2650396.jpg,ISIC_2650396,brak_ISIC_2650396,IP_7062664,"Melanoma, NOS",0.8793,0,,0,0,1,2.0,akceptuj,,,,f1968629e7938d25
+3,131,zaakceptowany,ISIC_2916754.jpg,ISIC_2916754,brak_ISIC_2916754,brak_brak_ISIC_2916754,Melanoma Invasive,0.6763,0,,0,0,1,2.0,akceptuj,,,,91334dcd677819cc
+3,132,zaakceptowany,ISIC_0033368.jpg,ISIC_0033368,IL_0041758,brak_IL_0041758,"Melanoma, NOS",0.6753,0,,0,0,1,2.0,akceptuj,,,,e18c9639da729197
+3,133,zaakceptowany,ISIC_0036079.jpg,ISIC_0036079,brak_ISIC_0036079,IP_6887345,"Melanoma, NOS",0.6751,0,,0,0,1,2.0,akceptuj,,,,d48fcf1330894cf6
+3,134,zaakceptowany,ISIC_0031498.jpg,ISIC_0031498,IL_1551555,brak_IL_1551555,"Melanoma, NOS",0.6746,0,,0,0,1,2.0,akceptuj,,,,b0cbcb3492e0cf96
+3,135,zaakceptowany,ISIC_0054624.jpg,ISIC_0054624,IL_5014195,brak_IL_5014195,"Melanoma, NOS",0.6745,0,,0,0,1,2.0,akceptuj,,,,e0478497017f077f
+3,136,zaakceptowany,ISIC_0058607.jpg,ISIC_0058607,IL_6716607,brak_IL_6716607,"Melanoma, NOS",0.6741,0,,0,0,1,2.0,akceptuj,,,,eb29d4e619963139
+3,137,zaakceptowany,ISIC_8496052.jpg,ISIC_8496052,IL_0043116,IP_0998852,"Melanoma, NOS",0.674,0,,0,0,1,2.0,akceptuj,,,,8666d89a42895b7f
+3,138,zaakceptowany,ISIC_0021708.jpg,ISIC_0021708,brak_ISIC_0021708,IP_6937090,Melanoma Invasive,0.6723,0,,0,0,1,2.0,akceptuj,,,,b6a6cb983cc1c366
+3,139,zaakceptowany,ISIC_0000413.jpg,ISIC_0000413,brak_ISIC_0000413,brak_brak_ISIC_0000413,"Melanoma, NOS",0.6717,0,,0,0,1,2.0,akceptuj,,,,d1a3519e4d6134b7
+3,140,zaakceptowany,ISIC_0030512.jpg,ISIC_0030512,IL_4469695,brak_IL_4469695,"Melanoma, NOS",0.6716,0,,0,0,1,2.0,akceptuj,,,,f1a1ce9e3c207333
+3,141,zaakceptowany,ISIC_2867998.jpg,ISIC_2867998,IL_5470919,brak_IL_5470919,Melanoma Invasive,0.6716,0,,0,0,1,2.0,akceptuj,,,,b0e6cb36ccd28cc5
+3,142,zaakceptowany,ISIC_8692218.jpg,ISIC_8692218,IL_7054345,IP_4327880,"Melanoma, NOS",0.6709,0,,0,1,1,2.0,akceptuj,,,,d4591976754c079b
+3,143,zaakceptowany,ISIC_0022332.jpg,ISIC_0022332,brak_ISIC_0022332,IP_8481777,Melanoma Invasive,0.6707,0,,0,0,1,2.0,akceptuj,,,,b492cb6d1c8e7398
+3,144,zaakceptowany,ISIC_0025783.jpg,ISIC_0025783,IL_6158782,brak_IL_6158782,"Melanoma, NOS",0.6701,0,,0,0,1,2.0,akceptuj,,,,bd96c2e94c1e3493
+3,145,zaakceptowany,ISIC_0061379.jpg,ISIC_0061379,IL_0761490,brak_IL_0761490,"Melanoma, NOS",0.6696,0,,0,0,1,2.0,akceptuj,,,,bc1a968cc9cd26c7
+3,146,zaakceptowany,ISIC_0031350.jpg,ISIC_0031350,IL_9238810,brak_IL_9238810,"Melanoma, NOS",0.6693,0,,0,0,1,2.0,akceptuj,,,,d3b18c6633b10cee
+3,147,zaakceptowany,ISIC_0033986.jpg,ISIC_0033986,IL_9574314,brak_IL_9574314,"Melanoma, NOS",0.6691,0,,0,0,1,2.0,akceptuj,,,,e5659a9339896374
+3,148,zaakceptowany,ISIC_0053518.jpg,ISIC_0053518,IL_6535045,brak_IL_6535045,"Melanoma, NOS",0.668,0,,0,0,1,2.0,akceptuj,,,,8174d1d29c4d47e7
+3,149,zaakceptowany,ISIC_0035700.jpg,ISIC_0035700,IL_6321565,brak_IL_6321565,"Melanoma, NOS",0.667,0,,0,0,1,2.0,akceptuj,,,,b1d8ce67249a93cc
+3,150,zaakceptowany,ISIC_0034904.jpg,ISIC_0034904,IL_1782487,brak_IL_1782487,"Melanoma, NOS",0.6668,0,,0,0,1,2.0,akceptuj,,,,b0cfc73c68633386
+3,151,zaakceptowany,ISIC_0010757.jpg,ISIC_0010757,brak_ISIC_0010757,brak_brak_ISIC_0010757,Melanoma Invasive,0.6657,0,,0,0,1,2.0,akceptuj,,,,e5319acf65241a9e
+3,152,zaakceptowany,ISIC_0061880.jpg,ISIC_0061880,IL_3089926,brak_IL_3089926,"Melanoma, NOS",0.6653,0,,0,0,1,2.0,akceptuj,,,,ac6495917c6ec5c5
+3,153,do oceny,ISIC_0011649.jpg,ISIC_0011649,IL_8036611,IP_6112595,Melanoma Invasive,0.9622,0,,0,0,0,,,,,,b48fcb291d373033
+3,154,do oceny,ISIC_5089962.jpg,ISIC_5089962,brak_ISIC_5089962,IP_4454078,"Melanoma, NOS",0.926,0,,0,0,0,,,,,,b13153a666ccd99c
+3,155,do oceny,ISIC_0055327.jpg,ISIC_0055327,IL_8523192,brak_IL_8523192,"Melanoma, NOS",0.9055,0,,0,0,0,,,,,,e99295685167569d
+3,156,do oceny,ISIC_0000156.jpg,ISIC_0000156,brak_ISIC_0000156,brak_brak_ISIC_0000156,"Melanoma, NOS",0.9031,0,,0,0,0,,,,,,a43a8ac799ec9e4c
+3,157,do oceny,ISIC_0053628.jpg,ISIC_0053628,IL_1405273,brak_IL_1405273,"Melanoma, NOS",0.883,0,,0,0,0,,,,,,edc7dc981189c30f
+3,158,do oceny,ISIC_0015356.jpg,ISIC_0015356,IL_5095111,IP_5371015,"Melanoma, NOS",0.8827,0,,0,0,0,,,,,,eda2d6cb64343952
+3,159,do oceny,ISIC_0025732.jpg,ISIC_0025732,IL_8231565,brak_IL_8231565,"Melanoma, NOS",0.8782,0,,0,0,0,,,,,,a44cdb7799196646
+3,160,do oceny,ISIC_0011436.jpg,ISIC_0011436,IL_6600114,IP_4639947,"Melanoma, NOS",0.8775,0,,0,0,0,,,,,,a733986679cc6c31
+3,161,do oceny,ISIC_0030754.jpg,ISIC_0030754,IL_6818827,brak_IL_6818827,"Melanoma, NOS",0.8764,0,,0,0,0,,,,,,bf2fc2f09907305c
+3,162,do oceny,ISIC_0025520.jpg,ISIC_0025520,IL_1806265,brak_IL_1806265,"Melanoma, NOS",0.8761,0,,0,0,0,,,,,,f883853c966d364b
+3,163,do oceny,ISIC_8509577.jpg,ISIC_8509577,IL_6812431,IP_2412574,Melanoma Invasive,0.8757,0,,0,0,0,,,,,,91014c7f39e61db9
+3,164,do oceny,ISIC_0046741.jpg,ISIC_0046741,brak_ISIC_0046741,brak_brak_ISIC_0046741,Melanoma Invasive,0.8747,0,,0,0,0,,,,,,e64c997267991b62
+3,165,do oceny,ISIC_6313487.jpg,ISIC_6313487,IL_1029594,IP_6387073,"Melanoma, NOS",0.8747,0,,0,0,0,,,,,,b01ccce4627c3f33
+3,166,do oceny,ISIC_8204363.jpg,ISIC_8204363,brak_ISIC_8204363,IP_5338964,"Melanoma, NOS",0.8745,0,,0,0,0,,,,,,a075c7cbd9862c78
+3,167,do oceny,ISIC_0011709.jpg,ISIC_0011709,IL_2949078,IP_3052275,"Melanoma, NOS",0.8744,0,,0,0,0,,,,,,a842951dda783fe1
+3,168,do oceny,ISIC_1369967.jpg,ISIC_1369967,IL_8699233,IP_9623174,"Melanoma, NOS",0.8742,0,,0,0,0,,,,,,b289cd23361b67cc
+3,169,do oceny,ISIC_0032110.jpg,ISIC_0032110,IL_6269294,brak_IL_6269294,"Melanoma, NOS",0.874,0,,0,0,0,,,,,,af26c48b92f48c9b
+3,170,do oceny,ISIC_0015191.jpg,ISIC_0015191,IL_3458467,IP_5866031,"Melanoma, NOS",0.8735,0,,0,0,0,,,,,,f2679e331919132d
+3,171,do oceny,ISIC_0047031.jpg,ISIC_0047031,brak_ISIC_0047031,brak_brak_ISIC_0047031,"Melanoma, NOS",0.8731,0,,0,0,0,,,,,,b469cb92136c6cb9
+3,172,do oceny,ISIC_0647224.jpg,ISIC_0647224,IL_6138599,IP_5064161,"Melanoma, NOS",0.8729,0,,0,0,0,,,,,,b031cdcf24fc3331
+3,173,do oceny,ISIC_0029363.jpg,ISIC_0029363,IL_0165513,brak_IL_0165513,"Melanoma, NOS",0.8724,0,,0,0,0,,,,,,c40b9d2461db5677
+3,174,do oceny,ISIC_6400148.jpg,ISIC_6400148,IL_4051895,brak_IL_4051895,Melanoma Invasive,0.8716,0,,0,0,0,,,,,,ef3681409eedc94c
+3,175,do oceny,ISIC_7084553.jpg,ISIC_7084553,IL_8664460,IP_4745288,Melanoma Invasive,0.8715,0,,0,0,0,,,,,,d1f14cce7131317a
+3,176,do oceny,ISIC_0016128.jpg,ISIC_0016128,brak_ISIC_0016128,brak_brak_ISIC_0016128,Melanoma Invasive,0.8712,0,,0,0,0,,,,,,b091c76ccd361c73
+3,177,do oceny,ISIC_3775417.jpg,ISIC_3775417,IL_0662452,IP_1512731,"Melanoma, NOS",0.8711,0,,0,0,0,,,,,,e4999b64659a546b
+3,178,do oceny,ISIC_1841330.jpg,ISIC_1841330,IL_8259585,IP_2020841,"Melanoma, NOS",0.8711,0,,0,0,0,,,,,,b0d6834dcf343e32
+3,179,do oceny,ISIC_0014891.jpg,ISIC_0014891,IL_2855663,IP_0056162,"Melanoma, NOS",0.8709,0,,0,0,0,,,,,,ea60b5258eced89a
+3,180,do oceny,ISIC_7105988.jpg,ISIC_7105988,IL_7767090,IP_9525378,"Melanoma, NOS",0.8697,0,,0,0,0,,,,,,bcc9c067c32e833e
+3,181,do oceny,ISIC_0014862.jpg,ISIC_0014862,IL_2957955,IP_2757871,"Melanoma, NOS",0.8689,0,,0,0,0,,,,,,ed9a943b126d9364
+3,182,do oceny,ISIC_0031310.jpg,ISIC_0031310,IL_4123709,brak_IL_4123709,"Melanoma, NOS",0.8684,0,,0,0,0,,,,,,e1669697cc5919cc
+3,183,do oceny,ISIC_0025472.jpg,ISIC_0025472,IL_8700129,brak_IL_8700129,"Melanoma, NOS",0.8681,0,,0,0,0,,,,,,ba9cc44a81cbcfc3
+3,184,do oceny,ISIC_0060696.jpg,ISIC_0060696,IL_4323174,brak_IL_4323174,"Melanoma, NOS",0.8672,0,,0,0,0,,,,,,ec67d1971e9805c9
+3,185,do oceny,ISIC_0057032.jpg,ISIC_0057032,IL_2449950,brak_IL_2449950,"Melanoma, NOS",0.8659,0,,0,0,0,,,,,,eb6a90953f58f061
+3,186,do oceny,ISIC_6059520.jpg,ISIC_6059520,IL_5864762,IP_7151390,"Melanoma, NOS",0.8645,0,,0,0,0,,,,,,a49b9b26ac2f9926
+3,187,do oceny,ISIC_0013457.jpg,ISIC_0013457,IL_9381946,brak_IL_9381946,Melanoma Invasive,0.8643,0,,0,0,0,,,,,,e5479284cdd11d3b
+3,188,do oceny,ISIC_0046669.jpg,ISIC_0046669,brak_ISIC_0046669,brak_brak_ISIC_0046669,"Melanoma, NOS",0.8635,0,,0,0,0,,,,,,f4749143c17ecc47
+3,189,do oceny,ISIC_0504165.jpg,ISIC_0504165,IL_3984547,IP_3675183,"Melanoma, NOS",0.8633,0,,0,0,0,,,,,,bb0ec06687313e9d
+3,190,do oceny,ISIC_0011488.jpg,ISIC_0011488,IL_6070723,IP_4863177,"Melanoma, NOS",0.8625,0,,0,0,0,,,,,,ee82d2099ceb6936
+3,191,do oceny,ISIC_0024459.jpg,ISIC_0024459,IL_3546172,brak_IL_3546172,"Melanoma, NOS",0.8624,0,,0,0,0,,,,,,adccd0b2cb298e65
+3,192,do oceny,ISIC_0030129.jpg,ISIC_0030129,IL_5762600,brak_IL_5762600,"Melanoma, NOS",0.8623,0,,0,0,0,,,,,,b276cd99302d6633
+3,193,do oceny,ISIC_0029265.jpg,ISIC_0029265,IL_9687193,brak_IL_9687193,"Melanoma, NOS",0.862,0,,0,0,0,,,,,,b166c6b7c9491ab8
+3,194,do oceny,ISIC_0000280.jpg,ISIC_0000280,brak_ISIC_0000280,brak_brak_ISIC_0000280,"Melanoma, NOS",0.862,0,,0,0,0,,,,,,bf47c4da8b9dc030
+3,195,do oceny,ISIC_0011560.jpg,ISIC_0011560,IL_3584928,IP_5569398,"Melanoma, NOS",0.8619,0,,0,0,0,,,,,,a3c990638eb6cf32
+3,196,do oceny,ISIC_0010175.jpg,ISIC_0010175,brak_ISIC_0010175,brak_brak_ISIC_0010175,Melanoma Invasive,0.8616,0,,0,0,0,,,,,,ee4a90add3168db2
+3,197,do oceny,ISIC_0017422.jpg,ISIC_0017422,brak_ISIC_0017422,brak_brak_ISIC_0017422,"Melanoma, NOS",0.8614,0,,0,0,0,,,,,,865dd966269ecc31
+3,198,do oceny,ISIC_1666748.jpg,ISIC_1666748,IL_8067202,IP_4390015,"Melanoma, NOS",0.8612,0,,0,0,0,,,,,,e5c6c6cb92999319
+3,199,do oceny,ISIC_0026545.jpg,ISIC_0026545,IL_7372210,brak_IL_7372210,"Melanoma, NOS",0.8611,0,,0,0,0,,,,,,e935964f89696ca4
+4,0,zaakceptowany,ISIC_0065326_crop.jpg,ISIC_0065326,IL_5130917,brak_IL_5130917,"Squamous cell carcinoma, NOS",0.8899,1,ramka,0,0,1,2.0,akceptuj,,,,f07781cf15d8053d
+4,1,zaakceptowany,ISIC_0014402_crop2b.jpg,ISIC_0014402,IL_0877361,brak_IL_0877361,"Squamous cell carcinoma, NOS",0.8733,1,linijka,0,0,1,2.0,akceptuj,,,,b1edce4a83328ca7
+4,2,zaakceptowany,ISIC_0056629_crop.jpg,ISIC_0056629,IL_4913072,brak_IL_4913072,"Squamous cell carcinoma, NOS",0.8349,1,ramka,0,0,1,2.0,akceptuj,,,,b597c1e54437115d
+4,3,zaakceptowany,ISIC_5545769.jpg,ISIC_5545769,brak_ISIC_5545769,IP_5661199,Squamous cell carcinoma in situ,0.8318,0,,0,1,1,2.0,akceptuj,,,,9d8bc45eae54a478
+4,4,zaakceptowany,ISIC_0073088_crop.jpg,ISIC_0073088,IL_8455478,brak_IL_8455478,"Squamous cell carcinoma, NOS",0.8141,1,ramka,0,0,1,2.0,akceptuj,,,,e495d077154744db
+4,5,zaakceptowany,ISIC_0023177_crop2b.jpg,ISIC_0023177,brak_ISIC_0023177,IP_6248157,"Squamous cell carcinoma, Invasive",0.7688,1,linijka,0,0,1,2.0,akceptuj,,,,e31b8ca6cccc4c6e
+4,6,zaakceptowany,ISIC_6824249_crop.jpg,ISIC_6824249,IL_2144167,IP_8369422,"Squamous cell carcinoma, NOS",0.7686,1,ramka,0,0,1,2.0,akceptuj,,,,d0edcc1a6370c27e
+4,7,zaakceptowany,ISIC_3689495.jpg,ISIC_3689495,brak_ISIC_3689495,IP_3920785,"Squamous cell carcinoma, NOS",0.7643,0,,0,0,1,2.0,akceptuj,,,,ee46f6ae8a9c0896
+4,8,zaakceptowany,ISIC_0014205_crop2.jpg,ISIC_0014205,IL_5452312,brak_IL_5452312,"Squamous cell carcinoma, NOS",0.7637,1,linijka,0,0,1,2.0,akceptuj,,,,f04ece18cb32dec2
+4,9,zaakceptowany,ISIC_0062336_crop.jpg,ISIC_0062336,IL_3982018,brak_IL_3982018,"Squamous cell carcinoma, NOS",0.7628,1,ramka,0,0,1,2.0,akceptuj,,,,e43f9157450b14dd
+4,10,zaakceptowany,ISIC_8917750_crop.jpg,ISIC_8917750,IL_4939505,IP_9710310,"Squamous cell carcinoma, NOS",0.7581,1,ramka,0,0,1,2.0,akceptuj,,,,e4fd916c25991566
+4,11,zaakceptowany,ISIC_0014023_crop2.jpg,ISIC_0014023,IL_0967074,brak_IL_0967074,"Squamous cell carcinoma, NOS",0.7554,1,linijka,0,0,1,2.0,akceptuj,,,,e467d3cc9a336c24
+4,12,zaakceptowany,ISIC_0012763_crop2.jpg,ISIC_0012763,IL_1928724,brak_IL_1928724,"Squamous cell carcinoma, NOS",0.7479,1,linijka,0,0,1,2.0,akceptuj,,,,fa46cc386b4b94c6
+4,13,zaakceptowany,ISIC_7883190_crop2.jpg,ISIC_7883190,brak_ISIC_7883190,brak_brak_ISIC_7883190,"Squamous cell carcinoma, NOS",0.7458,1,marker,0,0,1,2.0,akceptuj,,,,e168c6ac9ab0e56b
+4,14,zaakceptowany,ISIC_6524286_crop.jpg,ISIC_6524286,IL_8960181,IP_0939434,"Squamous cell carcinoma, NOS",0.7148,1,ramka,0,0,1,2.0,akceptuj,,,,c5ebd9a2630f44b2
+4,15,zaakceptowany,ISIC_0014362_crop2.jpg,ISIC_0014362,IL_6550924,brak_IL_6550924,"Squamous cell carcinoma, NOS",0.7024,1,linijka,0,0,1,2.0,akceptuj,,,,fc0a8397cd2f7019
+4,16,zaakceptowany,ISIC_3749849_crop.jpg,ISIC_3749849,IL_1248740,IP_1418688,"Squamous cell carcinoma, NOS",0.7022,1,ramka,0,0,1,2.0,akceptuj,,,,f433dc3471cc47c4
+4,17,zaakceptowany,ISIC_2444283_crop2.jpg,ISIC_2444283,brak_ISIC_2444283,brak_brak_ISIC_2444283,"Squamous cell carcinoma, NOS",0.6957,1,marker,0,0,1,2.0,akceptuj,,,,b32ccd6127918ece
+4,18,zaakceptowany,ISIC_3124231_crop.jpg,ISIC_3124231,IL_7391525,IP_0076707,"Squamous cell carcinoma, NOS",0.6897,1,ramka,0,1,1,2.0,akceptuj,,,,979595cc55d5401f
+4,19,zaakceptowany,ISIC_7378130_crop.jpg,ISIC_7378130,IL_3895273,IP_5805678,"Squamous cell carcinoma, NOS",0.6766,1,ramka,1,0,1,2.0,akceptuj,,,,b51c53e54cd513d8
+4,20,zaakceptowany,ISIC_0073022_crop.jpg,ISIC_0073022,IL_6140541,brak_IL_6140541,"Squamous cell carcinoma, NOS",0.6759,1,ramka,0,0,1,2.0,akceptuj,,,,b1a795de40ad3178
+4,21,zaakceptowany,ISIC_9455315_crop.jpg,ISIC_9455315,brak_ISIC_9455315,IP_0115720,"Squamous cell carcinoma, NOS",0.6752,1,ramka,0,1,1,2.0,akceptuj,,,,d1ea5695199a6663
+4,22,zaakceptowany,ISIC_7560813_crop.jpg,ISIC_7560813,IL_7949381,IP_7872950,"Squamous cell carcinoma, NOS",0.6705,1,ramka,0,0,1,2.0,akceptuj,,,,f4f81c330f5926ac
+4,23,zaakceptowany,ISIC_0060830_crop.jpg,ISIC_0060830,IL_8043140,brak_IL_8043140,"Squamous cell carcinoma, NOS",0.6611,1,ramka,0,0,1,2.0,akceptuj,,,,e1cf84ac517b4533
+4,24,zaakceptowany,ISIC_0071023_crop.jpg,ISIC_0071023,IL_2139522,brak_IL_2139522,"Squamous cell carcinoma, NOS",0.6558,1,ramka,0,1,1,2.0,akceptuj,,,,91775475517c41b3
+4,25,zaakceptowany,ISIC_0059002_crop.jpg,ISIC_0059002,IL_3617182,brak_IL_3617182,"Squamous cell carcinoma, NOS",0.6536,1,ramka,0,0,1,2.0,akceptuj,,,,b13dc5c315db5170
+4,26,zaakceptowany,ISIC_3535471_crop.jpg,ISIC_3535471,IL_6036150,IP_5430722,"Squamous cell carcinoma, NOS",0.6516,1,ramka,0,0,1,2.0,akceptuj,,,,979495cc57515c17
+4,27,zaakceptowany,ISIC_0022250.jpg,ISIC_0022250,brak_ISIC_0022250,IP_2266056,Squamous cell carcinoma in situ,0.6495,0,,0,0,1,2.0,akceptuj,,,,c66a19cf05766695
+4,28,zaakceptowany,ISIC_5232077_crop.jpg,ISIC_5232077,IL_5777895,IP_9656549,"Squamous cell carcinoma, NOS",0.6419,1,ramka,1,0,1,2.0,akceptuj,,,,f78b85341cc24d9d
+4,29,zaakceptowany,ISIC_0014188_crop2.jpg,ISIC_0014188,IL_0593709,brak_IL_0593709,"Squamous cell carcinoma, NOS",0.6231,1,linijka,0,0,1,2.0,akceptuj,,,,b84fc77814358ae3
+4,30,zaakceptowany,ISIC_0021012.jpg,ISIC_0021012,brak_ISIC_0021012,IP_2870292,Squamous cell carcinoma in situ,0.6158,0,,0,1,1,2.0,akceptuj,,,,c64f19f627d9032a
+4,31,zaakceptowany,ISIC_6578304_crop2.jpg,ISIC_6578304,brak_ISIC_6578304,IP_2512458,"Squamous cell carcinoma, NOS",0.6132,1,linijka,0,0,1,2.0,akceptuj,,,,f2fedc9160e604c9
+4,32,zaakceptowany,ISIC_0014213_crop2b.jpg,ISIC_0014213,IL_5145737,brak_IL_5145737,"Squamous cell carcinoma, NOS",0.5963,1,linijka,0,1,1,2.0,akceptuj,,,,f8acc2d5314a957a
+4,33,zaakceptowany,ISIC_0023825_crop2b.jpg,ISIC_0023825,brak_ISIC_0023825,IP_2325748,Squamous cell carcinoma in situ,0.5672,1,tekst,0,0,1,2.0,akceptuj,,,,ec3497cb9ac3c162
+4,34,zaakceptowany,ISIC_0013619_crop2.jpg,ISIC_0013619,IL_8486052,brak_IL_8486052,"Squamous cell carcinoma, NOS",0.5657,1,linijka,0,1,1,2.0,akceptuj,,,,ffb081689ce2878e
+4,35,zaakceptowany,ISIC_3332799_crop.jpg,ISIC_3332799,IL_0501728,IP_6005497,"Squamous cell carcinoma, NOS",0.5607,1,ramka,0,1,1,2.0,akceptuj,,,,a96dc1d01b3bccc5
+4,36,zaakceptowany,ISIC_2580974_crop2.jpg,ISIC_2580974,IL_6687595,brak_IL_6687595,Squamous cell carcinoma in situ,0.5472,1,linijka,0,1,1,2.0,akceptuj,,,,d59e4771136f6411
+4,37,zaakceptowany,ISIC_0062519_crop.jpg,ISIC_0062519,IL_5870162,brak_IL_5870162,"Squamous cell carcinoma, NOS",0.5436,1,ramka,1,0,1,2.0,akceptuj,,,,e0de0d7270c7c53c
+4,38,zaakceptowany,ISIC_0022233.jpg,ISIC_0022233,brak_ISIC_0022233,IP_7464114,Squamous cell carcinoma in situ,0.539,0,,0,1,1,2.0,akceptuj,,,,857452de13336ee2
+4,39,zaakceptowany,ISIC_0022448_crop2.jpg,ISIC_0022448,brak_ISIC_0022448,IP_2078927,Squamous cell carcinoma in situ,0.5373,1,linijka,0,1,1,2.0,akceptuj,,,,82d38caa1ba531fb
+4,40,zaakceptowany,ISIC_0014484_crop2b.jpg,ISIC_0014484,IL_2214190,brak_IL_2214190,"Squamous cell carcinoma, NOS",0.535,1,linijka,0,1,1,2.0,akceptuj,,,,b1c7c639488edc33
+4,41,zaakceptowany,ISIC_0057414_crop.jpg,ISIC_0057414,IL_3774435,brak_IL_3774435,"Squamous cell carcinoma, NOS",0.5342,1,ramka,1,1,1,2.0,akceptuj,,,,c196459b117e45eb
+4,42,zaakceptowany,ISIC_0069636_crop.jpg,ISIC_0069636,IL_1250047,brak_IL_1250047,"Squamous cell carcinoma, NOS",0.5078,1,ramka,1,1,1,2.0,akceptuj,,,,8535159f707a072f
+4,43,zaakceptowany,ISIC_6998964_crop.jpg,ISIC_6998964,IL_1928438,IP_5796068,"Squamous cell carcinoma, NOS",0.5078,1,ramka,1,0,1,2.0,akceptuj,,,,f16dd47770464741
+4,44,zaakceptowany,ISIC_0022205_crop2.jpg,ISIC_0022205,brak_ISIC_0022205,IP_1606310,"Squamous cell carcinoma, Invasive",0.5021,1,linijka,0,1,1,2.0,akceptuj,,,,e9fbd2656209c239
+4,45,zaakceptowany,ISIC_0059749_crop.jpg,ISIC_0059749,IL_6748178,brak_IL_6748178,"Squamous cell carcinoma, NOS",0.4922,1,ramka,0,1,1,2.0,akceptuj,,,,9176441d75c7447e
+4,46,zaakceptowany,ISIC_0014096_crop2.jpg,ISIC_0014096,IL_7639658,brak_IL_7639658,"Squamous cell carcinoma, NOS",0.4872,1,linijka,0,1,1,2.0,akceptuj,,,,b1f6c36d8e4c61a2
+4,47,zaakceptowany,ISIC_0014378_crop2.jpg,ISIC_0014378,IL_8718692,brak_IL_8718692,"Squamous cell carcinoma, NOS",0.4869,1,linijka,0,1,1,2.0,akceptuj,,,,b613c52c9d496e96
+4,48,zaakceptowany,ISIC_0022227_crop2.jpg,ISIC_0022227,brak_ISIC_0022227,IP_2648155,Squamous cell carcinoma in situ,0.4842,1,linijka,0,1,1,2.0,akceptuj,,,,e5518ed29d6c1596
+4,49,zaakceptowany,ISIC_0013743_crop2.jpg,ISIC_0013743,IL_1252855,brak_IL_1252855,"Squamous cell carcinoma, NOS",0.4811,1,marker,0,1,1,2.0,akceptuj,,,,b768c8b293c6c91e
+4,50,zaakceptowany,ISIC_0014334_crop2.jpg,ISIC_0014334,IL_4631877,brak_IL_4631877,"Squamous cell carcinoma, NOS",0.4763,1,linijka,0,1,1,2.0,akceptuj,,,,ebda9e61532544c9
+4,51,zaakceptowany,ISIC_4910630_crop.jpg,ISIC_4910630,IL_3270641,IP_9667170,"Squamous cell carcinoma, NOS",0.4713,1,ramka,1,0,1,2.0,akceptuj,,,,f5db0e63c36c9920
+4,52,zaakceptowany,ISIC_0014390_crop2.jpg,ISIC_0014390,IL_9431375,brak_IL_9431375,"Squamous cell carcinoma, NOS",0.4711,1,linijka,0,1,1,2.0,akceptuj,,,,e7398da63199c631
+4,53,zaakceptowany,ISIC_2710069_crop.jpg,ISIC_2710069,IL_6812801,IP_3150219,"Squamous cell carcinoma, NOS",0.4237,1,ramka,1,1,1,2.0,akceptuj,,,,845f00fe63cd5d43
+4,54,zaakceptowany,ISIC_7804815.jpg,ISIC_7804815,IL_3256866,brak_IL_3256866,"Squamous cell carcinoma, Invasive",0.3827,0,,0,0,1,2.0,akceptuj,,,,d4f4799b257424b2
+4,55,zaakceptowany,ISIC_8238316.jpg,ISIC_8238316,IL_9162610,brak_IL_9162610,"Squamous cell carcinoma, Invasive",0.382,0,,0,1,1,2.0,akceptuj,,akceptuj,,810047fcdd747337
+4,56,zaakceptowany,ISIC_0060786_crop.jpg,ISIC_0060786,IL_5441721,brak_IL_5441721,"Squamous cell carcinoma, NOS",0.3739,1,ramka,1,0,1,2.0,akceptuj,,,,84ef50c37698d3c9
+4,57,zaakceptowany,ISIC_0061263_crop.jpg,ISIC_0061263,IL_7128083,brak_IL_7128083,"Squamous cell carcinoma, NOS",0.37,1,ramka,0,1,1,2.0,akceptuj,,,,918b457750ba55dc
+4,58,zaakceptowany,ISIC_0025331.jpg,ISIC_0025331,IL_7039526,brak_IL_7039526,"Squamous cell carcinoma, NOS",0.3697,0,,0,1,1,2.0,akceptuj,,akceptuj,,94de9b246d8e344d
+4,59,zaakceptowany,ISIC_7063713.jpg,ISIC_7063713,IL_1504921,brak_IL_1504921,Squamous cell carcinoma in situ,0.3678,0,,1,0,1,2.0,akceptuj,,,,c0c658ef71654759
+4,60,zaakceptowany,ISIC_2513521.jpg,ISIC_2513521,IL_0240650,brak_IL_0240650,"Squamous cell carcinoma, Invasive",0.3642,0,,1,0,1,2.0,akceptuj,,akceptuj,,e61399896616596f
+4,61,zaakceptowany,ISIC_2336235.jpg,ISIC_2336235,IL_6955894,brak_IL_6955894,"Squamous cell carcinoma, Invasive",0.3633,0,,1,0,1,2.0,akceptuj,,,,c626439b5ccd6563
+4,62,zaakceptowany,ISIC_0024125_crop2.jpg,ISIC_0024125,brak_ISIC_0024125,IP_3509467,"Squamous cell carcinoma, NOS",0.3529,1,tekst,1,1,1,2.0,akceptuj,,,,f924d639c39a8f44
+4,63,zaakceptowany,ISIC_7243372.jpg,ISIC_7243372,IL_5419004,brak_IL_5419004,"Squamous cell carcinoma, Invasive",0.3498,0,,0,1,1,2.0,akceptuj,,,,c09c586935d2775e
+4,64,zaakceptowany,ISIC_0056212.jpg,ISIC_0056212,IL_0225846,brak_IL_0225846,"Squamous cell carcinoma, NOS",0.3217,0,,1,1,1,2.0,akceptuj,,,,dcc05336ccd17536
+4,65,zaakceptowany,ISIC_8145823.jpg,ISIC_8145823,IL_1720611,brak_IL_1720611,Squamous cell carcinoma in situ,0.3175,0,,0,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,954b4c3e16fa452d
+4,66,zaakceptowany,ISIC_2993083.jpg,ISIC_2993083,IL_3138805,brak_IL_3138805,"Squamous cell carcinoma, Invasive",0.317,0,,0,1,1,2.0,akceptuj,,,,d0222337ad8fc5ce
+4,67,zaakceptowany,ISIC_1999632.jpg,ISIC_1999632,IL_6654419,brak_IL_6654419,Squamous cell carcinoma in situ,0.3044,0,,1,0,1,2.0,akceptuj,,akceptuj,,d1d14e47333a6c39
+4,68,zaakceptowany,ISIC_0071795_crop.jpg,ISIC_0071795,IL_6023475,brak_IL_6023475,"Squamous cell carcinoma, NOS",0.3018,1,ramka,0,1,1,2.0,akceptuj,,,,b74c05dc46d91976
+4,69,zaakceptowany,ISIC_4075850.jpg,ISIC_4075850,IL_7431688,brak_IL_7431688,"Squamous cell carcinoma, Invasive",0.2887,0,,1,1,1,2.0,akceptuj,,,,96c64c1f22d9193f
+4,70,zaakceptowany,ISIC_0023078.jpg,ISIC_0023078,brak_ISIC_0023078,IP_1707140,"Squamous cell carcinoma, NOS",0.2859,0,,0,1,1,2.0,akceptuj,,,,80678aad44b537cf
+4,71,zaakceptowany,ISIC_6415417.jpg,ISIC_6415417,IL_8349712,brak_IL_8349712,Squamous cell carcinoma in situ,0.2775,0,,0,1,1,2.0,akceptuj,,,,d51c4c635c4396bd
+4,72,zaakceptowany,ISIC_2231359.jpg,ISIC_2231359,IL_7950940,brak_IL_7950940,"Squamous cell carcinoma, Invasive",0.2726,0,,1,1,1,2.0,akceptuj,,,,948977ca1e84ec7c
+4,73,zaakceptowany,ISIC_0342851.jpg,ISIC_0342851,IL_3865867,IP_1117498,"Squamous cell carcinoma, NOS",0.2703,0,,1,0,1,2.0,akceptuj,,,,84ff09f907e21f81
+4,74,zaakceptowany,ISIC_2209183.jpg,ISIC_2209183,IL_8752697,brak_IL_8752697,"Squamous cell carcinoma, Invasive",0.2669,0,,1,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,d5a10bcd592bc31e
+4,75,zaakceptowany,ISIC_8020571.jpg,ISIC_8020571,IL_2442202,brak_IL_2442202,"Squamous cell carcinoma, Invasive",0.2442,0,,1,0,1,2.0,akceptuj,,,,d3e24c8933f1c6c3
+4,76,zaakceptowany,ISIC_8171632.jpg,ISIC_8171632,IL_9890052,brak_IL_9890052,"Squamous cell carcinoma, Invasive",0.2401,0,,1,0,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,c4035add08a23f7f
+4,77,zaakceptowany,ISIC_6401647.jpg,ISIC_6401647,IL_8988340,brak_IL_8988340,Squamous cell carcinoma in situ,0.23,0,,0,0,1,2.0,akceptuj,,,,ca4ab5b5935a4b29
+4,78,zaakceptowany,ISIC_3659324.jpg,ISIC_3659324,IL_6582258,brak_IL_6582258,"Squamous cell carcinoma, Invasive",0.2165,0,,1,1,1,2.0,akceptuj,,odrzuć,zmiana słabo widoczna,85c6722ce6da4cf4
+4,79,zaakceptowany,ISIC_3252559.jpg,ISIC_3252559,IL_0967073,brak_IL_0967073,"Squamous cell carcinoma, Invasive",0.187,0,,1,0,1,2.0,akceptuj,,,,81e34e1d7133cf98
+4,80,do oceny,ISIC_9139176_crop.jpg,ISIC_9139176,brak_ISIC_9139176,IP_6561838,"Squamous cell carcinoma, NOS",0.8358,1,ramka,0,0,0,,,,,,c18e90331f8f703f
+4,81,do oceny,ISIC_4696563_crop.jpg,ISIC_4696563,brak_ISIC_4696563,IP_5642096,"Squamous cell carcinoma, NOS",0.8163,1,ramka,0,0,0,,,,,,c47b006e1bf30ed9
+4,82,do oceny,ISIC_0022226_crop2.jpg,ISIC_0022226,brak_ISIC_0022226,IP_2648155,Squamous cell carcinoma in situ,0.8112,1,linijka,0,0,0,,,,,,b9dec0c5ce373118
+4,83,do oceny,ISIC_4947316.jpg,ISIC_4947316,brak_ISIC_4947316,IP_3094417,Squamous cell carcinoma in situ,0.7535,0,,1,0,0,,,,,,e0f8d49d85370b9a
+4,84,do oceny,ISIC_7783923_crop.jpg,ISIC_7783923,brak_ISIC_7783923,IP_6561838,"Squamous cell carcinoma, NOS",0.7331,1,ramka,0,0,0,,,,,,c18e51335cc2733f
+4,85,do oceny,ISIC_6335341_crop.jpg,ISIC_6335341,brak_ISIC_6335341,IP_6653164,"Squamous cell carcinoma, NOS",0.7292,1,ramka,0,1,0,,,,,,81a716a417915ddf
+4,86,do oceny,ISIC_0021059.jpg,ISIC_0021059,brak_ISIC_0021059,IP_7671190,"Squamous cell carcinoma, NOS",0.721,0,,0,1,0,,,,,,c0ef07d654b20fd8
+4,87,do oceny,ISIC_0021254_crop2.jpg,ISIC_0021254,brak_ISIC_0021254,IP_1425688,Squamous cell carcinoma in situ,0.6983,1,linijka,0,1,0,,,,,,b2e8d943b626999a
+4,88,do oceny,ISIC_5833213_crop.jpg,ISIC_5833213,brak_ISIC_5833213,IP_3123700,"Squamous cell carcinoma, NOS",0.6792,1,ramka,1,0,0,,,,,,e5ab1c8c73905b63
+4,89,do oceny,ISIC_0059952_crop2b.jpg,ISIC_0059952,IL_1708482,brak_IL_1708482,"Squamous cell carcinoma, NOS",0.64,1,linijka,0,1,0,,,,,,9e4149396d6761b3
+4,90,do oceny,ISIC_0022450_crop2b.jpg,ISIC_0022450,brak_ISIC_0022450,IP_2078927,Squamous cell carcinoma in situ,0.6275,1,linijka,0,1,0,,,,,,c6d08d589b253bab
+4,91,do oceny,ISIC_0068615_crop.jpg,ISIC_0068615,IL_6930557,brak_IL_6930557,"Squamous cell carcinoma, NOS",0.619,1,ramka,0,0,0,,,,,,e5e7d053054f11ce
+4,92,do oceny,ISIC_0012794_crop2b.jpg,ISIC_0012794,IL_1192127,brak_IL_1192127,"Squamous cell carcinoma, NOS",0.6158,1,marker,1,0,0,,,,,,a8cfc569c9691969
+4,93,do oceny,ISIC_0014209_crop2b.jpg,ISIC_0014209,IL_8838008,brak_IL_8838008,"Squamous cell carcinoma, NOS",0.6102,1,linijka,0,1,0,,,,,,b121dfce3588c1c7
+4,94,do oceny,ISIC_0890863_crop.jpg,ISIC_0890863,brak_ISIC_0890863,IP_5642096,"Squamous cell carcinoma, NOS",0.6082,1,ramka,1,1,0,,,,,,d47a12e70f9b0933
+4,95,do oceny,ISIC_5762660_crop.jpg,ISIC_5762660,brak_ISIC_5762660,IP_2512458,"Squamous cell carcinoma, NOS",0.607,1,ramka,0,1,0,,,,,,90d048cd3e37757c
+4,96,do oceny,ISIC_8948128_crop.jpg,ISIC_8948128,brak_ISIC_8948128,IP_6465663,Squamous cell carcinoma in situ,0.5981,1,ramka,1,1,0,,,,,,9407461f4dbd0577
+4,97,do oceny,ISIC_0024039_crop2.jpg,ISIC_0024039,brak_ISIC_0024039,IP_8233408,"Squamous cell carcinoma, NOS",0.598,1,linijka,0,1,0,,,,,,d5749adad9244e43
+4,98,do oceny,ISIC_0021025_crop2b.jpg,ISIC_0021025,brak_ISIC_0021025,IP_0008022,"Squamous cell carcinoma, Invasive",0.5921,1,linijka,0,1,0,,,,,,8b699d36646f9283
+4,99,do oceny,ISIC_0014224_crop2b.jpg,ISIC_0014224,IL_7790555,brak_IL_7790555,"Squamous cell carcinoma, NOS",0.5918,1,marker,0,1,0,,,,,,b1a3e326aea28cf4
+4,100,do oceny,ISIC_0013912_crop2.jpg,ISIC_0013912,IL_2275369,brak_IL_2275369,"Squamous cell carcinoma, NOS",0.5906,1,linijka,0,1,0,,,,,,fa94c6c9bdf00585
+4,101,do oceny,ISIC_0067174_crop.jpg,ISIC_0067174,IL_9275771,brak_IL_9275771,"Squamous cell carcinoma, NOS",0.5904,1,ramka,0,1,0,,,,,,b1cd9441117555df
+4,102,do oceny,ISIC_0013386_crop2b.jpg,ISIC_0013386,IL_6079496,brak_IL_6079496,"Squamous cell carcinoma, NOS",0.5797,1,linijka,0,0,0,,,,,,fc17c3ae1818ce96
+4,103,do oceny,ISIC_0025808_crop2b.jpg,ISIC_0025808,IL_4661455,brak_IL_4661455,"Squamous cell carcinoma, NOS",0.5745,1,linijka,0,1,0,,,,,,c5531e6c48dc65b3
+4,104,do oceny,ISIC_7548850_crop2b.jpg,ISIC_7548850,IL_9656479,brak_IL_9656479,"Squamous cell carcinoma, Invasive",0.5705,1,linijka,0,1,0,,,,,,d7b501d9177d1215
+4,105,do oceny,ISIC_5539772.jpg,ISIC_5539772,brak_ISIC_5539772,IP_3920785,"Squamous cell carcinoma, NOS",0.5619,0,,0,0,0,,,,,,efc08413f46d4b1d
+4,106,do oceny,ISIC_0070989_crop.jpg,ISIC_0070989,IL_1182375,brak_IL_1182375,"Squamous cell carcinoma, NOS",0.5475,1,ramka,0,1,0,,,,,,a120c44d41ef55ff
+4,107,do oceny,ISIC_3885747_crop2b.jpg,ISIC_3885747,IL_0298578,brak_IL_0298578,"Squamous cell carcinoma, Invasive",0.5266,1,linijka,0,1,0,,,,,,81ec0f712c9ae34f
+4,108,do oceny,ISIC_0014223_crop2b.jpg,ISIC_0014223,IL_8461816,brak_IL_8461816,"Squamous cell carcinoma, NOS",0.515,1,marker,1,1,0,,,,,,a1cc895b76bb9454
+4,109,do oceny,ISIC_0021237_crop2b.jpg,ISIC_0021237,brak_ISIC_0021237,IP_3371759,Squamous cell carcinoma in situ,0.5136,1,linijka,0,1,0,,,,,,b5929b4d5b4aad81
+4,110,do oceny,ISIC_1142211_crop2b.jpg,ISIC_1142211,IL_9513930,brak_IL_9513930,Squamous cell carcinoma in situ,0.5122,1,linijka,0,1,0,,,,,,d1b54b336c69268e
+4,111,do oceny,ISIC_0021102_crop2b.jpg,ISIC_0021102,brak_ISIC_0021102,IP_0210508,"Squamous cell carcinoma, NOS",0.512,1,linijka,0,1,0,,,,,,b0969b63ca5958bc
+4,112,do oceny,ISIC_0022453_crop2b.jpg,ISIC_0022453,brak_ISIC_0022453,IP_2078927,Squamous cell carcinoma in situ,0.5047,1,tekst,0,1,0,,,,,,e3f387ee5a8c101a
+4,113,do oceny,ISIC_0314443_crop.jpg,ISIC_0314443,brak_ISIC_0314443,IP_6561838,"Squamous cell carcinoma, NOS",0.4984,1,ramka,1,1,0,,,,,,915b44cf19994de6
+4,114,do oceny,ISIC_1168111_crop.jpg,ISIC_1168111,brak_ISIC_1168111,IP_5642096,"Squamous cell carcinoma, NOS",0.4933,1,ramka,0,1,0,,,,,,c57d092f2d653436
+4,115,do oceny,ISIC_0069695_crop.jpg,ISIC_0069695,IL_6982336,brak_IL_6982336,"Squamous cell carcinoma, NOS",0.4895,1,ramka,0,1,0,,,,,,d535156e156b544b
+4,116,do oceny,ISIC_0012689_crop2b.jpg,ISIC_0012689,IL_7848224,brak_IL_7848224,"Squamous cell carcinoma, NOS",0.4894,1,linijka,0,1,0,,,,,,b4479d3f021da71c
+4,117,do oceny,ISIC_0013628_crop2b.jpg,ISIC_0013628,IL_7006112,brak_IL_7006112,"Squamous cell carcinoma, NOS",0.4795,1,marker,1,0,0,,,,,,f9b2c12d964c96c3
+4,118,do oceny,ISIC_2457583_crop2b.jpg,ISIC_2457583,IL_9038692,brak_IL_9038692,"Squamous cell carcinoma, Invasive",0.4784,1,linijka,0,1,0,,,,,,d33a0363278d156f
+4,119,do oceny,ISIC_0021353_crop2b.jpg,ISIC_0021353,brak_ISIC_0021353,IP_0147561,Squamous cell carcinoma in situ,0.4774,1,linijka,0,1,0,,,,,,e1efc6b0cd1cc819
+4,120,do oceny,ISIC_0013729_crop2b.jpg,ISIC_0013729,IL_6673296,brak_IL_6673296,"Squamous cell carcinoma, NOS",0.4752,1,linijka,0,0,0,,,,,,fa899d8467495a99
+4,121,do oceny,ISIC_0014021_crop2b.jpg,ISIC_0014021,IL_1316764,brak_IL_1316764,"Squamous cell carcinoma, NOS",0.4695,1,linijka,0,1,0,,,,,,aef481365acc319b
+4,122,do oceny,ISIC_0014387_crop2.jpg,ISIC_0014387,IL_6704160,brak_IL_6704160,"Squamous cell carcinoma, NOS",0.4589,1,linijka,0,1,0,,,,,,e4dcade126ce3b08
+4,123,do oceny,ISIC_0013111_crop2b.jpg,ISIC_0013111,IL_5232035,brak_IL_5232035,"Squamous cell carcinoma, NOS",0.4523,1,marker,1,0,0,,,,,,acc4c3b93fc5601e
+4,124,do oceny,ISIC_7610069_crop.jpg,ISIC_7610069,brak_ISIC_7610069,IP_2512458,"Squamous cell carcinoma, NOS",0.4335,1,ramka,1,1,0,,,,,,80a60f3337cc5eb3
+4,125,do oceny,ISIC_0013915_crop2b.jpg,ISIC_0013915,IL_1715596,brak_IL_1715596,"Squamous cell carcinoma, NOS",0.3792,1,marker,1,0,0,,,,,,ec89926a9996b66c
+4,126,do oceny,ISIC_0013811_crop2b.jpg,ISIC_0013811,IL_1790591,brak_IL_1790591,"Squamous cell carcinoma, NOS",0.3715,1,marker,1,1,0,,,,,,bcc8a791e61ad962
+4,127,do oceny,ISIC_0013714_crop2b.jpg,ISIC_0013714,IL_8017078,brak_IL_8017078,"Squamous cell carcinoma, NOS",0.3575,1,marker,1,1,0,,,,,,e426c4dd8919db33
+4,128,do oceny,ISIC_0012688_crop2b.jpg,ISIC_0012688,IL_4695575,brak_IL_4695575,"Squamous cell carcinoma, NOS",0.3571,1,marker,1,1,0,,,,,,b623df3f2110b3e0
+4,129,do oceny,ISIC_0021933_crop2b.jpg,ISIC_0021933,brak_ISIC_0021933,IP_1859896,Squamous cell carcinoma in situ,0.3263,1,linijka,1,1,0,,,,,,b17996cac729e216
+4,130,do oceny,ISIC_0026388_crop2b.jpg,ISIC_0026388,IL_3978751,brak_IL_3978751,"Squamous cell carcinoma, NOS",0.2671,1,linijka,1,0,0,,,,,,d564579350434cef
+4,131,do oceny,ISIC_2731321_crop2b.jpg,ISIC_2731321,IL_7928790,brak_IL_7928790,"Squamous cell carcinoma, Invasive",0.266,1,linijka,0,1,0,,,,,,d166099e377b44b4
+5,0,zaakceptowany,ISIC_4743338.jpg,ISIC_4743338,IL_9895389,brak_IL_9895389,Basal cell carcinoma,0.8039,0,,0,0,1,2.0,akceptuj,,,,d934da1aa7aa2578
+5,1,zaakceptowany,ISIC_3986538.jpg,ISIC_3986538,IL_1846045,brak_IL_1846045,Basal cell carcinoma,0.7934,0,,0,0,1,2.0,akceptuj,,,,e3f8cc9e8171581d
+5,2,zaakceptowany,ISIC_0974797.jpg,ISIC_0974797,IL_6244969,brak_IL_6244969,Basal cell carcinoma,0.7924,0,,0,0,1,2.0,akceptuj,,,,f3d48cf3274c9c42
+5,3,zaakceptowany,ISIC_9641825.jpg,ISIC_9641825,IL_9963930,brak_IL_9963930,Basal cell carcinoma,0.7622,0,,0,0,1,2.0,akceptuj,,,,977abb837405252e
+5,4,zaakceptowany,ISIC_0071251.jpg,ISIC_0071251,IL_4481855,brak_IL_4481855,Basal cell carcinoma,0.7582,0,,0,0,1,2.0,akceptuj,,,,f089e43783ca9b2d
+5,5,zaakceptowany,ISIC_2647192.jpg,ISIC_2647192,IL_9453273,brak_IL_9453273,Basal cell carcinoma,0.7265,0,,0,0,1,2.0,akceptuj,,,,a91c9e93ec633394
+5,6,zaakceptowany,ISIC_0061213.jpg,ISIC_0061213,IL_9967428,brak_IL_9967428,Basal cell carcinoma,0.7215,0,,0,0,1,2.0,akceptuj,,,,c8adfd5a94b27884
+5,7,zaakceptowany,ISIC_0066842.jpg,ISIC_0066842,IL_4423955,brak_IL_4423955,Basal cell carcinoma,0.7183,0,,0,0,1,2.0,akceptuj,,,,ad1ad0d2ce69996c
+5,8,zaakceptowany,ISIC_9721840.jpg,ISIC_9721840,IL_7769100,brak_IL_7769100,Basal cell carcinoma,0.7154,0,,0,0,1,2.0,akceptuj,,,,a49adb6b4dc48ccc
+5,9,zaakceptowany,ISIC_0028107.jpg,ISIC_0028107,IL_0974290,brak_IL_0974290,Basal cell carcinoma,0.7063,0,,0,0,1,2.0,akceptuj,,,,a24b8d93666d696c
+5,10,zaakceptowany,ISIC_8448006.jpg,ISIC_8448006,IL_8954957,brak_IL_8954957,Basal cell carcinoma,0.7043,0,,0,0,1,2.0,akceptuj,,,,e2a1cf94cd2a3267
+5,11,zaakceptowany,ISIC_0072735.jpg,ISIC_0072735,IL_4948365,brak_IL_4948365,Basal cell carcinoma,0.7007,0,,0,0,1,2.0,akceptuj,,,,e03995d3da4c91d9
+5,12,zaakceptowany,ISIC_0031041.jpg,ISIC_0031041,IL_2442393,brak_IL_2442393,Basal cell carcinoma,0.6949,0,,0,0,1,2.0,akceptuj,,,,b56632199b9c64c7
+5,13,zaakceptowany,ISIC_0068909.jpg,ISIC_0068909,IL_3268432,brak_IL_3268432,Basal cell carcinoma,0.6916,0,,0,0,1,2.0,akceptuj,,,,f1c89635487a739c
+5,14,zaakceptowany,ISIC_0064830.jpg,ISIC_0064830,IL_1941607,brak_IL_1941607,Basal cell carcinoma,0.6865,0,,0,0,1,2.0,akceptuj,,,,e682932d99316dce
+5,15,zaakceptowany,ISIC_0057237.jpg,ISIC_0057237,IL_0428621,brak_IL_0428621,Basal cell carcinoma,0.6767,0,,0,0,1,2.0,akceptuj,,,,eddb922d4c611393
+5,16,zaakceptowany,ISIC_0025299.jpg,ISIC_0025299,IL_1759211,brak_IL_1759211,Basal cell carcinoma,0.6656,0,,0,0,1,2.0,akceptuj,,,,ec92c36d32e3649a
+5,17,zaakceptowany,ISIC_8553734.jpg,ISIC_8553734,IL_6258270,brak_IL_6258270,Basal cell carcinoma,0.6654,0,,1,0,1,2.0,akceptuj,,,,f3759d424dc6a08d
+5,18,zaakceptowany,ISIC_0054313.jpg,ISIC_0054313,IL_3682082,brak_IL_3682082,Basal cell carcinoma,0.6629,0,,0,0,1,2.0,akceptuj,,,,b6e2c93966667099
+5,19,zaakceptowany,ISIC_0072216.jpg,ISIC_0072216,IL_4640490,brak_IL_4640490,Basal cell carcinoma,0.6599,0,,0,0,1,2.0,akceptuj,,,,a1a4d2ad397932e6
+5,20,zaakceptowany,ISIC_0022096.jpg,ISIC_0022096,brak_ISIC_0022096,IP_2607516,Basal cell carcinoma,0.6581,0,,0,0,1,2.0,akceptuj,,,,c968d1b59a9272a7
+5,21,zaakceptowany,ISIC_0072084.jpg,ISIC_0072084,IL_3054236,brak_IL_3054236,Basal cell carcinoma,0.6543,0,,0,0,1,2.0,akceptuj,,,,bb37c4c81e377029
+5,22,zaakceptowany,ISIC_6822533.jpg,ISIC_6822533,IL_3609396,brak_IL_3609396,Basal cell carcinoma,0.6535,0,,0,0,1,2.0,akceptuj,,,,b53dcbc231c9cc34
+5,23,zaakceptowany,ISIC_0057129.jpg,ISIC_0057129,IL_8573915,brak_IL_8573915,Basal cell carcinoma,0.6535,0,,0,0,1,2.0,akceptuj,,,,ac9ccb2754ca2d87
+5,24,zaakceptowany,ISIC_0069628.jpg,ISIC_0069628,IL_9509900,brak_IL_9509900,Basal cell carcinoma,0.6513,0,,0,0,1,2.0,akceptuj,,,,b776c290640fd999
+5,25,zaakceptowany,ISIC_8534089.jpg,ISIC_8534089,IL_5349744,brak_IL_5349744,Basal cell carcinoma,0.6501,0,,0,0,1,2.0,akceptuj,,,,b09f8337423a85f3
+5,26,zaakceptowany,ISIC_0755088.jpg,ISIC_0755088,IL_5562402,brak_IL_5562402,Basal cell carcinoma,0.6471,0,,0,0,1,2.0,akceptuj,,,,fc4ac73c98993487
+5,27,zaakceptowany,ISIC_7939848.jpg,ISIC_7939848,IL_9173239,brak_IL_9173239,Basal cell carcinoma,0.6456,0,,0,0,1,2.0,akceptuj,,,,b1becc8033b7ccc8
+5,28,zaakceptowany,ISIC_0054940.jpg,ISIC_0054940,IL_9517671,brak_IL_9517671,Basal cell carcinoma,0.6388,0,,0,0,1,2.0,akceptuj,,,,a7f2d88c03771fc0
+5,29,zaakceptowany,ISIC_0022349.jpg,ISIC_0022349,brak_ISIC_0022349,IP_7953592,Basal cell carcinoma,0.637,0,,0,0,1,2.0,akceptuj,,,,8666c9d92666cb99
+5,30,zaakceptowany,ISIC_0056099.jpg,ISIC_0056099,IL_9665672,brak_IL_9665672,Basal cell carcinoma,0.631,0,,0,0,1,2.0,akceptuj,,,,e3f3ce0da02f154a
+5,31,zaakceptowany,ISIC_0022942.jpg,ISIC_0022942,brak_ISIC_0022942,IP_6695833,Basal cell carcinoma,0.6267,0,,0,0,1,2.0,akceptuj,,,,beb7c04e0f7160a6
+5,32,zaakceptowany,ISIC_0057101.jpg,ISIC_0057101,IL_3801982,brak_IL_3801982,Basal cell carcinoma,0.6247,0,,0,0,1,2.0,akceptuj,,,,e59a9a6c6591ce92
+5,33,zaakceptowany,ISIC_0021799.jpg,ISIC_0021799,brak_ISIC_0021799,IP_0836831,Basal cell carcinoma,0.6216,0,,1,0,1,2.0,akceptuj,,,,80d05dd666bd9966
+5,34,zaakceptowany,ISIC_0071549.jpg,ISIC_0071549,IL_4047350,brak_IL_4047350,Basal cell carcinoma,0.6186,0,,0,0,1,2.0,akceptuj,,,,ca81e54ab525cbb6
+5,35,zaakceptowany,ISIC_0026995.jpg,ISIC_0026995,IL_2257724,brak_IL_2257724,Basal cell carcinoma,0.6171,0,,0,0,1,2.0,akceptuj,,,,ed6581b33666c4d8
+5,36,zaakceptowany,ISIC_6717455.jpg,ISIC_6717455,IL_4368392,brak_IL_4368392,Basal cell carcinoma,0.6136,0,,0,0,1,2.0,akceptuj,,,,e233db8c0ccd4d59
+5,37,zaakceptowany,ISIC_0030644.jpg,ISIC_0030644,IL_6890073,brak_IL_6890073,Basal cell carcinoma,0.6097,0,,0,0,1,2.0,akceptuj,,,,e3a6c8ccd23b2699
+5,38,zaakceptowany,ISIC_0021556.jpg,ISIC_0021556,brak_ISIC_0021556,IP_4784831,Basal cell carcinoma,0.6096,0,,0,0,1,2.0,akceptuj,,,,87f01bcde417690d
+5,39,zaakceptowany,ISIC_7262547.jpg,ISIC_7262547,brak_ISIC_7262547,IP_6251393,Basal cell carcinoma,0.606,0,,0,0,1,2.0,akceptuj,,,,87b159cc66b3986c
+5,40,zaakceptowany,ISIC_9519917.jpg,ISIC_9519917,IL_4371981,brak_IL_4371981,Basal cell carcinoma,0.6046,0,,1,0,1,2.0,akceptuj,,,,d3b88c69333bcc4c
+5,41,zaakceptowany,ISIC_0064696.jpg,ISIC_0064696,IL_4401716,brak_IL_4401716,Basal cell carcinoma,0.6036,0,,0,0,1,2.0,akceptuj,,,,a581967145bdd0dd
+5,42,zaakceptowany,ISIC_0021395.jpg,ISIC_0021395,brak_ISIC_0021395,IP_0566136,Basal cell carcinoma,0.5914,0,,0,1,1,2.0,akceptuj,,,,c2d887879a677558
+5,43,zaakceptowany,ISIC_0022374.jpg,ISIC_0022374,brak_ISIC_0022374,IP_7265709,Basal cell carcinoma,0.5906,0,,0,1,1,2.0,akceptuj,,,,e4da932d8c47279a
+5,44,zaakceptowany,ISIC_0058670.jpg,ISIC_0058670,IL_9361379,brak_IL_9361379,Basal cell carcinoma,0.59,0,,0,1,1,2.0,akceptuj,,,,b879870e39393e07
+5,45,zaakceptowany,ISIC_4796147.jpg,ISIC_4796147,IL_2239570,brak_IL_2239570,Basal cell carcinoma,0.5899,0,,0,1,1,2.0,akceptuj,,,,94e50159dc704ddf
+5,46,zaakceptowany,ISIC_0059126.jpg,ISIC_0059126,IL_5433088,brak_IL_5433088,Basal cell carcinoma,0.5888,0,,0,1,1,2.0,akceptuj,,,,f319b8ce864d6aa4
+5,47,zaakceptowany,ISIC_2094021.jpg,ISIC_2094021,IL_1625931,brak_IL_1625931,Basal cell carcinoma,0.5888,0,,0,1,1,2.0,akceptuj,,,,d44e01e57766ec51
+5,48,zaakceptowany,ISIC_0023966.jpg,ISIC_0023966,brak_ISIC_0023966,IP_2149718,Basal cell carcinoma,0.5842,0,,0,1,1,2.0,akceptuj,,,,913c43c26596de6d
+5,49,zaakceptowany,ISIC_0154826.jpg,ISIC_0154826,IL_1843945,brak_IL_1843945,Basal cell carcinoma,0.5833,0,,0,1,1,2.0,akceptuj,,,,a5375dcc0dcbc605
+5,50,zaakceptowany,ISIC_0069831.jpg,ISIC_0069831,IL_5113841,brak_IL_5113841,Basal cell carcinoma,0.5832,0,,0,0,1,2.0,akceptuj,,,,f7c98c32278958b6
+5,51,zaakceptowany,ISIC_0065401.jpg,ISIC_0065401,IL_4110223,brak_IL_4110223,Basal cell carcinoma,0.5815,0,,0,1,1,2.0,akceptuj,,,,a472d19f540a65db
+5,52,zaakceptowany,ISIC_1317686.jpg,ISIC_1317686,IL_0932905,brak_IL_0932905,Basal cell carcinoma,0.5812,0,,0,1,1,2.0,akceptuj,,,,e0cf133426db44af
+5,53,zaakceptowany,ISIC_0062899.jpg,ISIC_0062899,IL_5460742,brak_IL_5460742,Basal cell carcinoma,0.5796,0,,0,1,1,2.0,akceptuj,,,,a51bc969481c57eb
+5,54,zaakceptowany,ISIC_2627340.jpg,ISIC_2627340,IL_6888709,brak_IL_6888709,Basal cell carcinoma,0.5795,0,,1,0,1,2.0,akceptuj,,,,bf70d5d97c0026b8
+5,55,zaakceptowany,ISIC_0022957.jpg,ISIC_0022957,brak_ISIC_0022957,IP_6089833,Basal cell carcinoma,0.5789,0,,0,1,1,2.0,akceptuj,,,,c5324ad86dd534ec
+5,56,zaakceptowany,ISIC_0062218.jpg,ISIC_0062218,IL_6788355,brak_IL_6788355,Basal cell carcinoma,0.5777,0,,0,1,1,2.0,akceptuj,,,,bb30b0dd91c6859b
+5,57,zaakceptowany,ISIC_0684071.jpg,ISIC_0684071,IL_5917369,brak_IL_5917369,Basal cell carcinoma,0.5768,0,,0,1,1,2.0,akceptuj,,,,847f0c666f882ef1
+5,58,zaakceptowany,ISIC_0053957.jpg,ISIC_0053957,IL_5592538,brak_IL_5592538,Basal cell carcinoma,0.5764,0,,0,1,1,2.0,akceptuj,,,,f165cced728c8893
+5,59,zaakceptowany,ISIC_8400472.jpg,ISIC_8400472,IL_1891845,brak_IL_1891845,Basal cell carcinoma,0.5759,0,,0,1,1,2.0,akceptuj,,,,d3791d2d26c47946
+5,60,zaakceptowany,ISIC_6342177.jpg,ISIC_6342177,IL_0266844,brak_IL_0266844,Basal cell carcinoma,0.5759,0,,0,1,1,2.0,akceptuj,,,,c4ff16650dc2f960
+5,61,zaakceptowany,ISIC_9060041.jpg,ISIC_9060041,IL_1866823,brak_IL_1866823,Basal cell carcinoma,0.5753,0,,0,1,1,2.0,akceptuj,,,,e24d95da68f45619
+5,62,zaakceptowany,ISIC_0032314.jpg,ISIC_0032314,IL_8704127,brak_IL_8704127,Basal cell carcinoma,0.575,0,,0,1,1,2.0,akceptuj,,,,f1fd0cd320dcda28
+5,63,zaakceptowany,ISIC_0065483.jpg,ISIC_0065483,IL_1526814,brak_IL_1526814,Basal cell carcinoma,0.5749,0,,0,1,1,2.0,akceptuj,,,,a425d53775575509
+5,64,zaakceptowany,ISIC_0028059.jpg,ISIC_0028059,IL_9893140,brak_IL_9893140,Basal cell carcinoma,0.5745,0,,0,0,1,2.0,akceptuj,,,,e3339c4c25b3734c
+5,65,zaakceptowany,ISIC_0064655.jpg,ISIC_0064655,IL_0105883,brak_IL_0105883,Basal cell carcinoma,0.5733,0,,0,1,1,2.0,akceptuj,,,,bf85e14d8331b70a
+5,66,zaakceptowany,ISIC_0032225.jpg,ISIC_0032225,IL_9694567,brak_IL_9694567,Basal cell carcinoma,0.5726,0,,0,1,1,2.0,akceptuj,,,,d1964e193167667c
+5,67,zaakceptowany,ISIC_0022441.jpg,ISIC_0022441,brak_ISIC_0022441,IP_6429371,Basal cell carcinoma,0.5691,0,,0,0,1,2.0,akceptuj,,,,c4b9d9666c992726
+5,68,zaakceptowany,ISIC_5979125.jpg,ISIC_5979125,IL_0345607,brak_IL_0345607,Basal cell carcinoma,0.5668,0,,0,1,1,2.0,akceptuj,,,,f33a8e8172e919a5
+5,69,zaakceptowany,ISIC_6600475.jpg,ISIC_6600475,IL_7251492,brak_IL_7251492,Basal cell carcinoma,0.5666,0,,0,1,1,2.0,akceptuj,,,,a43ada6c6e2994d6
+5,70,zaakceptowany,ISIC_0071859.jpg,ISIC_0071859,IL_8090207,brak_IL_8090207,Basal cell carcinoma,0.5639,0,,0,1,1,2.0,akceptuj,,,,b07fcc261c337d88
+5,71,zaakceptowany,ISIC_8823892.jpg,ISIC_8823892,IL_8516254,brak_IL_8516254,Basal cell carcinoma,0.5623,0,,0,1,1,2.0,akceptuj,,,,b3fbd446013ea594
+5,72,zaakceptowany,ISIC_0021663.jpg,ISIC_0021663,brak_ISIC_0021663,IP_8572736,Basal cell carcinoma,0.5618,0,,0,1,1,2.0,akceptuj,,,,d1a94eb037c79c58
+5,73,zaakceptowany,ISIC_7126369.jpg,ISIC_7126369,IL_6995611,brak_IL_6995611,Basal cell carcinoma,0.5603,0,,0,1,1,2.0,akceptuj,,,,9fc8c5366ef91490
+5,74,zaakceptowany,ISIC_4338535.jpg,ISIC_4338535,IL_9554653,brak_IL_9554653,Basal cell carcinoma,0.5579,0,,0,1,1,2.0,akceptuj,,,,c447498d66764dd9
+5,75,zaakceptowany,ISIC_7282695.jpg,ISIC_7282695,IL_0363698,brak_IL_0363698,Basal cell carcinoma,0.5575,0,,1,0,1,2.0,akceptuj,,,,ad9992e39f26c4b0
+5,76,zaakceptowany,ISIC_9875123.jpg,ISIC_9875123,IL_9901727,brak_IL_9901727,Basal cell carcinoma,0.5567,0,,0,0,1,2.0,akceptuj,,,,fabc94d889c12bb2
+5,77,zaakceptowany,ISIC_0743648.jpg,ISIC_0743648,IL_8275439,brak_IL_8275439,Basal cell carcinoma,0.552,0,,0,0,1,2.0,akceptuj,,,,93334cce1c3133e7
+5,78,zaakceptowany,ISIC_0028303.jpg,ISIC_0028303,IL_3700355,brak_IL_3700355,Basal cell carcinoma,0.5504,0,,0,0,1,2.0,akceptuj,,,,b0e7cc1c9e1370e9
+5,79,zaakceptowany,ISIC_9584529.jpg,ISIC_9584529,IL_5118917,brak_IL_5118917,Basal cell carcinoma,0.55,0,,0,0,1,2.0,akceptuj,,,,c1da96347dc65127
+5,80,zaakceptowany,ISIC_0772652.jpg,ISIC_0772652,IL_2432555,brak_IL_2432555,Basal cell carcinoma,0.5497,0,,0,1,1,2.0,akceptuj,,,,d4ba25c34343f18f
+5,81,zaakceptowany,ISIC_2465599.jpg,ISIC_2465599,IL_4316871,brak_IL_4316871,Basal cell carcinoma,0.5492,0,,0,1,1,2.0,akceptuj,,,,c268494ab5ad3f87
+5,82,zaakceptowany,ISIC_9643914.jpg,ISIC_9643914,IL_3146700,brak_IL_3146700,Basal cell carcinoma,0.5487,0,,0,1,1,2.0,akceptuj,,,,a076cc9171b60ef6
+5,83,zaakceptowany,ISIC_6248808.jpg,ISIC_6248808,IL_7376850,brak_IL_7376850,Basal cell carcinoma,0.5483,0,,0,1,1,2.0,akceptuj,,,,c433198f4d64669f
+5,84,zaakceptowany,ISIC_0059009.jpg,ISIC_0059009,IL_7244147,brak_IL_7244147,Basal cell carcinoma,0.548,0,,0,1,1,2.0,akceptuj,,,,e58edba46d9072c1
+5,85,zaakceptowany,ISIC_0059546.jpg,ISIC_0059546,IL_3970501,brak_IL_3970501,Basal cell carcinoma,0.5449,0,,0,1,1,2.0,akceptuj,,,,e51bc93595f4414d
+5,86,zaakceptowany,ISIC_5873586.jpg,ISIC_5873586,IL_9977217,brak_IL_9977217,Basal cell carcinoma,0.5447,0,,0,1,1,2.0,akceptuj,,,,8466144b39d46def
+5,87,zaakceptowany,ISIC_7374190.jpg,ISIC_7374190,IL_9180201,brak_IL_9180201,Basal cell carcinoma,0.544,0,,0,1,1,2.0,akceptuj,,,,d43c0cf357cb5318
+5,88,zaakceptowany,ISIC_0022927.jpg,ISIC_0022927,brak_ISIC_0022927,IP_3442933,Basal cell carcinoma,0.5438,0,,0,1,1,2.0,akceptuj,,,,85fa33a85f64a84b
+5,89,zaakceptowany,ISIC_0065607.jpg,ISIC_0065607,IL_1943575,brak_IL_1943575,Basal cell carcinoma,0.5434,0,,0,1,1,2.0,akceptuj,,,,c2c7093b04761bdf
+5,90,zaakceptowany,ISIC_9218783.jpg,ISIC_9218783,IL_7170892,brak_IL_7170892,Basal cell carcinoma,0.5418,0,,0,1,1,2.0,akceptuj,,,,e06796cd4db66548
+5,91,zaakceptowany,ISIC_9356329.jpg,ISIC_9356329,IL_6316913,brak_IL_6316913,Basal cell carcinoma,0.5413,0,,0,1,1,2.0,akceptuj,,,,904ccd796c6c63cd
+5,92,zaakceptowany,ISIC_0022093.jpg,ISIC_0022093,brak_ISIC_0022093,IP_1166087,Basal cell carcinoma,0.541,0,,0,1,1,2.0,akceptuj,,,,915e496166965dd9
+5,93,zaakceptowany,ISIC_9992299.jpg,ISIC_9992299,IL_1470689,brak_IL_1470689,Basal cell carcinoma,0.5396,0,,0,1,1,2.0,akceptuj,,,,e5c11ae21cf536c9
+5,94,zaakceptowany,ISIC_0026337.jpg,ISIC_0026337,IL_9863076,brak_IL_9863076,Basal cell carcinoma,0.4844,0,,1,0,1,2.0,akceptuj,,,,edb3903d439ab4c2
+5,95,zaakceptowany,ISIC_0918357.jpg,ISIC_0918357,IL_3326001,brak_IL_3326001,Basal cell carcinoma,0.4834,0,,0,1,1,2.0,akceptuj,,,,c55a62e35ad61a1d
+5,96,zaakceptowany,ISIC_0023872.jpg,ISIC_0023872,brak_ISIC_0023872,IP_5085652,Basal cell carcinoma,0.4819,0,,1,0,1,2.0,akceptuj,,,,818707ff07d949b8
+5,97,zaakceptowany,ISIC_9552444.jpg,ISIC_9552444,IL_9780716,brak_IL_9780716,Basal cell carcinoma,0.4817,0,,0,1,1,2.0,akceptuj,,,,d43f2791589ac03f
+5,98,zaakceptowany,ISIC_4425251.jpg,ISIC_4425251,IL_3134757,brak_IL_3134757,Basal cell carcinoma,0.478,0,,1,1,1,2.0,akceptuj,,,,91c7c42e1a935b8f
+5,99,zaakceptowany,ISIC_0073161.jpg,ISIC_0073161,IL_9311780,brak_IL_9311780,Basal cell carcinoma,0.4768,0,,1,0,1,2.0,akceptuj,,,,b5d3c00d037f459b
+5,100,zaakceptowany,ISIC_3974904.jpg,ISIC_3974904,IL_6281110,brak_IL_6281110,Basal cell carcinoma,0.4763,0,,1,1,1,2.0,akceptuj,,,,a7bf98c20e4ebcc0
+5,101,zaakceptowany,ISIC_7482467.jpg,ISIC_7482467,IL_1281940,brak_IL_1281940,Basal cell carcinoma,0.4728,0,,0,1,1,2.0,akceptuj,,,,d07b1c2217da9c6d
+5,102,zaakceptowany,ISIC_0022838.jpg,ISIC_0022838,brak_ISIC_0022838,IP_6539503,Basal cell carcinoma,0.4688,0,,0,1,1,2.0,akceptuj,,,,85b6156b44df04fa
+5,103,zaakceptowany,ISIC_0101062.jpg,ISIC_0101062,IL_9083220,brak_IL_9083220,Basal cell carcinoma,0.4588,0,,1,1,1,2.0,akceptuj,,,,d436c3311ccc78bb
+5,104,zaakceptowany,ISIC_5271791.jpg,ISIC_5271791,IL_6484840,brak_IL_6484840,Basal cell carcinoma,0.4552,0,,1,1,1,2.0,akceptuj,,,,84e2594516b3df69
+5,105,zaakceptowany,ISIC_9562051.jpg,ISIC_9562051,IL_2880261,brak_IL_2880261,Basal cell carcinoma,0.4514,0,,1,1,1,2.0,akceptuj,,,,d13d61cb63c62b91
+5,106,zaakceptowany,ISIC_8554900.jpg,ISIC_8554900,IL_5193790,brak_IL_5193790,Basal cell carcinoma,0.4323,0,,1,1,1,2.0,akceptuj,,,,903443591ff54e37
+5,107,zaakceptowany,ISIC_0021963.jpg,ISIC_0021963,brak_ISIC_0021963,IP_0167789,Basal cell carcinoma,0.4228,0,,1,1,1,2.0,akceptuj,,,,c49b306583dd39d9
+5,108,zaakceptowany,ISIC_6101727.jpg,ISIC_6101727,IL_1918702,brak_IL_1918702,Basal cell carcinoma,0.4186,0,,1,1,1,2.0,akceptuj,,,,a07ec3628f8d369c
+5,109,zaakceptowany,ISIC_2485009.jpg,ISIC_2485009,IL_9629068,brak_IL_9629068,Basal cell carcinoma,0.4006,0,,1,1,1,2.0,akceptuj,,,,d41358cd65731d9c
+5,110,zaakceptowany,ISIC_0023740.jpg,ISIC_0023740,brak_ISIC_0023740,IP_8202598,Basal cell carcinoma,0.3983,0,,1,1,1,2.0,akceptuj,,,,d48e653911e53673
+5,111,zaakceptowany,ISIC_0715665.jpg,ISIC_0715665,IL_8918294,brak_IL_8918294,Basal cell carcinoma,0.3955,0,,1,0,1,2.0,akceptuj,,,,877319782d8d3a66
+5,112,zaakceptowany,ISIC_2821063.jpg,ISIC_2821063,IL_6995800,brak_IL_6995800,Basal cell carcinoma,0.3927,0,,1,0,1,2.0,akceptuj,,,,a632c99d26e7899c
+5,113,zaakceptowany,ISIC_0499568.jpg,ISIC_0499568,IL_6743301,brak_IL_6743301,Basal cell carcinoma,0.3888,0,,1,1,1,2.0,akceptuj,,,,87a458ee23b89d35
+5,114,zaakceptowany,ISIC_4966803.jpg,ISIC_4966803,IL_0313731,brak_IL_0313731,Basal cell carcinoma,0.3807,0,,1,1,1,2.0,akceptuj,,,,91bd4e433392e0fc
+5,115,zaakceptowany,ISIC_7363608.jpg,ISIC_7363608,IL_5122434,brak_IL_5122434,Basal cell carcinoma,0.3651,0,,1,1,1,2.0,akceptuj,,,,c5381d9b6ecccc54
+5,116,zaakceptowany,ISIC_9319124.jpg,ISIC_9319124,IL_3727802,brak_IL_3727802,Basal cell carcinoma,0.3273,0,,1,1,1,2.0,akceptuj,,,,84ee53b16d42e9ac
+5,117,do oceny,ISIC_0068795.jpg,ISIC_0068795,IL_8090834,brak_IL_8090834,Basal cell carcinoma,0.6905,0,,0,0,0,,,,,,e7b299c8d8872335
+5,118,do oceny,ISIC_0067305.jpg,ISIC_0067305,IL_7658526,brak_IL_7658526,Basal cell carcinoma,0.6517,0,,0,0,0,,,,,,b562c5de145e5263
+5,119,do oceny,ISIC_0065432.jpg,ISIC_0065432,IL_3908564,brak_IL_3908564,Basal cell carcinoma,0.644,0,,0,0,0,,,,,,bb95cd4ec0494cf8
+5,120,do oceny,ISIC_0055225.jpg,ISIC_0055225,IL_9609560,brak_IL_9609560,Basal cell carcinoma,0.6118,0,,0,1,0,,,,,,951c557355d4443f
+5,121,do oceny,ISIC_0058313.jpg,ISIC_0058313,IL_7051036,brak_IL_7051036,Basal cell carcinoma,0.5882,0,,0,0,0,,,,,,e6d591409afeb2a1
+5,122,do oceny,ISIC_6852771.jpg,ISIC_6852771,IL_2674670,brak_IL_2674670,Basal cell carcinoma,0.5869,0,,0,0,0,,,,,,a6d8996665b9ec0c
+5,123,do oceny,ISIC_0058905.jpg,ISIC_0058905,IL_4391327,brak_IL_4391327,Basal cell carcinoma,0.581,0,,0,0,0,,,,,,fe95914b17715185
+5,124,do oceny,ISIC_0060591.jpg,ISIC_0060591,IL_6414543,brak_IL_6414543,Basal cell carcinoma,0.5633,0,,0,1,0,,,,,,f089c63879ce3971
+5,125,do oceny,ISIC_0072623.jpg,ISIC_0072623,IL_5415984,brak_IL_5415984,Basal cell carcinoma,0.5596,0,,0,1,0,,,,,,86917653f08f4ed4
+5,126,do oceny,ISIC_0059736.jpg,ISIC_0059736,IL_7460212,brak_IL_7460212,Basal cell carcinoma,0.5543,0,,0,1,0,,,,,,e98dd872660c9b72
+5,127,do oceny,ISIC_0066598.jpg,ISIC_0066598,IL_5156865,brak_IL_5156865,Basal cell carcinoma,0.5456,0,,0,1,0,,,,,,a53199c452c1ddde
+5,128,do oceny,ISIC_0053559.jpg,ISIC_0053559,IL_8913758,brak_IL_8913758,Basal cell carcinoma,0.5424,0,,0,1,0,,,,,,e9a9965c49b531c9
+5,129,do oceny,ISIC_0070642.jpg,ISIC_0070642,IL_3832137,brak_IL_3832137,Basal cell carcinoma,0.5389,0,,0,1,0,,,,,,e45dc53250e6595b
+5,130,do oceny,ISIC_5675875.jpg,ISIC_5675875,IL_5771256,brak_IL_5771256,Basal cell carcinoma,0.5368,0,,1,0,0,,,,,,a664d9999c2664eb
+5,131,do oceny,ISIC_4649816.jpg,ISIC_4649816,IL_4203522,brak_IL_4203522,Basal cell carcinoma,0.535,0,,1,0,0,,,,,,e3d626ca76276611
+5,132,do oceny,ISIC_0021652.jpg,ISIC_0021652,brak_ISIC_0021652,IP_2559011,Basal cell carcinoma,0.5332,0,,0,1,0,,,,,,d53f7cf865251281
+5,133,do oceny,ISIC_7918518.jpg,ISIC_7918518,IL_8692782,brak_IL_8692782,Basal cell carcinoma,0.5315,0,,0,1,0,,,,,,8477d390586ccf96
+5,134,do oceny,ISIC_0013541.jpg,ISIC_0013541,IL_7151974,brak_IL_7151974,Basal cell carcinoma,0.5304,0,,0,1,0,,,,,,e58a11ab5465d9e9
+5,135,do oceny,ISIC_0013894.jpg,ISIC_0013894,IL_3145849,brak_IL_3145849,Basal cell carcinoma,0.5293,0,,0,1,0,,,,,,909b017f558b572e
+5,136,do oceny,ISIC_3235332.jpg,ISIC_3235332,IL_2704222,brak_IL_2704222,Basal cell carcinoma,0.5288,0,,0,0,0,,,,,,c5c91e8c235e6a8f
+5,137,do oceny,ISIC_8943375.jpg,ISIC_8943375,IL_4149493,brak_IL_4149493,Basal cell carcinoma,0.5274,0,,0,1,0,,,,,,e49511c916b943fe
+5,138,do oceny,ISIC_0069185.jpg,ISIC_0069185,IL_3019868,brak_IL_3019868,Basal cell carcinoma,0.5227,0,,0,0,0,,,,,,b138ccc73338ccc7
+5,139,do oceny,ISIC_0056510.jpg,ISIC_0056510,IL_7757998,brak_IL_7757998,Basal cell carcinoma,0.5227,0,,0,0,0,,,,,,e6c0c93636cdf107
+5,140,do oceny,ISIC_6642031.jpg,ISIC_6642031,IL_5738134,brak_IL_5738134,Basal cell carcinoma,0.5225,0,,0,1,0,,,,,,f03859a611635fce
+5,141,do oceny,ISIC_4384547.jpg,ISIC_4384547,IL_9552156,brak_IL_9552156,Basal cell carcinoma,0.5211,0,,0,1,0,,,,,,c5d2547d41b925ae
+5,142,do oceny,ISIC_0059453.jpg,ISIC_0059453,IL_3484550,brak_IL_3484550,Basal cell carcinoma,0.5199,0,,0,1,0,,,,,,bc8bc73047ce086f
+5,143,do oceny,ISIC_7774908.jpg,ISIC_7774908,IL_3039363,brak_IL_3039363,Basal cell carcinoma,0.5196,0,,0,1,0,,,,,,b7939f3219a76490
+5,144,do oceny,ISIC_0030452.jpg,ISIC_0030452,IL_4726254,brak_IL_4726254,Basal cell carcinoma,0.5141,0,,0,1,0,,,,,,d06a4e372785d539
+5,145,do oceny,ISIC_7782700.jpg,ISIC_7782700,IL_2918180,brak_IL_2918180,Basal cell carcinoma,0.5138,0,,0,1,0,,,,,,844c18732efc73e9
+5,146,do oceny,ISIC_0013730.jpg,ISIC_0013730,IL_5150098,brak_IL_5150098,Basal cell carcinoma,0.5123,0,,0,1,0,,,,,,b0d7950c0579c577
+5,147,do oceny,ISIC_0072047.jpg,ISIC_0072047,IL_0069872,brak_IL_0069872,Basal cell carcinoma,0.5074,0,,0,0,0,,,,,,c30d1c3e73cc4c73
+5,148,do oceny,ISIC_1239264.jpg,ISIC_1239264,IL_8031669,brak_IL_8031669,Basal cell carcinoma,0.5064,0,,1,0,0,,,,,,85c33d82acf4685f
+5,149,do oceny,ISIC_9855822.jpg,ISIC_9855822,brak_ISIC_9855822,IP_2917753,Basal cell carcinoma,0.505,0,,0,0,0,,,,,,807b0dcc37215fa7
+5,150,do oceny,ISIC_0971123.jpg,ISIC_0971123,IL_3836010,brak_IL_3836010,Basal cell carcinoma,0.5028,0,,0,1,0,,,,,,91e34e71ce1c113f
+5,151,do oceny,ISIC_2309647.jpg,ISIC_2309647,IL_5526869,brak_IL_5526869,Basal cell carcinoma,0.5017,0,,0,1,0,,,,,,b1390f664f0f92f0
+5,152,do oceny,ISIC_0072871.jpg,ISIC_0072871,IL_0047580,brak_IL_0047580,Basal cell carcinoma,0.5008,0,,0,0,0,,,,,,adcf92386987925c
+5,153,do oceny,ISIC_0022900.jpg,ISIC_0022900,brak_ISIC_0022900,IP_4771864,Basal cell carcinoma,0.5007,0,,0,1,0,,,,,,903f01e91c94a7fd
+5,154,do oceny,ISIC_1938835.jpg,ISIC_1938835,IL_9592842,brak_IL_9592842,Basal cell carcinoma,0.4987,0,,0,1,0,,,,,,e03e8bd5350ed652
+5,155,do oceny,ISIC_0013180.jpg,ISIC_0013180,IL_9860161,brak_IL_9860161,Basal cell carcinoma,0.4984,0,,0,1,0,,,,,,80f580dc11ff46f3
+5,156,do oceny,ISIC_6098668.jpg,ISIC_6098668,IL_4703857,brak_IL_4703857,Basal cell carcinoma,0.4898,0,,0,0,0,,,,,,c4d9596a269bdb24
+5,157,do oceny,ISIC_7436712.jpg,ISIC_7436712,IL_4990180,brak_IL_4990180,Basal cell carcinoma,0.4873,0,,0,1,0,,,,,,c0b605cb4d6e43f6
+5,158,do oceny,ISIC_1420747.jpg,ISIC_1420747,IL_9623656,brak_IL_9623656,Basal cell carcinoma,0.4845,0,,0,1,0,,,,,,d56452db914f4e89
+5,159,do oceny,ISIC_0055773.jpg,ISIC_0055773,IL_6066055,brak_IL_6066055,Basal cell carcinoma,0.484,0,,1,0,0,,,,,,f161ce9e3264c9d1
+5,160,do oceny,ISIC_0067853.jpg,ISIC_0067853,IL_2463761,brak_IL_2463761,Basal cell carcinoma,0.484,0,,1,0,0,,,,,,d4574d5e554310af
+5,161,do oceny,ISIC_3050487.jpg,ISIC_3050487,IL_0651741,brak_IL_0651741,Basal cell carcinoma,0.4814,0,,0,1,0,,,,,,97a3525f047ba41e
+5,162,do oceny,ISIC_2202519.jpg,ISIC_2202519,IL_8925719,brak_IL_8925719,Basal cell carcinoma,0.4794,0,,1,0,0,,,,,,c6b4199966b691d9
+5,163,do oceny,ISIC_7319361.jpg,ISIC_7319361,IL_5091814,brak_IL_5091814,Basal cell carcinoma,0.4754,0,,0,1,0,,,,,,85c31aca4d7b46e9
+5,164,do oceny,ISIC_2337700.jpg,ISIC_2337700,IL_4708649,brak_IL_4708649,Basal cell carcinoma,0.473,0,,1,0,0,,,,,,90c431dd7f39c718
+5,165,do oceny,ISIC_0783408.jpg,ISIC_0783408,IL_6897591,brak_IL_6897591,Basal cell carcinoma,0.4689,0,,1,0,0,,,,,,ea5a97592427a1b5
+5,166,do oceny,ISIC_0058257.jpg,ISIC_0058257,IL_5990086,brak_IL_5990086,Basal cell carcinoma,0.4657,0,,0,0,0,,,,,,b89c94e2cc377c98
+5,167,do oceny,ISIC_7983538.jpg,ISIC_7983538,IL_3656714,brak_IL_3656714,Basal cell carcinoma,0.462,0,,1,0,0,,,,,,e61b8cecd2663991
+5,168,do oceny,ISIC_4216162.jpg,ISIC_4216162,IL_0515477,brak_IL_0515477,Basal cell carcinoma,0.4604,0,,0,0,0,,,,,,81ff55aa55a25507
+5,169,do oceny,ISIC_0124081.jpg,ISIC_0124081,IL_0115590,brak_IL_0115590,Basal cell carcinoma,0.457,0,,1,0,0,,,,,,854d386d1bb2e89b
+5,170,do oceny,ISIC_0021809.jpg,ISIC_0021809,brak_ISIC_0021809,IP_0836831,Basal cell carcinoma,0.4559,0,,1,0,0,,,,,,84999966399b666d
+5,171,do oceny,ISIC_8338562.jpg,ISIC_8338562,brak_ISIC_8338562,IP_1693015,Basal cell carcinoma,0.4555,0,,1,0,0,,,,,,d66dc86c46813f3c
+5,172,do oceny,ISIC_6589696.jpg,ISIC_6589696,IL_9746868,brak_IL_9746868,Basal cell carcinoma,0.4541,0,,1,0,0,,,,,,b164cc07e0e6d799
+5,173,do oceny,ISIC_6712731.jpg,ISIC_6712731,IL_9947908,brak_IL_9947908,Basal cell carcinoma,0.4536,0,,0,1,0,,,,,,d4b65ba968e40ad6
+5,174,do oceny,ISIC_4757447.jpg,ISIC_4757447,IL_4383130,brak_IL_4383130,Basal cell carcinoma,0.4512,0,,0,1,0,,,,,,81ba449b197c5677
+5,175,do oceny,ISIC_1695711.jpg,ISIC_1695711,IL_5930295,brak_IL_5930295,Basal cell carcinoma,0.4445,0,,0,1,0,,,,,,91ac5e7f01ab29ac
+5,176,do oceny,ISIC_4186883.jpg,ISIC_4186883,IL_0761140,brak_IL_0761140,Basal cell carcinoma,0.4443,0,,1,0,0,,,,,,9e9ba0551faed064
+5,177,do oceny,ISIC_0059210.jpg,ISIC_0059210,IL_0988742,brak_IL_0988742,Basal cell carcinoma,0.4419,0,,1,0,0,,,,,,e6c39d9427699a94
+5,178,do oceny,ISIC_1018753.jpg,ISIC_1018753,IL_1860378,brak_IL_1860378,Basal cell carcinoma,0.4403,0,,1,1,0,,,,,,f1598cc775b87830
+5,179,do oceny,ISIC_8551756.jpg,ISIC_8551756,IL_7288845,brak_IL_7288845,Basal cell carcinoma,0.4401,0,,1,1,0,,,,,,d25acb2aa9e9238d
+5,180,do oceny,ISIC_0022773.jpg,ISIC_0022773,brak_ISIC_0022773,IP_9215902,Basal cell carcinoma,0.4384,0,,1,1,0,,,,,,d011cd2667fc03fc
+5,181,do oceny,ISIC_2571626.jpg,ISIC_2571626,IL_3299607,brak_IL_3299607,Basal cell carcinoma,0.4367,0,,1,1,0,,,,,,f67a85a6a22be285
+5,182,do oceny,ISIC_0057407.jpg,ISIC_0057407,IL_1126865,brak_IL_1126865,Basal cell carcinoma,0.4362,0,,1,0,0,,,,,,f226cd72628e3933
+5,183,do oceny,ISIC_0022890.jpg,ISIC_0022890,brak_ISIC_0022890,IP_4182730,Basal cell carcinoma,0.436,0,,1,1,0,,,,,,b1cb44be613f08ce
+5,184,do oceny,ISIC_0645934.jpg,ISIC_0645934,IL_8854327,brak_IL_8854327,Basal cell carcinoma,0.4349,0,,1,1,0,,,,,,e96dc9295ca92a55
+5,185,do oceny,ISIC_3251714.jpg,ISIC_3251714,IL_2634520,brak_IL_2634520,Basal cell carcinoma,0.4346,0,,1,1,0,,,,,,c749aa5255d1a9e6
+5,186,do oceny,ISIC_0058067.jpg,ISIC_0058067,IL_7636988,brak_IL_7636988,Basal cell carcinoma,0.4344,0,,1,0,0,,,,,,e44d9194a58ddd9a
+5,187,do oceny,ISIC_0022636.jpg,ISIC_0022636,brak_ISIC_0022636,IP_6858866,Basal cell carcinoma,0.4339,0,,1,1,0,,,,,,d5d9671624d36835
+5,188,do oceny,ISIC_0022885.jpg,ISIC_0022885,brak_ISIC_0022885,IP_6458416,Basal cell carcinoma,0.4283,0,,1,1,0,,,,,,c1ba4d8d366b9c49
+5,189,do oceny,ISIC_0027601.jpg,ISIC_0027601,IL_7379475,brak_IL_7379475,Basal cell carcinoma,0.4272,0,,0,1,0,,,,,,b29fc9662630b1b3
+5,190,do oceny,ISIC_3005181.jpg,ISIC_3005181,IL_5901848,brak_IL_5901848,Basal cell carcinoma,0.4266,0,,0,1,0,,,,,,d2dc9985e3d29788
+5,191,do oceny,ISIC_0059474.jpg,ISIC_0059474,IL_7763095,brak_IL_7763095,Basal cell carcinoma,0.4246,0,,0,0,0,,,,,,f34ccc2d51998f70
+5,192,do oceny,ISIC_5036479.jpg,ISIC_5036479,IL_1038560,IP_5543648,Basal cell carcinoma,0.4207,0,,1,0,0,,,,,,d097459d5cd55073
+5,193,do oceny,ISIC_0072037.jpg,ISIC_0072037,IL_0275242,brak_IL_0275242,Basal cell carcinoma,0.4192,0,,1,1,0,,,,,,9c2ac3553caa5579
+5,194,do oceny,ISIC_9849120.jpg,ISIC_9849120,IL_8578513,brak_IL_8578513,Basal cell carcinoma,0.4191,0,,0,0,0,,,,,,d6a54854335adc9b
+5,195,do oceny,ISIC_5826969.jpg,ISIC_5826969,IL_3044771,brak_IL_3044771,Basal cell carcinoma,0.4172,0,,1,0,0,,,,,,cbaa312fd4358672
+5,196,do oceny,ISIC_4665992.jpg,ISIC_4665992,IL_0619610,IP_4758058,Basal cell carcinoma,0.4163,0,,1,0,0,,,,,,c46e578c1d7951d1
+5,197,do oceny,ISIC_2530103.jpg,ISIC_2530103,IL_8748283,brak_IL_8748283,Basal cell carcinoma,0.4145,0,,1,0,0,,,,,,cb2a4146ad74b5b5
+5,198,do oceny,ISIC_9351886.jpg,ISIC_9351886,IL_2852064,brak_IL_2852064,Basal cell carcinoma,0.413,0,,0,1,0,,,,,,d4aa4a952b910efe
+5,199,do oceny,ISIC_0022886.jpg,ISIC_0022886,brak_ISIC_0022886,IP_6458416,Basal cell carcinoma,0.4115,0,,1,1,0,,,,,,87fa4d893469b469
+5,200,do oceny,ISIC_3215995.jpg,ISIC_3215995,IL_6122367,brak_IL_6122367,Basal cell carcinoma,0.4107,0,,1,1,0,,,,,,cd3316e61a5c5d58
+5,201,do oceny,ISIC_6946678.jpg,ISIC_6946678,IL_0121394,brak_IL_0121394,Basal cell carcinoma,0.4088,0,,0,1,0,,,,,,c5255e450fae44eb
+5,202,do oceny,ISIC_0022810.jpg,ISIC_0022810,brak_ISIC_0022810,IP_7645715,Basal cell carcinoma,0.4083,0,,1,1,0,,,,,,d0c91e31de58a7e2
+5,203,do oceny,ISIC_5293815.jpg,ISIC_5293815,IL_9099614,brak_IL_9099614,Basal cell carcinoma,0.4079,0,,1,1,0,,,,,,9cf0919bdd0dc43c
+5,204,do oceny,ISIC_8068358.jpg,ISIC_8068358,IL_0225053,brak_IL_0225053,Basal cell carcinoma,0.4071,0,,1,1,0,,,,,,9f2b7cab68b54114
+5,205,do oceny,ISIC_7828331.jpg,ISIC_7828331,IL_0322820,brak_IL_0322820,Basal cell carcinoma,0.4045,0,,1,1,0,,,,,,95c2148ae4baaafd
+5,206,do oceny,ISIC_0060823.jpg,ISIC_0060823,IL_8864730,brak_IL_8864730,Basal cell carcinoma,0.4015,0,,1,1,0,,,,,,e8edd849c053c3ce
+5,207,do oceny,ISIC_1890330.jpg,ISIC_1890330,IL_0710738,brak_IL_0710738,Basal cell carcinoma,0.4008,0,,0,1,0,,,,,,a53b9f6621c1d88e
+5,208,do oceny,ISIC_3331148.jpg,ISIC_3331148,IL_8569852,brak_IL_8569852,Basal cell carcinoma,0.398,0,,1,1,0,,,,,,c905d7d22f2d02cf
+5,209,do oceny,ISIC_0617272.jpg,ISIC_0617272,IL_3527246,brak_IL_3527246,Basal cell carcinoma,0.3966,0,,1,0,0,,,,,,b6e116c40d99d9dc
+5,210,do oceny,ISIC_8334167.jpg,ISIC_8334167,IL_7637408,brak_IL_7637408,Basal cell carcinoma,0.3895,0,,1,1,0,,,,,,845f1c7f3e1c1f04
+5,211,do oceny,ISIC_4270494.jpg,ISIC_4270494,IL_4860977,brak_IL_4860977,Basal cell carcinoma,0.3872,0,,1,0,0,,,,,,eb362512e1d14bb5
+5,212,do oceny,ISIC_9597152.jpg,ISIC_9597152,IL_8783042,brak_IL_8783042,Basal cell carcinoma,0.3822,0,,0,1,0,,,,,,87ae0fc11531793e
+5,213,do oceny,ISIC_4608930.jpg,ISIC_4608930,IL_3850759,brak_IL_3850759,Basal cell carcinoma,0.3785,0,,0,1,0,,,,,,847254df44c31edb
+5,214,do oceny,ISIC_0021653.jpg,ISIC_0021653,brak_ISIC_0021653,IP_2559011,Basal cell carcinoma,0.3759,0,,0,1,0,,,,,,c584308376a4defe
+5,215,do oceny,ISIC_8802195.jpg,ISIC_8802195,IL_6361168,IP_4473222,Basal cell carcinoma,0.3656,0,,1,0,0,,,,,,a48292eb65bb90ed
+5,216,do oceny,ISIC_6303124.jpg,ISIC_6303124,IL_2995561,brak_IL_2995561,Basal cell carcinoma,0.3607,0,,1,1,0,,,,,,c5744227c5b432fd
+5,217,do oceny,ISIC_6664385.jpg,ISIC_6664385,IL_9891948,brak_IL_9891948,Basal cell carcinoma,0.3605,0,,1,0,0,,,,,,cf462d6d60b185f2
+5,218,do oceny,ISIC_4599594.jpg,ISIC_4599594,IL_8445981,brak_IL_8445981,Basal cell carcinoma,0.3585,0,,0,1,0,,,,,,91370dfa3334d554
+5,219,do oceny,ISIC_3585425.jpg,ISIC_3585425,IL_0210304,brak_IL_0210304,Basal cell carcinoma,0.3483,0,,0,1,0,,,,,,f61889c366b3666c
+5,220,do oceny,ISIC_4471113.jpg,ISIC_4471113,IL_1356310,brak_IL_1356310,Basal cell carcinoma,0.341,0,,0,1,0,,,,,,c5db1332657e512c
+5,221,do oceny,ISIC_2873988.jpg,ISIC_2873988,IL_2088463,brak_IL_2088463,Basal cell carcinoma,0.3382,0,,0,1,0,,,,,,b60cc96273cd1f23
+5,222,do oceny,ISIC_8943527.jpg,ISIC_8943527,IL_0664842,brak_IL_0664842,Basal cell carcinoma,0.3274,0,,0,1,0,,,,,,c097606d11bf1377
+5,223,do oceny,ISIC_4828029.jpg,ISIC_4828029,IL_0873714,IP_1059364,Basal cell carcinoma,0.3232,0,,1,0,0,,,,,,894d1596566e47b5
+5,224,do oceny,ISIC_0064901.jpg,ISIC_0064901,IL_4641667,brak_IL_4641667,Basal cell carcinoma,0.3226,0,,0,1,0,,,,,,890b54b56ded54a9
+5,225,do oceny,ISIC_0510537.jpg,ISIC_0510537,IL_0772514,brak_IL_0772514,Basal cell carcinoma,0.3189,0,,0,1,0,,,,,,b28dcc3a9dc7e290
+5,226,do oceny,ISIC_7644369.jpg,ISIC_7644369,IL_2328375,brak_IL_2328375,Basal cell carcinoma,0.3176,0,,0,1,0,,,,,,b5eecb387140c13b
+5,227,do oceny,ISIC_8305576.jpg,ISIC_8305576,IL_5390577,brak_IL_5390577,Basal cell carcinoma,0.3165,0,,1,0,0,,,,,,d3ce86316dcc1a33
+5,228,do oceny,ISIC_0023058.jpg,ISIC_0023058,brak_ISIC_0023058,IP_5887639,Basal cell carcinoma,0.3142,0,,1,1,0,,,,,,c4d540d92cd79b2e
+5,229,do oceny,ISIC_0023987.jpg,ISIC_0023987,brak_ISIC_0023987,IP_0215663,Basal cell carcinoma,0.3059,0,,1,1,0,,,,,,84d66c1655c746ee
+5,230,do oceny,ISIC_8176795.jpg,ISIC_8176795,IL_0993436,brak_IL_0993436,Basal cell carcinoma,0.2942,0,,1,1,0,,,,,,d404455879bf4d3d
+5,231,do oceny,ISIC_0023993.jpg,ISIC_0023993,brak_ISIC_0023993,IP_0215663,Basal cell carcinoma,0.2881,0,,1,1,0,,,,,,95f81ec865933f42
+5,232,do oceny,ISIC_0022097.jpg,ISIC_0022097,brak_ISIC_0022097,IP_2607516,Basal cell carcinoma,0.2733,0,,1,0,0,,,,,,c84b852d9992d7b6
+5,233,do oceny,ISIC_1012530.jpg,ISIC_1012530,IL_6783043,brak_IL_6783043,Basal cell carcinoma,0.2636,0,,1,1,0,,,,,,bee24e223e2a3a2b
+5,234,do oceny,ISIC_3163093.jpg,ISIC_3163093,IL_3052148,brak_IL_3052148,Basal cell carcinoma,0.2549,0,,1,1,0,,,,,,b733d96999a0acc4
+5,235,do oceny,ISIC_1844015.jpg,ISIC_1844015,IL_2760690,brak_IL_2760690,Basal cell carcinoma,0.212,0,,1,1,0,,,,,,91548e6769d93c69

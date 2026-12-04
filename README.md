@@ -33,3 +33,8 @@ GridSearchCV z 10-krotną walidacją krzyżową – razem 240 660 trenowań. Naj
 Najlepsze modele wszystkich metod selekcji miały w walidacji 0,45; przy remisie wygrywa model z mniejszą liczbą cech:
 12_SBS_RF (las losowy, 12 cech). Ewaluacja raz, na zbiorze testowym (600 obrazów): dokładność
 0,41; średnie makro: precyzja 0,42, czułość 0,41, F1 0,41.
+
+## Rozszerzenie zbioru (grudzień 2026)
+Na lab 1 mieliśmy po 450 obrazów na klasę – po filtrach jakości zabrakło dobrych obrazów SCC. Prowadzący prosił o 500–600,
+więc w grudniu dobraliśmy obrazy według tych samych kryteriów: 550 na klasę, w SCC 536. Nowe obrazy
+przechodzą etapy 2–3, a etapy 4–7 liczymy od nowa na całym zbiorze. Szczegóły: `rozszerzenie/README.md`.
