@@ -1,0 +1,17 @@
+{
+ "A_wariant_glowny_crop": {
+  "pliki_png": 418,
+  "wpisy_legendy": 418,
+  "legenda_rowna_plikom": true,
+  "png_8bit_skala_szarosci_kwadrat": true,
+  "sha256_zgodne": true,
+  "isic_unikalne": true,
+  "brak_duplikatow_tresci": true,
+  "wszystkie_wejscia_rozliczone": true,
+  "bok_min": 108,
+  "bok_max": 1024,
+  "zip_test_crc": true,
+  "zip_zgodny_z_katalogiem": true
+ },
+ "wszystko_ok": true
+}
