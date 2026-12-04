@@ -1,0 +1,62 @@
+--- materialy/ekstrakcjaDanych.py
++++ qc/ekstrakcja_A/ekstrakcjaDanych.py
+@@ -10,10 +10,11 @@
+ 
+ # *** USTAWIENIA **************
+ PLIK_WYJSCIOWY = 'DATA_FULL.csv'
+-LICZEBNOSC_KLASY_0 = 10
+-LICZEBNOSC_KLASY_1 = 10
+-#LICZEBNOSC_KLASY_2 = 
+-#LICZEBNOSC_KLASY_3 = 
++LICZEBNOSC_KLASY_0 = 542
++LICZEBNOSC_KLASY_1 = 498
++LICZEBNOSC_KLASY_2 = 532
++LICZEBNOSC_KLASY_3 = 415
++LICZEBNOSC_KLASY_4 = 430
+ 
+ def ekstrakcjaNaglowka():
+     print('\n*** EKSTRAKCJA NAGŁÓWKA ***')        
+@@ -54,17 +55,20 @@
+         dodajKlase(writer, 'klasa0-', LICZEBNOSC_KLASY_0)                        
+         print('*** KLASA 1 ***')        
+         dodajKlase(writer, 'klasa1-', LICZEBNOSC_KLASY_1)
+-        #print('*** KLASA 2 ***')
+-        #dodajKlase(writer, 'klasa2-', LICZEBNOSC_KLASY_2)
+-        #print('*** KLASA 3 ***')
+-        #dodajKlase(writer, 'klasa3-', LICZEBNOSC_KLASY_3)
++        print('*** KLASA 2 ***')
++        dodajKlase(writer, 'klasa2-', LICZEBNOSC_KLASY_2)
++        print('*** KLASA 3 ***')
++        dodajKlase(writer, 'klasa3-', LICZEBNOSC_KLASY_3)
++        print('*** KLASA 4 ***')
++        dodajKlase(writer, 'klasa4-', LICZEBNOSC_KLASY_4)
+ 
+ def dodajEtykietyKlas():
+     dane = pd.read_csv(PLIK_WYJSCIOWY, sep=';', decimal='.')
+     dane.loc[0:LICZEBNOSC_KLASY_0-1,'F'] = 0
+     dane.loc[LICZEBNOSC_KLASY_0:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1-1,'F'] = 1
+-    #dane.loc[LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2-1,'F'] = 2
+-    #dane.loc[LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2+LICZEBNOSC_KLASY_3-1,'F'] = 3
++    dane.loc[LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2-1,'F'] = 2
++    dane.loc[LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2+LICZEBNOSC_KLASY_3-1,'F'] = 3
++    dane.loc[LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2+LICZEBNOSC_KLASY_3:LICZEBNOSC_KLASY_0+LICZEBNOSC_KLASY_1+LICZEBNOSC_KLASY_2+LICZEBNOSC_KLASY_3+LICZEBNOSC_KLASY_4-1,'F'] = 4
+     dane.to_csv (PLIK_WYJSCIOWY, sep=';', index = None, float_format='%g')
+ 
+ def main():    
+@@ -73,10 +77,12 @@
+     ekstrakcjaDanych('klasa0-', LICZEBNOSC_KLASY_0)
+     print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 1 ***')
+     ekstrakcjaDanych('klasa1-', LICZEBNOSC_KLASY_1)
+-    #print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 2 ***')
+-    #ekstrakcjaDanych('klasa2-', LICZEBNOSC_KLASY_2)    
+-    #print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 3 ***')
+-    #ekstrakcjaDanych('klasa3-', LICZEBNOSC_KLASY_3)
++    print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 2 ***')
++    ekstrakcjaDanych('klasa2-', LICZEBNOSC_KLASY_2)    
++    print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 3 ***')
++    ekstrakcjaDanych('klasa3-', LICZEBNOSC_KLASY_3)
++    print('*** TWORZENIE PLIKÓW TYMCZASOWYCH - KLASA 4 ***')
++    ekstrakcjaDanych('klasa4-', LICZEBNOSC_KLASY_4)
+     scalanieDanych()
+     dodajEtykietyKlas()
+     print('\nUtworzono plik', PLIK_WYJSCIOWY)

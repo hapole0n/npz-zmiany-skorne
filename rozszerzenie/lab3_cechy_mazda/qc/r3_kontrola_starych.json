@@ -1,0 +1,46 @@
+{
+ "stary": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\stare\\data_full_lab3.csv",
+ "nowy": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+ "wiersze_stary": 1999,
+ "wiersze_nowy": 2417,
+ "kolumny_identyczne": true,
+ "klasy": {
+  "0": {
+   "stare": 449,
+   "nowe_razem": 542,
+   "dodane": 93,
+   "identyczne": true,
+   "wiersze_rozne": 0
+  },
+  "1": {
+   "stare": 414,
+   "nowe_razem": 498,
+   "dodane": 84,
+   "identyczne": true,
+   "wiersze_rozne": 0
+  },
+  "2": {
+   "stare": 433,
+   "nowe_razem": 532,
+   "dodane": 99,
+   "identyczne": true,
+   "wiersze_rozne": 0
+  },
+  "3": {
+   "stare": 341,
+   "nowe_razem": 415,
+   "dodane": 74,
+   "identyczne": true,
+   "wiersze_rozne": 0
+  },
+  "4": {
+   "stare": 362,
+   "nowe_razem": 430,
+   "dodane": 68,
+   "identyczne": true,
+   "wiersze_rozne": 0
+  }
+ },
+ "klasy_ciagle": true,
+ "wszystko_ok": true
+}
