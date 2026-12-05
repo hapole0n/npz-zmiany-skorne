@@ -1,0 +1,75 @@
+{
+ "uczenie": {
+  "N": {
+   "n": 363,
+   "milk": 144,
+   "udzial_milk": 0.3967
+  },
+  "SK": {
+   "n": 348,
+   "milk": 47,
+   "udzial_milk": 0.1351
+  },
+  "MM": {
+   "n": 376,
+   "milk": 132,
+   "udzial_milk": 0.3511
+  },
+  "SCC": {
+   "n": 304,
+   "milk": 161,
+   "udzial_milk": 0.5296
+  },
+  "BCC": {
+   "n": 300,
+   "milk": 186,
+   "udzial_milk": 0.62
+  }
+ },
+ "nowe": {
+  "N": {
+   "n": 100,
+   "milk": 100,
+   "udzial_milk": 1.0,
+   "czulosc_milk": 0.34,
+   "czulosc_inne": null,
+   "inne": 0
+  },
+  "SK": {
+   "n": 100,
+   "milk": 96,
+   "udzial_milk": 0.96,
+   "czulosc_milk": 0.0208,
+   "czulosc_inne": 0.0,
+   "inne": 4
+  },
+  "MM": {
+   "n": 100,
+   "milk": 100,
+   "udzial_milk": 1.0,
+   "czulosc_milk": 0.63,
+   "czulosc_inne": null,
+   "inne": 0
+  },
+  "SCC": {
+   "n": 87,
+   "milk": 87,
+   "udzial_milk": 1.0,
+   "czulosc_milk": 0.4828,
+   "czulosc_inne": null,
+   "inne": 0
+  },
+  "BCC": {
+   "n": 100,
+   "milk": 99,
+   "udzial_milk": 0.99,
+   "czulosc_milk": 0.5657,
+   "czulosc_inne": 0.0,
+   "inne": 1
+  }
+ },
+ "uczenie_razem": {
+  "n": 1691,
+  "milk": 670
+ }
+}

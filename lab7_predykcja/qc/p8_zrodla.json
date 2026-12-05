@@ -1,0 +1,49 @@
+{
+ "A": {
+  "kadry": 2417,
+  "attribution_top": {
+   "MILK study team": 929,
+   "Anonymous": 661,
+   "Hospital Clínic de Barcelona": 337
+  },
+  "oryginal_600x450": 927,
+  "bok_kadru_min_mediana_max": [
+   107,
+   492.0,
+   1024
+  ]
+ },
+ "A_MILK": {
+  "kadry": 929,
+  "attribution_top": {
+   "MILK study team": 929
+  },
+  "oryginal_600x450": 927,
+  "bok_kadru_min_mediana_max": [
+   107,
+   319.0,
+   450
+  ]
+ },
+ "A_MILK_na_klase": {
+  "0": 227,
+  "1": 63,
+  "2": 182,
+  "3": 205,
+  "4": 252
+ },
+ "B1": {
+  "kadry": 451,
+  "attribution_top": {
+   "MILK study team": 451
+  },
+  "oryginal_600x450": 451,
+  "bok_kadru_min_mediana_max": [
+   87,
+   363.0,
+   450
+  ]
+ },
+ "wspolne_lesion_id": 0,
+ "wspolne_isic_id": 0
+}

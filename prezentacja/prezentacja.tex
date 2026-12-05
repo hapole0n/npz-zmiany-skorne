@@ -60,6 +60,15 @@
   12\_RELIEF\_RF/0.436/0.018/12, 8\_SFS\_MLP/0.438/0.042/8, 17\_SBS\_MLP/0.445/0.026/17, 22\_RFE\_SVM/0.437/0.034/22}
 \def\CVwybranyIdx{5}            % który słupek to model wybrany (od 0)
 \def\CVosMin{0.35}\def\CVosMax{0.50}  % oś wykresu, krok 0,05; musi objąć każde „średnia ± odchylenie” z zapasem
+% etap 8 (lab 7): predykcja nowych obrazów – predykcja\wyniki\metryki_nowe_obrazy.json, predykcja\qc\p8_kadry.json (slajd 12)
+\def\PredObrazy{487}           % nowe obrazy = prognozy prognozowanie.py
+\def\PredNaKlase{100}          % cel na klasę
+\def\PredSCC{87}               % SCC: tyle, ile było (prawdziwe N)
+\def\PredAcc{0,40}             % dokładność na nowych obrazach (do 0,01)
+\def\PredAccProc{40,5\%}
+\def\PredCIdol{36,2}\def\PredCIgora{44,9}
+\def\PredMakroF{0,36}
+\def\PredSKczul{0,02}\def\PredSKtest{0,41}   % czułość klasy brodawka: nowe obrazy / zbiór testowy (lab 6)
 
 % =====================================================================
 % TEKSTY ZALEŻNE OD WYNIKÓW — po nowym przebiegu przepisane zgodnie z wynikami.
@@ -77,7 +86,10 @@
 \def\MacierzPunktTrzy{Najniższa czułość: BCC, 0,33}
 \def\MacierzOknoTytul{LAB 1 → LAB 6}
 \def\MacierzOknoTekst{Prowadzący na lab 1: znamię we wczesnym stadium jest bardzo podobne do czerniaka. Macierz to potwierdza.}
-\def\WnioskiLista{{\AccTest{} — ponad dwa razy więcej niż losowo}, {Najtrudniej: czerniak–znamię, SCC–BCC}, {Hipoteza: brak cech koloru i~kształtu}}  % slajd 12
+\def\PredNaglowek{Predykcja: \PredAcc{} — blisko testu (\AccTest)}               % slajd 12
+\def\PredPunktTrzy{Brodawka: czułość \PredSKczul{} (test:~\PredSKtest)}
+\def\PredPasek{Czerniak ISIC\_0024702 → MM · fot.: MILK study team, CC-BY-NC}
+\def\WnioskiLista{{\AccTest{} — ponad dwa razy więcej niż losowo}, {Najtrudniej: czerniak–znamię, SCC–BCC}, {Hipoteza: brak cech koloru i~kształtu}}  % slajd 13
 
 % ---------- adresy kodów QR ----------
 \newcommand\urlRepo{https://github.com/hapole0n/npz-zmiany-skorne}
@@ -149,7 +161,7 @@
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
   \window{44}{36}{1832}{936}{Plan projektu}
-  \node[head] at (95,122) {7 etapów, 6 laboratoriów};
+  \node[head] at (95,122) {8 etapów, 7 laboratoriów};
   \etap{95}{236}{1}{Akwizycja obrazów}{lab 1 · 19.10}{0}
   \etap{545}{236}{2}{Przetwarzanie obrazów}{lab 2 · 26.10}{0}
   \etap{995}{236}{3}{Ekstrakcja cech}{lab 3 · 08.11}{0}
@@ -157,14 +169,14 @@
   \etap{1445}{456}{5}{Selekcja cech}{lab 4 · 12.11}{0}
   \etap{995}{456}{6}{Trenowanie i~walidacja}{lab 5 · 18.11}{0}
   \etap{545}{456}{7}{Wybór i~ewaluacja}{lab 6 · 28.11}{0}
-  \etap{95}{456}{8}{Predykcja nowych obrazów}{następny krok}{1}
+  \etap{95}{456}{8}{Predykcja nowych obrazów}{lab 7 · 05.12}{0}
   \draw[strz] (483,311) -- (537,311);
   \draw[strz] (933,311) -- (987,311);
   \draw[strz] (1383,311) -- (1437,311);
   \draw[strz] (1635,394) -- (1635,448);
   \draw[strz] (1437,531) -- (1383,531);
   \draw[strz] (987,531) -- (933,531);
-  \draw[strz, cien, dash pattern=on 8\px off 6\px] (537,531) -- (483,531);
+  \draw[strz] (537,531) -- (483,531);
   % rozszerzenie zbioru (grudzień) – widoczne, gdy wyniki pochodzą z rozszerzonego zbioru
   \ifnum\Rozszerzone=1
     \wbutton{95}{638}{1730}{92}
@@ -446,7 +458,22 @@
 \end{frame}
 
 % =====================================================================
-% 12 · Wnioski i co dalej
+% 12 · Lab 7 — predykcja nowych obrazów (etap 8 = lab 8 prowadzącego „Prognozowanie przynależności do klasy”)
+\begin{frame}[plain]
+\begin{tikzpicture}[w95]
+  \leftpanel{Lab 7 · Predykcja nowych obrazów}{\PredNaglowek}
+    {\PredObrazy{} nowych obrazów — model ich nie widział}
+    {Skrypt prowadzącego: obraz + CSV cech + model}
+    {\PredPunktTrzy}
+    {Model ma rozpoznawać zdjęcia spoza zbioru uczącego — tak jak w~praktyce.}
+    {Nowe obrazy: ISIC, inne zmiany i~pacjenci · po~\PredNaKlase{} na klasę, SCC~\PredSCC{} · kadry i~cechy jak w~lab 2–3}
+  \figwindowS{PROGNOZOWANIE.PY}{rysunki/predykcja_przyklad.png}{height=770\px}{\PredPasek}
+  \taskbar{12}
+\end{tikzpicture}
+\end{frame}
+
+% =====================================================================
+% 13 · Wnioski i co dalej
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
   \window{44}{36}{1832}{936}{Podsumowanie}
@@ -461,17 +488,17 @@
   \child{985}{246}{840}{500}{CO DALEJ}
   \sunken{991}{298}{828}{442}
   \fill[navy] (1001,308) rectangle ++(808,134);
-  \node[anchor=west, inner sep=0, text=white, font=\sffamily\fpx{32}{40}] at (1025,375) {[1] Aplikacja: nowy obraz → klasa};
-  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\fpx{32}{40}] at (1025,509) {[2] Cechy koloru obok tekstury};
-  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\fpx{32}{40}] at (1025,643) {[3] Więcej obrazów trudnych klas};
+  \node[anchor=west, inner sep=0, text=white, font=\sffamily\fpx{32}{40}] at (1025,375) {[1] Cechy koloru obok tekstury};
+  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\fpx{32}{40}] at (1025,509) {[2] Więcej obrazów trudnych klas};
+  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\fpx{32}{40}] at (1025,643) {[3] Aplikacja: zdjęcie → klasa od razu};
   \wdash{95}{790}{1730}{120}
-  \node[inner sep=0, text=navy, font=\vtfamily\fpx{60}{60}] at (960,850) {Gotowe: od obrazu ISIC do oceny na zbiorze testowym.};
-  \taskbar{12}
+  \node[inner sep=0, text=navy, font=\vtfamily\fpx{60}{60}] at (960,850) {Gotowe: od obrazu ISIC do predykcji dla nowych obrazów.};
+  \taskbar{13}
 \end{tikzpicture}
 \end{frame}
 
 % =====================================================================
-% 13 · Koniec
+% 14 · Koniec
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
   \window{44}{36}{1832}{936}{Koniec}
@@ -498,7 +525,7 @@
   \else
     \node[anchor=north west, inner sep=0] at (1554,642) {\qr{230}{\urlIllia}};
   \fi
-  \taskbar{13}
+  \taskbar{14}
 \end{tikzpicture}
 \end{frame}
 

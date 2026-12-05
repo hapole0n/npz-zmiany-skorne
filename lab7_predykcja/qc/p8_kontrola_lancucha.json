@@ -1,0 +1,26 @@
+{
+ "wiersze_uczace": 1691,
+ "klasy_zgodne": true,
+ "skalowanie_vs_DATA_TRAIN": {
+  "ksztalt": [
+   1691,
+   22
+  ],
+  "identyczne_wartosci": 37202,
+  "wszystkie": 37202,
+  "max_roznica": 0.0,
+  "zgodne_rtol_1e_5": true
+ },
+ "wybor_cech_vs_DATA_SBS_TRAIN": {
+  "ksztalt": [
+   1691,
+   17
+  ],
+  "identyczne_wartosci": 28747,
+  "wszystkie": 28747,
+  "max_roznica": 0.0,
+  "zgodne_rtol_1e_5": true
+ },
+ "prognozy_identyczne": "1691/1691",
+ "WSZYSTKO_OK": true
+}

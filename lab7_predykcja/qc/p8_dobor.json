@@ -1,0 +1,80 @@
+{
+ "baza_B1": {
+  "kadr_lab2": [
+   98,
+   93,
+   100,
+   82,
+   78
+  ],
+  "kadr_odtworzony": [
+   2,
+   3,
+   0,
+   5,
+   6
+  ],
+  "odrzucony_lab2": [
+   0,
+   4,
+   0,
+   13,
+   16
+  ]
+ },
+ "baza_przyjete": [
+  100,
+  96,
+  100,
+  87,
+  84
+ ],
+ "phash_baza_vs_A_min": 8,
+ "phash_baza_vs_A_le_prog": 0,
+ "dobor": {
+  "0": {
+   "baza": 100,
+   "brak": 0,
+   "kandydaci_zmian": 524,
+   "kandydaci_akc": 55,
+   "pacjent_w_A": 11
+  },
+  "1": {
+   "baza": 96,
+   "brak": 4,
+   "kandydaci_zmian": 194,
+   "kandydaci_akc": 4,
+   "pacjent_w_A": 19,
+   "wybrane_akc": 4,
+   "wybrane_do_weryfikacji": 8,
+   "pominiete": 2
+  },
+  "2": {
+   "baza": 100,
+   "brak": 0,
+   "kandydaci_zmian": 1687,
+   "kandydaci_akc": 23,
+   "pacjent_w_A": 156
+  },
+  "3": {
+   "baza": 87,
+   "brak": 13,
+   "kandydaci_zmian": 3,
+   "kandydaci_akc": 3,
+   "pacjent_w_A": 2,
+   "wybrane_akc": 0,
+   "wybrane_do_weryfikacji": 0,
+   "pominiete": 3
+  },
+  "4": {
+   "baza": 84,
+   "brak": 16,
+   "kandydaci_zmian": 189,
+   "kandydaci_akc": 29,
+   "pacjent_w_A": 3,
+   "wybrane_akc": 29,
+   "wybrane_do_weryfikacji": 3,
+   "pominiete": 0
+  }
+ }
+}

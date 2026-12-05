@@ -1,0 +1,8 @@
+Test MaZda (etap 8): 5 obrazów, partia P8_auto_001, 5/5 raportów poprawnych.
+Wzorzec: <npz_omiotek>\NPZ_prezentacja\rozszerzenie\NPZ_lab3\zbiory\A_mazda\klasa0-par\klasa0-1.par
+klasa0-1.par: cech 302, ROI 1, różne pola: ['Image size', 'Max. lum.', 'Min. lum.']
+klasa0-2.par: cech 302, ROI 1, różne pola: ['Image File', 'Image size', 'Max. lum.', 'Min. lum.']
+klasa0-3.par: cech 298, ROI 1, różne pola: ['Image File', 'Image size', 'Max. lum.', 'Min. lum.']
+klasa0-4.par: cech 302, ROI 1, różne pola: ['Image File', 'Image size', 'Max. lum.', 'Min. lum.']
+klasa0-5.par: cech 298, ROI 1, różne pola: ['Image File', 'Image size', 'Max. lum.', 'Min. lum.']
+Pola opcji identyczne we wszystkich 5: ROI File = allred.roi, Bits/pixel = 8, Normalisation = No, Histogram analysis = Yes, CO matrix analysis = Yes, Dimensions = 6 x 6, Distances = 1 2 3 4 5, RL matrix analysis = Yes, Dimension = 6, Gradient analysis = Yes, Max pixel value = 16, AR model analysis = Yes, Wavelet analysis = Yes

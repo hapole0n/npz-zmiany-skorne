@@ -1,0 +1,50 @@
+isic_id,klasa_id,zmiana,pacjent,phash,score,akc,zrodlo,plik_zrodlowy,diagnosis_3,klasa,pacjent_w_A,stan
+ISIC_0069069,1,IL_2577893,brak_IL_2577893,e437d183457c546d,0.5114,1,pula A,ISIC_0069069_crop.jpg,Seborrheic keratosis,1.0,0,wybrany
+ISIC_0014120,1,IL_2486881,brak_IL_2486881,eb4393378f1026ad,0.5106,1,pula A,ISIC_0014120_crop2.jpg,Seborrheic keratosis,1.0,0,wybrany
+ISIC_0068194,1,IL_2686595,brak_IL_2686595,f03b445e51ed451d,0.5031,1,pula A,ISIC_0068194_crop.jpg,Seborrheic keratosis,1.0,0,wybrany
+ISIC_0014457,1,IL_9899251,brak_IL_9899251,efe095866b2f9094,0.503,1,pula A,ISIC_0014457_crop2.jpg,Seborrheic keratosis,1.0,0,wybrany
+ISIC_0066810,1,IL_9665038,brak_IL_9665038,e464c51b15dd511f,0.9348,0,pula A,ISIC_0066810_crop.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_1247139,1,brak_ISIC_1247139,brak_brak_ISIC_1247139,e4b39bcd991c0663,0.8289,0,pula A,ISIC_1247139_crop2.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0013706,1,IL_4902027,brak_IL_4902027,a9749e9f91787860,0.8227,0,pula A,ISIC_0013706_crop2b.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0062139,1,IL_9510326,brak_IL_9510326,e592906d35f24597,0.8175,0,pula A,ISIC_0062139_crop.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0022821,1,brak_ISIC_0022821,IP_7799662,f4da836716322ccb,0.7864,0,pula A,ISIC_0022821.jpg,Seborrheic keratosis,1.0,1,pominięty: pacjent ze zbioru A
+ISIC_0060881,1,IL_3127792,brak_IL_3127792,e19d987264cd9473,0.7822,0,pula A,ISIC_0060881_crop.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0062753,1,IL_7121344,brak_IL_7121344,e49ddd7644995503,0.7814,0,pula A,ISIC_0062753_crop.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0023473,1,brak_ISIC_0023473,IP_8934212,e99e876138359aca,0.77,0,pula A,ISIC_0023473.jpg,Seborrheic keratosis,1.0,1,pominięty: pacjent ze zbioru A
+ISIC_0013667,1,IL_1868635,brak_IL_1868635,e73d95c06e19354c,0.7623,0,pula A,ISIC_0013667_crop2b.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_2986485,1,brak_ISIC_2986485,brak_brak_ISIC_2986485,a7c19d3f900c37d8,0.7616,0,pula A,ISIC_2986485_crop2b.jpg,Seborrheic keratosis,1.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_7841432,4,brak_ISIC_7841432,IP_4982481,e46b99db31566891,0.7612,1,pula A,ISIC_7841432.jpg,"Squamous cell carcinoma, NOS",3.0,1,pominięty: pacjent ze zbioru A
+ISIC_3040289,4,IL_1066401,brak_IL_1066401,869999666699d966,0.6098,1,pula A,ISIC_3040289.jpg,"Squamous cell carcinoma, Invasive",3.0,0,pominięty: pHash ≤ 6 z A:ISIC_0022339.jpg
+ISIC_0022253,4,brak_ISIC_0022253,IP_2266056,94c1619d141fd6cf,0.4359,1,pula A,ISIC_0022253.jpg,Squamous cell carcinoma in situ,3.0,1,pominięty: pacjent ze zbioru A
+ISIC_5863762,5,IL_3069196,brak_IL_3069196,f1718eccccd23319,0.7311,1,pula B1,ISIC_5863762.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7546221,5,IL_4705970,brak_IL_4705970,e7499a760c99327c,0.7237,1,pula B1,ISIC_7546221.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_3202131,5,IL_4032285,brak_IL_4032285,b140c71fb49e6179,0.7169,1,pula B1,ISIC_3202131.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_8945348,5,IL_3423886,brak_IL_3423886,e45692ad32f0a4bb,0.7015,1,pula B1,ISIC_8945348.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_9216609,5,IL_7900127,brak_IL_7900127,916d52b03d5d9792,0.6249,1,pula B1,ISIC_9216609.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_4523106,5,IL_5911154,brak_IL_5911154,c6698d275282ad77,0.6202,1,pula B1,ISIC_4523106.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_2993047,5,IL_5281501,brak_IL_5281501,c99ae66919233796,0.5377,1,pula B1,ISIC_2993047.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_2122841,5,IL_5766493,brak_IL_5766493,f17acdc7e198188c,0.5248,1,pula B1,ISIC_2122841.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7777861,5,IL_9224528,brak_IL_9224528,94b5cd9939c184f6,0.5202,1,pula B1,ISIC_7777861.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_5120362,5,IL_2273559,brak_IL_2273559,9192674d96b17935,0.5133,1,pula B1,ISIC_5120362.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_2352071,5,IL_1739101,brak_IL_1739101,d7c399dcf318c0c8,0.5032,1,pula B1,ISIC_2352071.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_3974904,5,IL_6281110,brak_IL_6281110,a7bf98c20e4ebcc0,0.4763,1,pula A,ISIC_3974904.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7482467,5,IL_1281940,brak_IL_1281940,d07b1c2217da9c6d,0.4728,1,pula A,ISIC_7482467.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0022838,5,brak_ISIC_0022838,IP_6539503,85b6156b44df04fa,0.4688,1,pula A,ISIC_0022838.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0101062,5,IL_9083220,brak_IL_9083220,d436c3311ccc78bb,0.4588,1,pula A,ISIC_0101062.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_5271791,5,IL_6484840,brak_IL_6484840,84e2594516b3df69,0.4552,1,pula A,ISIC_5271791.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_9562051,5,IL_2880261,brak_IL_2880261,d13d61cb63c62b91,0.4514,1,pula A,ISIC_9562051.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7003219,5,IL_7759035,brak_IL_7759035,fe38f0e58bc0c0d3,0.4365,1,pula B1,ISIC_7003219.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_8554900,5,IL_5193790,brak_IL_5193790,903443591ff54e37,0.4323,1,pula A,ISIC_8554900.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0021963,5,brak_ISIC_0021963,IP_0167789,c49b306583dd39d9,0.4228,1,pula A,ISIC_0021963.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_6101727,5,IL_1918702,brak_IL_1918702,a07ec3628f8d369c,0.4186,1,pula A,ISIC_6101727.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_2485009,5,IL_9629068,brak_IL_9629068,d41358cd65731d9c,0.4006,1,pula A,ISIC_2485009.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0023740,5,brak_ISIC_0023740,IP_8202598,d48e653911e53673,0.3983,1,pula A,ISIC_0023740.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0715665,5,IL_8918294,brak_IL_8918294,877319782d8d3a66,0.3955,1,pula A,ISIC_0715665.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_2821063,5,IL_6995800,brak_IL_6995800,a632c99d26e7899c,0.3927,1,pula A,ISIC_2821063.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_0499568,5,IL_6743301,brak_IL_6743301,87a458ee23b89d35,0.3888,1,pula A,ISIC_0499568.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_4966803,5,IL_0313731,brak_IL_0313731,91bd4e433392e0fc,0.3807,1,pula A,ISIC_4966803.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7363608,5,IL_5122434,brak_IL_5122434,c5381d9b6ecccc54,0.3651,1,pula A,ISIC_7363608.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_9319124,5,IL_3727802,brak_IL_3727802,84ee53b16d42e9ac,0.3273,1,pula A,ISIC_9319124.jpg,Basal cell carcinoma,4.0,0,wybrany
+ISIC_7621482,5,IL_8465058,brak_IL_8465058,cad2d430606d5b3f,0.7458,0,pula B1,ISIC_7621482.jpg,Basal cell carcinoma,4.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_0301368,5,IL_7550405,brak_IL_7550405,d0f16e1e399b816a,0.7368,0,pula B1,ISIC_0301368.jpg,Basal cell carcinoma,4.0,0,wybrany – do weryfikacji wizualnej (lab 1)
+ISIC_2020975,5,IL_4504352,brak_IL_4504352,817658d8176e13f5,0.7109,0,pula B1,ISIC_2020975.jpg,Basal cell carcinoma,4.0,0,wybrany – do weryfikacji wizualnej (lab 1)

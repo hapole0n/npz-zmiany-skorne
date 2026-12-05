@@ -1,0 +1,51 @@
+{
+ "tylko_baza": false,
+ "kadry": 487,
+ "na_klase": [
+  100,
+  100,
+  100,
+  87,
+  100
+ ],
+ "zrodla": {
+  "B1 – kadr lab2": 451,
+  "B1 – kadr odtworzony": 16,
+  "dobór – pula A": 13,
+  "dobór – pula B1": 7
+ },
+ "zrodla_na_klase": {
+  "0|B1 – kadr lab2": 98,
+  "0|B1 – kadr odtworzony": 2,
+  "1|B1 – kadr lab2": 93,
+  "1|B1 – kadr odtworzony": 3,
+  "1|dobór – pula A": 4,
+  "2|B1 – kadr lab2": 100,
+  "3|B1 – kadr lab2": 82,
+  "3|B1 – kadr odtworzony": 5,
+  "4|B1 – kadr lab2": 78,
+  "4|B1 – kadr odtworzony": 6,
+  "4|dobór – pula A": 9,
+  "4|dobór – pula B1": 7
+ },
+ "kontrola_metody_B1": "451/451 kadrów lab 2 odtworzonych piksel w piksel",
+ "dobor_weryfikacja": {
+  "1": {
+   "przyjete": 5,
+   "odrzucone": 2,
+   "wziete": 4,
+   "odrzucone_lab1": 5
+  },
+  "4": {
+   "przyjete": 19,
+   "odrzucone": 10,
+   "wziete": 16,
+   "odrzucone_lab1": 0
+  }
+ },
+ "bok_px_min_mediana_max": [
+  87,
+  354.0,
+  1024
+ ]
+}

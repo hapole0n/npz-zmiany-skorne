@@ -1,4 +1,4 @@
-"""Wykresy slajdów 08 i 10 w proporcjach okna rysunku (950 × 764 px w polu 980 × 788).
+"""Wykresy slajdów 08 i 10 w proporcjach okna rysunku (950 × 764 px w polu 980 × 788) i rysunek slajdu 12.
 
 Te same funkcje i dane co rysunki sprawozdań: rys_krzywe z src/07_wykresy.py kopii lab 5 i rys_wal_test z src/05_rysunki.py
 kopii lab 6 – zmienia się tylko rozmiar rysunku (w sprawozdaniach format poziomy zostawiał w oknie slajdu puste pasy).
@@ -6,7 +6,9 @@ kopii lab 6 – zmienia się tylko rozmiar rysunku (w sprawozdaniach format pozi
 Użycie (z folderu prezentacja; Python z .venv kopii lab – jej matplotlib, pandas i moduł wspolne):
     ..\\rozszerzenie\\NPZ_lab5\\.venv\\Scripts\\python.exe narzedzia\\wykresy_slajdy.py krzywe
     ..\\rozszerzenie\\NPZ_lab6\\.venv\\Scripts\\python.exe narzedzia\\wykresy_slajdy.py wal-test
-Zapisuje tylko rysunki\\krzywe_<METODA>.png i rysunki\\walidacja_vs_test.png; w kopiach lab niczego nie zapisuje.
+    ..\\rozszerzenie\\NPZ_lab6\\.venv\\Scripts\\python.exe narzedzia\\wykresy_slajdy.py predykcja
+Zapisuje tylko rysunki\\krzywe_<METODA>.png, rysunki\\walidacja_vs_test.png i rysunki\\predykcja_przyklad.png;
+w kopiach lab niczego nie zapisuje.
 """
 import importlib.util
 import json
@@ -89,5 +91,17 @@ def wal_test():
     zapisz(rysuj, 6.2, PREZ / "rysunki" / "walidacja_vs_test.png")
 
 
+def predykcja():
+    """Slajd 12: dwa rysunki prognozowanie.py prowadzącego (predict, probabilityPlot) dla pierwszego obrazu klasy
+    czerniak (2_0001 – bez wyboru), zapisane przez predykcja/src/p8_04_lab8.py prognozuj; jeden pod drugim, bez skalowania."""
+    pr = PREZ.parent / "predykcja" / "wyniki" / "prognozy"
+    a, b = (Image.open(pr / f"2_0001_{n}.png").convert("RGB") for n in ("diagnoza", "pewnosc"))
+    c = Image.new("RGB", (max(a.width, b.width), a.height + b.height), "white")
+    c.paste(a, (0, 0))
+    c.paste(b, (0, a.height))
+    c.save(PREZ / "rysunki" / "predykcja_przyklad.png")
+    print(f"predykcja_przyklad.png: {c.width} × {c.height} px")
+
+
 if __name__ == "__main__":
-    {"krzywe": krzywe, "wal-test": wal_test}[sys.argv[1]]()
+    {"krzywe": krzywe, "wal-test": wal_test, "predykcja": predykcja}[sys.argv[1]]()

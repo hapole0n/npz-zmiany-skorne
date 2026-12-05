@@ -137,20 +137,20 @@
   \node[inner sep=0, text=ink, font=\sffamily\bfseries\fpx{24}{24}] at (269,1046) {Kropyva · Lipsha};
   \wbutton{424}{1021}{230}{50}
   \node[inner sep=0, text=ink, font=\sffamily\bfseries\fpx{24}{24}] at (539,1046) {IZIwE IP 2.3};
-  % zasobnik: 13 bloków postępu + NN/13
+  % zasobnik: 14 bloków postępu + NN/14 (krok 22 px – etap 8, slajd 12)
   \fill[winbg] (1460,1021) rectangle ++(446,50);
   \draw[cien, line width=2\px] (1461,1022) rectangle ++(444,48);
   \fill[ink] (1462,1023) rectangle ++(442,2);
   \fill[ink] (1462,1023) rectangle ++(2,46);
-  \foreach \i in {1,...,13}{%
-    \pgfmathtruncatemacro\bx{1478+(\i-1)*24}
+  \foreach \i in {1,...,14}{%
+    \pgfmathtruncatemacro\bx{1478+(\i-1)*22}
     \ifnum\i>#1\relax
       \draw[cien, line width=2\px] (\bx+1,1034) rectangle ++(16,24);
     \else
       \fill[navy] (\bx,1033) rectangle ++(18,26);
     \fi
   }
-  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{24}{24}] at (1798,1046) {\ifnum#1<10 0\fi#1/13};
+  \node[anchor=west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{24}{24}] at (1798,1046) {\ifnum#1<10 0\fi#1/14};
 }
 
 % ---------- układ slajdu etapu ----------

@@ -21,7 +21,7 @@
     klasyfikatory uczymy w scikit-learn. Od wyboru obrazów do oceny na zbiorze testowym — laboratorium po laboratorium.</strong>
     <br />
     <br />
-    <a href="prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf"><strong>Zobacz prezentację (PDF, 13 slajdów) »</strong></a>
+    <a href="prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf"><strong>Zobacz prezentację (PDF, 14 slajdów) »</strong></a>
     <br />
     <br />
     <a href="#wyniki">Wyniki</a>
@@ -60,6 +60,7 @@
       <a href="#wyniki">Wyniki</a>
       <ul>
         <li><a href="#wyniki-testu">Wynik na zbiorze testowym</a></li>
+        <li><a href="#predykcja">Predykcja nowych obrazów</a></li>
         <li><a href="#porownanie">450 → 550 obrazów na klasę</a></li>
         <li><a href="#przyklady">Przykłady (rysunki i wydruk)</a></li>
       </ul>
@@ -85,7 +86,7 @@ cd npz-zmiany-skorne/prezentacja
 tectonic prezentacja.tex
 ```
 
-Powstaje `prezentacja.pdf` — te same 13 slajdów co w gotowym [PDF](prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf); czcionki są w `prezentacja/fonts/`,
+Powstaje `prezentacja.pdf` — te same 14 slajdów co w gotowym [PDF](prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf); czcionki są w `prezentacja/fonts/`,
 silnik: [Tectonic](https://tectonic-typesetting.github.io/) (XeTeX). Wyniki bez uruchamiania czegokolwiek:
 [`Evaluation_results.txt`](rozszerzenie/lab6_walidacja_ewaluacja/wyniki/WYNIKI%20EWALUACJI/Evaluation_results.txt).
 Odtworzenie laboratoriów: rozdział [Instalacja i odtworzenie](#instalacja).
@@ -94,14 +95,14 @@ Odtworzenie laboratoriów: rozdział [Instalacja i odtworzenie](#instalacja).
 
 ## Opis projektu — jaki problem rozwiązuje i w jaki sposób
 
-![Plan projektu: 7 etapów, 6 laboratoriów (slajd 02 prezentacji)](docs/readme/slajd_02.png)
+![Plan projektu: 8 etapów, 7 laboratoriów (slajd 02 prezentacji)](docs/readme/slajd_02.png)
 
 **Problem.** Pięć typów zmian skórnych — dwa łagodne i trzy złośliwe — na obrazach dermoskopowych wygląda podobnie.
 Najważniejsze jest odróżnienie czerniaka od znamienia. Sprawdzamy, ile da się rozpoznać z samej tekstury obrazu.
 
 **Rozwiązanie.** Obraz zamieniamy na cechy tekstury (MaZda 4.6), wybieramy cechy sześcioma metodami selekcji i uczymy
-klasyfikatory w scikit-learn. Dane przechodzą 7 etapów w 6 laboratoriach; model wybiera reguła prowadzącego, a zbiór testowy
-oceniamy raz.
+klasyfikatory w scikit-learn. Dane przechodzą 8 etapów w 7 laboratoriach; model wybiera reguła prowadzącego, zbiór testowy
+oceniamy raz, a na końcu model rozpoznaje nowe obrazy skryptem prowadzącego.
 
 ### Etapy
 
@@ -114,6 +115,7 @@ oceniamy raz.
 | 5 | Selekcja cech: rankingi 6 metod | lab&nbsp;4 | 12.11.2026 | [`lab4_przetwarzanie_selekcja/`](lab4_przetwarzanie_selekcja) |
 | 6 | Trenowanie i walidacja: 36 serii modeli, GridSearchCV | lab&nbsp;5 | 18.11.2026 | [`lab5_trenowanie/`](lab5_trenowanie) |
 | 7 | Wybór modelu i ewaluacja na zbiorze testowym | lab&nbsp;6 | 28.11.2026 | [`lab6_walidacja_ewaluacja/`](lab6_walidacja_ewaluacja) |
+| 8 | Predykcja nowych obrazów: skrypt prowadzącego `prognozowanie.py` (obraz + CSV cech + model) | lab&nbsp;7 | 05.12.2026 | [`lab7_predykcja/`](lab7_predykcja) |
 
 **Rozszerzenie (grudzień 2026).** Na lab 1 było po 450 obrazów na klasę — po filtrach jakości zabrakło dobrych obrazów
 SCC, a prowadzący prosił o 500–600. W grudniu zbiór rozszerzyliśmy tym samym doborem do 550 obrazów na klasę
@@ -292,6 +294,36 @@ Najczęstsze pomyłki: 51 ze 179 znamion model uznał za czerniaka, 35 ze 156 cz
 za znamię. Najniższa czułość: BCC, 0,33. Klasy w zbiorze testowym są zbliżone liczebnie (udziały
 15,3–24,7%, różnica 9,4 p.p. < 10 p.p.), dlatego średnie są makro.
 
+<a id="predykcja"></a>
+
+### Predykcja nowych obrazów (lab 7)
+
+Gotowy model **17_SBS_MLP** rozpoznaje **487 nowych obrazów**, których nie widział: wariant B1 z lab 1 (dermoskopia,
+nigdy nieprzetwarzana w lab 3–6) i dobór tymi samymi kryteriami do 100 na klasę (SCC: 87 —
+więcej dobrych obrazów nie było). Ze zbiorem uczącym nie mają wspólnych zmian ani pacjentów; najmniejsza odległość pHash od
+obrazów uczących to 8 (próg 6). Każdy obraz przechodzi ten sam łańcuch: kadr (lab 2), MaZda (lab 3),
+standaryzacja średnimi i wariancjami z lab 4, 17 cech modelu i skrypt prowadzącego `prognozowanie.py` (lab 8 prowadzącego)
+([`Evaluation_new_images.txt`](lab7_predykcja/wyniki/Evaluation_new_images.txt),
+[`predykcje.csv`](lab7_predykcja/wyniki/predykcje.csv)):
+
+| Miara | Nowe obrazy | Zbiór testowy |
+|---|---|---|
+| Obrazy | 487 (100 / 100 / 100 / 87 / 100) | 726 |
+| Dokładność | **0,40** (40,5%) | 0,43 (43,1%) |
+| 95% przedział ufności dokładności | 36,2–44,9% | 39,6–46,7% |
+| Makro: precyzja / czułość / F1 | 0,37 / 0,41 / 0,36 | 0,43 / 0,42 / 0,42 |
+| Czułość: znamię | 0,34 | 0,51 |
+| Czułość: brodawka | 0,02 | 0,41 |
+| Czułość: czerniak | 0,63 | 0,46 |
+| Czułość: SCC | 0,48 | 0,42 |
+| Czułość: BCC | 0,56 | 0,33 |
+
+Dokładność jest bliska wynikowi na zbiorze testowym, ale wyniki klas się różnią: brodawkę łojotokową model rozpoznał
+2 razy na 100. 96 ze 100
+nowych brodawek pochodzi od jednego zespołu ISIC (MILK study team), a w zbiorze uczącym takich brodawek było
+47 z 348. To hipoteza przesunięcia domeny, nie dowód
+([`zrodla_obrazow.json`](lab7_predykcja/wyniki/zrodla_obrazow.json)).
+
 <a id="porownanie"></a>
 
 ### 450 → 550 obrazów na klasę
@@ -370,7 +402,11 @@ weighted avg       0.43      0.43      0.43       726
  najlepsze modele
       │  lab 6  wybór modelu (walidacja) → ewaluacja raz             → Evaluation_results.txt
       ▼
- wynik na zbiorze testowym
+ wybrany model i wynik na zbiorze testowym
+      │  lab 7  nowe obrazy: kadr, MaZda, standaryzacja z lab 4,
+      │         cechy modelu, prognozowanie.py prowadzącego          → predykcje.csv
+      ▼
+ klasa i pewność dla nowych obrazów
 ```
 
 Każde laboratorium ma `src/` (nasz kod), wyniki i `sprawozdanie/` (generator PDF, rysunki, dane):
@@ -384,6 +420,7 @@ Każde laboratorium ma `src/` (nasz kod), wyniki i `sprawozdanie/` (generator PD
 | `lab5_trenowanie/` | kolejka 36 serii (`src/`, `konfiguracja.json`), najlepsze modele i krzywe (`wyniki/`) |
 | `lab6_walidacja_ewaluacja/` | walidacja i ewaluacja (`src/`), wyniki i model `MODEL_12_SBS_RF.sav` (`wyniki/`) |
 | `rozszerzenie/` | to samo po rozszerzeniu zbioru (grudzień): nowe i zmienione pliki, `cv_dokladnie.csv`, model `MODEL_17_SBS_MLP.sav` |
+| `lab7_predykcja/` | predykcja nowych obrazów (etap 8): dobór i kontrole (`src/`, `qc/`), legenda kadrów, cechy, prognozy i miary (`wyniki/`) |
 | `prezentacja/` | slajdy (Beamer, styl Win95: `prezentacja.tex`, `win95.sty`), czcionki, rysunki, gotowy PDF |
 | `docs/` | `przyklady/` — po 5 obrazów na klasę z atrybucją; `readme/` — baner (`prezentacja/readme_banner.tex`) i slajd do tego README |
 
@@ -418,7 +455,8 @@ python -m venv .venv
 - **Obrazy ISIC, kadry i raporty MaZdy.** Listy obrazów z `isic_id`, licencją i atrybucją:
   [`lab1_zbior_obrazow/dane/lista_obrazow.csv`](lab1_zbior_obrazow/dane/lista_obrazow.csv),
   [`rozszerzenie/lab1_zbior_obrazow/A_rozszerzony.csv`](rozszerzenie/lab1_zbior_obrazow/A_rozszerzony.csv);
-  obrazy pobiera się z ISIC Archive po `isic_id` (lab 1: `src/04_pobierz_obrazy.py`).
+  obrazy pobiera się z ISIC Archive po `isic_id` (lab 1: `src/04_pobierz_obrazy.py`). Nowe obrazy etapu 8 (lab 7):
+  [`lab7_predykcja/dane/legenda.csv`](lab7_predykcja/dane/legenda.csv).
 - **PDF sprawozdań lab 1 i lab 2** — mają ponad 10 MB; generator: `sprawozdanie/generuj_sprawozdanie.py`.
 
 <p align="right">(<a href="#readme-top">powrót na górę</a>)</p>
@@ -429,6 +467,8 @@ python -m venv .venv
 
 - **Wybór bez zbioru testowego.** Model wybiera walidacja; zbiór testowy oceniamy raz, po wyborze, tylko dla wybranego modelu.
 - **Kontrola rozszerzenia:** 1999 starych wierszy `data_full.csv` po rozszerzeniu jest identycznych; nowe obrazy przeszły etapy 2–3.
+- **Predykcja na nowych obrazach:** obrazy spoza zbioru uczącego (inne zmiany i pacjenci, pHash); łańcuch prowadzącego
+  sprawdzony na 1691 wierszach uczących — standaryzacja, wybór cech i prognozy identyczne z lab 4–6.
 - **Dokładna walidacja:** skrypt prowadzącego podaje dokładność z 2 miejscami po przecinku; `cv_dokladnie.csv` — z 3 miejscami
   i odchyleniem standardowym dla wszystkich 7 najlepszych modeli metod.
 - **Liczby z plików:** każda liczba w README i na slajdach pochodzi z plików wyników (źródła przy tabelach).
@@ -459,9 +499,10 @@ python -m venv .venv
 - [x] Rozszerzenie zbioru do 550 obrazów na klasę i przeliczenie lab 4–6
 - [x] Dokładna 10-krotna walidacja krzyżowa najlepszych modeli
 - [x] Prezentacja (Beamer, styl Win95)
-- [ ] Aplikacja: nowy obraz → klasa
+- [x] Predykcja nowych obrazów skryptem prowadzącego (lab 7)
 - [ ] Cechy koloru obok tekstury
 - [ ] Więcej obrazów trudnych klas
+- [ ] Aplikacja: zdjęcie → klasa od razu
 
 <p align="right">(<a href="#readme-top">powrót na górę</a>)</p>
 
@@ -471,7 +512,9 @@ python -m venv .venv
 - **Obrazy:** ISIC Archive — każdy obraz ma własną licencję (CC-0, CC-BY lub CC-BY-NC) i atrybucję:
   [`lista_obrazow.csv`](lab1_zbior_obrazow/dane/lista_obrazow.csv),
   [`A_rozszerzony.csv`](rozszerzenie/lab1_zbior_obrazow/A_rozszerzony.csv),
-  [`docs/przyklady/ATRYBUCJE.md`](docs/przyklady/ATRYBUCJE.md).
+  [`docs/przyklady/ATRYBUCJE.md`](docs/przyklady/ATRYBUCJE.md),
+  nowe obrazy etapu 8: [`lab7_predykcja/dane/legenda.csv`](lab7_predykcja/dane/legenda.csv). Obraz w
+  `prezentacja/rysunki/predykcja_przyklad.png`: ISIC_0024702, MILK study team, CC-BY-NC.
 - **Czcionki** w `prezentacja/fonts/` (IBM Plex Mono, VT323): SIL Open Font License
   ([`OFL_IBMPlexMono.txt`](prezentacja/fonts/OFL_IBMPlexMono.txt), [`OFL_VT323.txt`](prezentacja/fonts/OFL_VT323.txt)).
 
@@ -492,7 +535,7 @@ python -m venv .venv
 
 ## Dokumentacja
 
-- **Prezentacja:** [`prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf`](prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf) — 13 slajdów; źródło: `prezentacja/prezentacja.tex`.
+- **Prezentacja:** [`prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf`](prezentacja/NPZ_IZIwE_IP_2.3_Kropyva_Lipsha_Poniedzialek_10.00.pdf) — 14 slajdów; źródło: `prezentacja/prezentacja.tex`.
 - **Sprawozdania (PDF):** [lab 3](lab3_cechy_mazda/sprawozdanie/Sprawozdanie_lab3_Kropyva_Lipsha.pdf) · [lab 4](lab4_przetwarzanie_selekcja/sprawozdanie/Sprawozdanie_lab4_Kropyva_Lipsha.pdf) · [lab 5](lab5_trenowanie/sprawozdanie/Sprawozdanie_lab5_Kropyva_Lipsha.pdf) · [lab 6](lab6_walidacja_ewaluacja/sprawozdanie/Sprawozdanie_lab6_Kropyva_Lipsha.pdf); lab 1 i lab 2 — tylko generatory (PDF ponad 10 MB).
 - **Rozszerzenie zbioru:** [`rozszerzenie/README.md`](rozszerzenie/README.md) — co, dlaczego, jak i wyniki.
 - **Wyniki lab 6:** [`lab6_walidacja_ewaluacja/wyniki/README.md`](lab6_walidacja_ewaluacja/wyniki/README.md).

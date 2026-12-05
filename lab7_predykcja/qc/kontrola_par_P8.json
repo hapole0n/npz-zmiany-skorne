@@ -1,0 +1,28 @@
+{
+ "zbior": "P8",
+ "raporty_oczekiwane": 487,
+ "raporty_ok": 487,
+ "problemy": {},
+ "liczba_cech": 306,
+ "przesuniecie_sredniej": 1.0,
+ "histogram_dostepny": true,
+ "naglowek_z_nazwa_obrazu": 487,
+ "roi_caly_kadr": 487,
+ "skale_falkowe": {
+  "3": 3,
+  "4": 95,
+  "5": 387,
+  "6": 2
+ },
+ "obce_pliki_par": [],
+ "liczba_obcych": 0,
+ "wg_klas": {
+  "0": 100,
+  "1": 100,
+  "2": 100,
+  "3": 87,
+  "4": 100
+ },
+ "wszystko_ok": true,
+ "czas": "2026-12-05 18:37:12"
+}

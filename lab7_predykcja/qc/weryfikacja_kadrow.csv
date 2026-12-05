@@ -1,0 +1,43 @@
+arkusz,poz,id_obrazu,wariant,klasa_id,decyzja,kandydat,tryb,box,kody,powod,czas
+P_P8_1_001,1,P8:ISIC_0014457_crop2,P8,1,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:45
+D_P8_1_001,1,P8:ISIC_0014120_crop2,P8,1,akceptuj,4,Z,"56,20,1248,1212",,,2026-12-05T18:01:46
+D_P8_1_001,2,P8:ISIC_0068194_crop,P8,1,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:46
+D_P8_1_001,3,P8:ISIC_0069069_crop,P8,1,akceptuj,3,Z,"93,79,379,365",,,2026-12-05T18:01:46
+P_P8_4_001,1,P8:ISIC_0023740,P8,4,akceptuj,4,Z,"398,0,2673,2275",,,2026-12-05T18:01:47
+P_P8_4_001,2,P8:ISIC_2122841,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:47
+P_P8_4_001,3,P8:ISIC_2821063,P8,4,akceptuj,1,Z,"130,47,437,354",,,2026-12-05T18:01:47
+P_P8_4_001,4,P8:ISIC_3202131,P8,4,akceptuj,2,Z,"69,0,519,450",,,2026-12-05T18:01:47
+P_P8_4_001,5,P8:ISIC_6101727,P8,4,?,,,,,ponowna ocena,2026-12-05T18:01:47
+P_P8_4_001,6,P8:ISIC_7546221,P8,4,akceptuj,3,Z,"121,34,501,414",,,2026-12-05T18:01:47
+D_P8_4_001,1,P8:ISIC_0021963,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_001,2,P8:ISIC_0022838,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_001,3,P8:ISIC_0101062,P8,4,akceptuj,2,T,"227,102,464,339",,,2026-12-05T18:01:48
+D_P8_4_001,4,P8:ISIC_0499568,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_001,5,P8:ISIC_0715665,P8,4,akceptuj,4,T,"196,191,453,448",,,2026-12-05T18:01:48
+D_P8_4_001,6,P8:ISIC_2352071,P8,4,akceptuj,2,T,"209,145,408,344",,,2026-12-05T18:01:48
+D_P8_4_001,7,P8:ISIC_2485009,P8,4,akceptuj,3,Z,"179,86,421,328",,,2026-12-05T18:01:48
+D_P8_4_001,8,P8:ISIC_2993047,P8,4,odrzuć,,,,N,żaden kandydat nie daje poprawnego kadru,2026-12-05T18:01:48
+D_P8_4_001,9,P8:ISIC_3974904,P8,4,akceptuj,4,Z,"198,77,476,355",,,2026-12-05T18:01:48
+D_P8_4_001,10,P8:ISIC_4523106,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_001,11,P8:ISIC_4966803,P8,4,akceptuj,2,T,"171,96,428,353",,,2026-12-05T18:01:48
+D_P8_4_001,12,P8:ISIC_5120362,P8,4,akceptuj,3,Z,"188,101,472,385",,,2026-12-05T18:01:48
+D_P8_4_001,13,P8:ISIC_5271791,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_001,14,P8:ISIC_5863762,P8,4,akceptuj,3,Z,"149,45,441,337",,,2026-12-05T18:01:48
+D_P8_4_001,15,P8:ISIC_7003219,P8,4,akceptuj,C,T,"165,90,435,360",,,2026-12-05T18:01:48
+D_P8_4_001,16,P8:ISIC_7363608,P8,4,akceptuj,C,T,"165,90,435,360",,,2026-12-05T18:01:48
+D_P8_4_001,17,P8:ISIC_7482467,P8,4,akceptuj,4,Z,"149,91,418,360",,,2026-12-05T18:01:48
+D_P8_4_001,18,P8:ISIC_7777861,P8,4,akceptuj,C,T,"165,90,435,360",,,2026-12-05T18:01:48
+D_P8_4_001,19,P8:ISIC_8554900,P8,4,akceptuj,2,Z,"122,9,492,379",,,2026-12-05T18:01:48
+D_P8_4_001,20,P8:ISIC_8945348,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:48
+D_P8_4_002,1,P8:ISIC_9216609,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:49
+D_P8_4_002,2,P8:ISIC_9319124,P8,4,odrzuć,,,,G,"granica zmiany niejednoznaczna (nie da się określić, gdzie zaczyna się zmiana)",2026-12-05T18:01:49
+D_P8_4_002,3,P8:ISIC_9562051,P8,4,akceptuj,C,T,"165,90,435,360",,,2026-12-05T18:01:49
+P_P8_1_002,1,P8:ISIC_0013706_crop2b,P8,1,odrzuć,,,,L,linijka/podziałka przy zmianie lub w kadrze,2026-12-05T18:21:07
+P_P8_1_002,2,P8:ISIC_0062139_crop,P8,1,akceptuj,3,Z,"44,67,531,554",,,2026-12-05T18:21:07
+P_P8_1_002,3,P8:ISIC_0066810_crop,P8,1,odrzuć,,,,W,włosy zasłaniają zmianę,2026-12-05T18:21:07
+P_P8_1_002,4,P8:ISIC_1247139_crop2,P8,1,odrzuć,,,,L,linijka/podziałka przy zmianie lub w kadrze,2026-12-05T18:21:07
+R_P8_4_001,1,P8:ISIC_6101727,P8,4,akceptuj,4,Z,"70,3,500,433",,,2026-12-05T18:21:07
+P_P8_1_003,1,P8:ISIC_0013667_crop2b,P8,1,odrzuć,,,,L,linijka/podziałka przy zmianie lub w kadrze,2026-12-05T18:34:49
+P_P8_1_003,2,P8:ISIC_0060881_crop,P8,1,akceptuj,3,Z,"139,128,373,362",,,2026-12-05T18:34:49
+P_P8_1_003,3,P8:ISIC_2986485_crop2b,P8,1,odrzuć,,,,M,marker/znaczniki chirurgiczne w kadrze,2026-12-05T18:34:49
+D_P8_1_002,1,P8:ISIC_0062753_crop,P8,1,akceptuj,3,Z,"175,278,801,904",,,2026-12-05T18:34:50

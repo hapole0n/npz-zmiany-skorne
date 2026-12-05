@@ -1,0 +1,16 @@
+Etap 8 – weryfikacja wizualna kadrów doboru (rubryka ZADANIE_LAB2 6.1–6.4), oceniający kontrolny B (niezależny),
+arkusze D_P8_1_001 i D_P8_4_002 (2 z 5 arkuszy). Kalibracja 6.4 bez rozbieżności. Surowe decyzje (05.12.2026):
+
+D_P8_1_001 2:G
+  1 – 0014120 – akceptuj auto (1/2/3, Z): klasyczna brodawka łojotokowa, ostra granica na całym obwodzie, cała zmiana w ramce;
+      kandydat 4 tylko ok. 8% ciaśniejszy i niewyśrodkowany; pęcherzyki żelu obok zmiany, nie zasłaniają.
+  2 – 0068194 – 2:G: zmiana praktycznie niewidoczna (blade, rozmyte miejsce z drobną łuską), nie wypełnia kadru,
+      granicy nie da się ustalić; pasuje też S.
+  3 – 0069069 – akceptuj auto (2/3, Z): masa rogowa z różowym rąbkiem, granica widoczna na ≥ ⅔ obwodu, winieta tylko w rogach.
+D_P8_4_002 1:G 2:G 3=C
+  1 – 9216609 – 1:G: kilka małych miejsc na bladej skórze, nie wiadomo, które jest obiektem; pasuje też S.
+  2 – 9319124 – 2:G: blady obszar z naczyniami drzewkowatymi nie wypełnia kadru, granica rozmyta; wątpliwość → odrzucenie (6.2 F).
+  3 – 9562051 – 3=C: rozlana zmiana wypełnia centrum (zasada tekstury); auto 3/T zawiera na obrzeżach niepewne struktury,
+      kwadrat C w całości w tkance zmiany (analogia D_A_3_001:9=C).
+Przypadki graniczne wskazane przez oceniającego: 1_001:1 (alternatywa 1=4), 1_001:3 (alternatywa 3=1), 4_002:2 (alternatywa 2=2),
+4_002:3 (alternatywa: auto 3/T).

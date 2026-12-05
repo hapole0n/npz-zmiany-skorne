@@ -1,0 +1,38 @@
+Etap 8 – oceniający D (05.12.2026): 4 kolejni kandydaci SK z rankingu (p8_01_dobor.py --limit 1=12, „do weryfikacji wizualnej (lab 1)”) –
+rubryka lab 1 (ZADANIE_2_N450 p. 5) na oryginałach i kadry na arkuszach P_P8_1_003 i D_P8_1_002 (rubryka ZADANIE_LAB2 6.1–6.4).
+Kalibracja 6.4: wzorce D_A_1_001 i D_A_3_001 (PNG + CSV) z tabelą 6.4 (m.in. 6/7/8=1, 12=4, 3:L, 8=4, 16=T, 2:G, 20:G);
+CSV wzorców mają tylko auto-wybór i powody niepewności, decyzje wzorcowe – z tabeli 6.4. Surowe decyzje:
+
+LAB1
+ISIC_0060881_crop.jpg akceptuj – oliwkowobrązowa zmiana z białą skorupką keratynową cała w kadrze, ostra granica i struktury;
+                      3–4 cienkie włosy przecinają ją, zakrywając ok. 5–10% powierzchni, z dala od centrum (ciemne rogi
+                      winiety na obrzeżu, do wycięcia).
+ISIC_0062753_crop.jpg akceptuj – różowo-brązowa grudka z czerwonymi kropkami i białawymi grudkami cała w kadrze; brązowe centrum
+                      z wyraźną granicą (różowa obwódka słabsza); grube włosy owijają się wokół zmiany i ją przecinają,
+                      zakrywając szac. ok. 10% (< 25%), struktury centralne widoczne (winieta w rogach na obrzeżu).
+ISIC_0013667_crop2b.jpg odrzuć L – zmiana spełnia p. 1–4 (cała, ostra, wyraźna granica), ale w prawym dolnym rogu jest linijka
+                      z podziałką, której nie da się wyciąć prostokątem bez ucięcia dolnego i prawego płata zmiany (przycięcie 2b).
+ISIC_2986485_crop2b.jpg odrzuć M – fioletowa linia markera chirurgicznego wzdłuż lewego brzegu i w lewym dolnym rogu (obrys
+                      ok. 150–250 px od lewego brzegu zmiany przy boku 1391 px) → p. 5 niespełniony; zmiana blada, granica rozmyta,
+                      ale da się ją wskazać.
+LAB2
+P_P8_1_003 1:L 3:M
+D_P8_1_002 1=3
+  P1 (0013667_crop2b, auto 1/2/3 Z = prawie cały obraz): w kadrze linijka z prawego dolnego rogu; każdy prostokąt z całą zmianą
+     ją obejmuje (kandydat 4 też); T i C nie wchodzą w grę – zmiana widoczna w całości (reguła C) → 1:L.
+  P2 (0060881_crop, auto 3Z = 1/3/4): cała zmiana w kadrze z marginesem ok. 30–40 px (ok. 2/3 boku), granica widoczna na całym
+     obwodzie, bez artefaktów (winieta w rogach poza kadrem), cienkie włosy nie zakrywają zmiany → akceptuj auto
+     (ciaśniejszy kandydat 2 dotyka prawego brzegu skorupki).
+  P3 (2986485_crop2b, auto 1/3 Z = cały obraz): marker chirurgiczny we wszystkich kandydatach Z; C sięga do niego lewym dolnym
+     rogiem i ma zdrową skórę; T odpada, bo zmiana nie wypełnia obrazu → 3:M (maska auto ma płat wzdłuż linii markera).
+  D1 (0062753_crop, auto 4Z = 1/4): auto luźna i przesunięta (ok. 700 px boku przy zmianie ok. 380 px, u góry ok. 260 px pustej
+     skóry); kandydaci 2 i T obcinają lewą różową obwódkę, C ma zdrową skórę; kandydat 3 = najciaśniejsza ramka z całą zmianą
+     (wyśrodkowana, marginesy ok. 110–160 px) → 1=3.
+Przypadki graniczne: D1 – alternatywa 1:W (gęsta siatka grubych włosów, jeden ok. 20 px od środka brązowego centrum; przyjęty,
+bo pokrycie ok. 10% < 25% jak w rubryce lab 1 i dla spójności z 0060881) albo 1=2 (różowa obwódka jako rumień, nie zmiana);
+P2 – alternatywa 2:W (kilka cienkich włosów przecina zmianę, jeden ok. 20 px od centrum); P3 – można dopisać G (blada plama,
+rozmyta granica, zwłaszcza po lewej) – bez zmiany wyniku; LAB1 – przy 0062753 i 0060881 alternatywą jest odrzuć W (bardziej
+przy 0062753); decyzje o włosach w lab 1 i lab 2 spójne.
+Powiększenia: werD_1.png (P_P8_1_003:2, D_P8_1_002:1, P_P8_1_003:3, P_P8_1_003:1; kafle P – wszyscy kandydaci, bez maski
+i kadru w skali szarości). Nie oglądano _pow_scc1/2, P_A_3_001 ani zdjęcia kalibracyjnego lab 1 (wzorzec SCC);
+duplikatów (D) nie da się ocenić wzrokowo.

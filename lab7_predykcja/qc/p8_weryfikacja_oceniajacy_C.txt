@@ -1,0 +1,22 @@
+Etap 8 – oceniający C (05.12.2026): rezerwa SK (4 obrazy „do weryfikacji wizualnej (lab 1)”) – rubryka lab 1 (ZADANIE_2_N450 p. 5)
+na oryginałach i kadry na arkuszu P_P8_1_002 (rubryka ZADANIE_LAB2 6.1–6.4) + arkusz ponownej oceny R_P8_4_001 (BCC, ISIC_6101727, „?”).
+Kalibracja 6.4: wzorce D_A_3_001 i D_A_1_001 (PNG + CSV). Surowe decyzje:
+
+LAB1
+ISIC_0066810_crop.jpg odrzuć W – gęste, długie włosy przecinają całą zmianę ze środkiem (znacznie > 25% powierzchni), zasłaniają strukturę.
+ISIC_1247139_crop2.jpg odrzuć L – podziałka linijki została w przycięciu, biegnie tuż przy dolno-prawej granicy zmiany.
+ISIC_0013706_crop2b.jpg odrzuć L – w lewym górnym rogu przycięcia nadal jest linijka.
+ISIC_0062139_crop.jpg akceptuj – granica wyraźna, struktury ostre, cała zmiana w kadrze, pojedyncze cienkie włosy poza środkiem,
+                      narożniki tylko lekko przyciemnione.
+LAB2
+P_P8_1_002 1:L 3:W 4:L
+R_P8_4_001 1=4
+  P1 (0013706_crop2b, auto Z): linijka przechodzi przez lewy górny róg kadru automatycznego; C i T bez linijki, ale zmiana nie wypełnia kadru.
+  P2 (0062139_crop, auto Z, 4 metody zgodne): cała brodawka z przylegającym czerwonym guzkiem w kadrze, mały margines → akceptuj auto.
+  P3 (0066810_crop): włosy zasłaniają całą zmianę, widoczne też w kadrze w skali szarości → W.
+  P4 (1247139_crop2): kreski linijki w kadrze tuż przy granicy zmiany (jak wzorzec D_A_3_001:3) → L.
+  R1 (6101727, BCC, auto T): różowa blaszka widoczna w całości, ze skórą z każdej strony; granica o niskim kontraście czytelna
+     na > ⅔ obwodu → tryb Z (6.2 C); kandydat 4 obejmuje całą blaszkę z marginesem ok. 5–14%, bez artefaktów → 1=4.
+Przypadki graniczne: LAB1 0062139 – ciemnoszare rogi przycięcia (alternatywa: odrzuć F; czerwony guzek wygląda na naczyniak,
+nie krew); LAB2 P2 – dolne narożniki kadru auto blisko gradientu winiety (alternatywa 2:F); LAB2 R1 – alternatywy: auto T albo 1:G.
+Powiększenia: werC_1.png (P_P8_1_002:1–2), werC_2.png (R_P8_4_001:1).

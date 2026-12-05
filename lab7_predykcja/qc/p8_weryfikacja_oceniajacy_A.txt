@@ -1,0 +1,26 @@
+Etap 8 – weryfikacja wizualna kadrów doboru (rubryka ZADANIE_LAB2 6.1–6.4), oceniający A – wszystkie 5 arkuszy (33 kafle).
+Kalibracja 6.4 na wzorcach. Surowe decyzje (05.12.2026):
+
+P_P8_1_001 1:G
+D_P8_1_001 1=4 2:G
+P_P8_4_001 2:G 5:?
+D_P8_4_001 1:G 2:G 4:G 5=4 8:N 9=4 10:G 12=3 13:G 15=C 16=C 18=C 20:G
+D_P8_4_002 1:G 2=C 3=C
+
+P_P8_1_001: 1 – 0014457 (_crop2) – G: blada, rozmyta plama, brzeg widoczny < ⅔ obwodu, obok podobne słabe plamy (6.2 F).
+D_P8_1_001: 1 – 0014120 – =4: mózgowata blaszka SK widoczna w całości, auto = cały obraz, 4 = najciaśniejsza ramka z całą zmianą;
+            2 – 0068194 – G: zmiana ledwo widoczna, brzegów nie da się wskazać.
+P_P8_4_001: 2 – 2122841 – G: słabe przebarwienie bez granicy, połowa kwadratu T to zdrowa skóra;
+            5 – 6101727 – ?: zmiana widoczna w całości, maska dotyka krawędzi (włos) → na arkuszu R kandydat Z (4).
+D_P8_4_001: 1 – 0021963 – G (sieć naczyń, biaława plama o rozmytych brzegach, stempel daty przy ramkach 1/3 i 2);
+            2 – 0022838 – G (blada plama bez granicy); 4 – 0499568 – G (brzeg o niskim kontraście, T bez marginesu; mogłoby być N);
+            5 – 0715665 – =4 (auto na skórze z włosami, 4 obejmuje guzek z marginesem); 8 – 2993047 – N (żaden kandydat nie obejmuje
+            całej owrzodziałej zmiany); 9 – 3974904 – =4; 10 – 4523106 – G (dwie różne zmiany, nie wiadomo, która jest obiektem);
+            12 – 5120362 – =3; 13 – 5271791 – G (brak uchwytnych brzegów); 15 – 7003219 – =C (zmiana sięga krawędzi, C w tkance zmiany);
+            16 – 7363608 – =C; 18 – 7777861 – =C (auto T ucina brzeg); 20 – 8945348 – G (plama bez granicy i struktur).
+D_P8_4_002: 1 – 9216609 – G; 2 – 9319124 – =C; 3 – 9562051 – =C.
+Bilans oceniającego: przyjęte 21, odrzucone 11, „?” 1 (SK 2/2/0, BCC 19/9/1).
+
+Porównanie z oceniającym kontrolnym B (D_P8_1_001, D_P8_4_002 = 6 kafli): przyjąć/odrzucić zgodnie w 5/6;
+rozbieżność D_P8_4_002:2 (A =C, B G) → G (6.2 F: wątpliwość → odrzucenie); D_P8_1_001:1 (A =4, B auto, obaj przyjmują)
+→ =4 (6.2 C: najciaśniejsza ramka z całą zmianą). Zapisane: jak A, z D_P8_4_002 2:G.

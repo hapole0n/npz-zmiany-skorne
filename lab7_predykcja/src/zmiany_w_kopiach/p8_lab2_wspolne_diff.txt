@@ -1,0 +1,11 @@
+--- <npz_omiotek>/NPZ_prezentacja/rozszerzenie/NPZ_lab2/src/wspolne.py	2026-10-26 02:05:28.480574400 +0100
++++ <npz_omiotek>/NPZ_prezentacja/predykcja/NPZ_lab2/src/wspolne.py	2026-12-05 17:38:35.361810400 +0100
+@@ -79,6 +79,8 @@
+                opis="pary – obraz z dermatoskopem"),
+     "B2": dict(wej="B_dermatoskop_vs_klinika", wyj="B_dermatoskop_vs_klinika_crop", podkat="B2_bez_dermatoskopu",
+                opis="pary – zdjęcie kliniczne bez dermatoskopu"),
++    # etap 8 (predykcja): nowe obrazy dobrane z puli lab 1 – kadry jak w lab 2, wejście z predykcja/src/p8_02_kadry.py
++    "P8": dict(wej="P8_nowe_obrazy", wyj="P8_nowe_obrazy_crop", opis="etap 8 – nowe obrazy do predykcji (dermoskopia)"),
+ }
+ 
+ # kody przyczyn odrzucenia w weryfikacji wizualnej

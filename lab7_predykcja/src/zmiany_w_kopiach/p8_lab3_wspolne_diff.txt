@@ -1,0 +1,20 @@
+--- <npz_omiotek>/NPZ_prezentacja/rozszerzenie/NPZ_lab3/src/wspolne.py	2026-11-08 22:58:00.380840700 +0100
++++ <npz_omiotek>/NPZ_prezentacja/predykcja/NPZ_lab3/src/wspolne.py	2026-12-05 17:42:29.973063100 +0100
+@@ -43,6 +43,8 @@
+ ZBIORY_LAB2 = {
+     "A": dict(wej="A_wariant_glowny_crop", wyj="A_mazda", opis="wariant główny, klasy 0–4"),
+     "L": dict(wej="A_uzupelnienie_lentigo_crop", wyj="L_mazda", opis="uzupełnienie: plama soczewicowata (klasa 5)"),
++    # etap 8 (predykcja): nowe obrazy (kadry z predykcja/NPZ_lab2), klasy 0–4
++    "P8": dict(wej="P8_nowe_obrazy_crop", wyj="P8_mazda", opis="etap 8 – nowe obrazy do predykcji, klasy 0–4"),
+ }
+ 
+ # --- MaZda (uruchamianie makr) ---
+@@ -76,7 +78,7 @@
+         kandydaci.append(Path(os.environ["NPZ_LAB2"]))
+     kandydaci += [ROOT.parent / "NPZ_lab2", ROOT.parent / "NPZ_lab2" / "NPZ_lab2"]
+     for p in kandydaci:
+-        if (p / "zbiory" / "A_wariant_glowny_crop" / "legenda.csv").exists():
++        if any((p / "zbiory" / z["wej"] / "legenda.csv").exists() for z in ZBIORY_LAB2.values()):
+             return p.resolve()
+     raise SystemExit("Nie znaleziono projektu lab 2 (zbiory/A_wariant_glowny_crop/legenda.csv). "
+                      "Ustaw zmienną środowiskową NPZ_LAB2.")

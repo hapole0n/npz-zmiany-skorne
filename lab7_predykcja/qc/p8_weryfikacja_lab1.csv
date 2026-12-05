@@ -1,0 +1,9 @@
+plik_zrodlowy,isic_id,klasa,decyzja,kody,powod,oceniajacy,rubryka
+ISIC_0066810_crop.jpg,ISIC_0066810,1,odrzuć,W,gęste włosy przecinają całą zmianę ze środkiem (> 25% powierzchni),C,ZADANIE_2_N450 p. 5
+ISIC_1247139_crop2.jpg,ISIC_1247139,1,odrzuć,L,podziałka linijki w przycięciu tuż przy granicy zmiany,C,ZADANIE_2_N450 p. 5
+ISIC_0013706_crop2b.jpg,ISIC_0013706,1,odrzuć,L,linijka w lewym górnym rogu przycięcia,C,ZADANIE_2_N450 p. 5
+ISIC_0062139_crop.jpg,ISIC_0062139,1,akceptuj,,"granica wyraźna, cała zmiana w kadrze; rogi lekko przyciemnione (graniczne F)",C,ZADANIE_2_N450 p. 5
+ISIC_0060881_crop.jpg,ISIC_0060881,1,akceptuj,,"cała zmiana w kadrze, ostra granica; 3–4 cienkie włosy ok. 5–10% powierzchni poza centrum (graniczne W)",D,ZADANIE_2_N450 p. 5
+ISIC_0062753_crop.jpg,ISIC_0062753,1,akceptuj,,"cała zmiana w kadrze, wyraźna granica centrum; grube włosy ok. 10% (< 25%), struktury centralne widoczne (graniczne W)",D,ZADANIE_2_N450 p. 5
+ISIC_0013667_crop2b.jpg,ISIC_0013667,1,odrzuć,L,"linijka z podziałką w prawym dolnym rogu, nie do wycięcia bez ucięcia zmiany",D,ZADANIE_2_N450 p. 5
+ISIC_2986485_crop2b.jpg,ISIC_2986485,1,odrzuć,M,linia markera chirurgicznego wzdłuż lewego brzegu (p. 5),D,ZADANIE_2_N450 p. 5
