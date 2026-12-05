@@ -1,0 +1,22 @@
+N;ACC;Par
+2;0.38;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (6,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+3;0.40;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+4;0.40;{'clf__activation': 'relu', 'clf__alpha': 1e-05, 'clf__hidden_layer_sizes': (7,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+5;0.40;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (7,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+6;0.40;{'clf__activation': 'relu', 'clf__alpha': 0.1, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+7;0.41;{'clf__activation': 'relu', 'clf__alpha': 0.1, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+8;0.44;{'clf__activation': 'relu', 'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+9;0.43;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+10;0.43;{'clf__activation': 'relu', 'clf__alpha': 1e-05, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+11;0.42;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+12;0.42;{'clf__activation': 'relu', 'clf__alpha': 0.01, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+13;0.43;{'clf__activation': 'relu', 'clf__alpha': 1e-05, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+14;0.43;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+15;0.42;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+16;0.42;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+17;0.43;{'clf__activation': 'relu', 'clf__alpha': 0.001, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+18;0.43;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+19;0.43;{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+20;0.43;{'clf__activation': 'relu', 'clf__alpha': 0.1, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+21;0.43;{'clf__activation': 'relu', 'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (5,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}
+22;0.42;{'clf__activation': 'relu', 'clf__alpha': 0.1, 'clf__hidden_layer_sizes': (6,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}

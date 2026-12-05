@@ -1,0 +1,22 @@
+N;ACC;Par
+2;0.28;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+3;0.34;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+4;0.35;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+5;0.36;{'clf__estimator__C': 100.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+6;0.41;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+7;0.42;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+8;0.43;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+9;0.43;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+10;0.43;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+11;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+12;0.42;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+13;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+14;0.42;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+15;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+16;0.44;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+17;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+18;0.42;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+19;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+20;0.43;{'clf__estimator__C': 1.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}
+21;0.43;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}
+22;0.44;{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}

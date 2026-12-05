@@ -1,0 +1,1234 @@
+{
+ "wykresy_prowadzacego": {
+  "FISHER": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_FISHER.png"
+   ],
+   "dziennik": "qc/logi/wykres_FISHER.txt"
+  },
+  "ANOVA": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_ANOVA.png"
+   ],
+   "dziennik": "qc/logi/wykres_ANOVA.txt"
+  },
+  "RELIEF": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_RELIEF.png"
+   ],
+   "dziennik": "qc/logi/wykres_RELIEF.txt"
+  },
+  "SFS": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_SFS.png"
+   ],
+   "dziennik": "qc/logi/wykres_SFS.txt"
+  },
+  "SBS": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_SBS.png"
+   ],
+   "dziennik": "qc/logi/wykres_SBS.txt"
+  },
+  "RFE": {
+   "kod": 0,
+   "pliki": [
+    "wyniki/WYKRESY UCZENIA/WYKRES_RFE.png"
+   ],
+   "dziennik": "qc/logi/wykres_RFE.txt"
+  }
+ },
+ "czas": "20261205_133439",
+ "d": 22,
+ "n_train": 1691,
+ "n_test": 726,
+ "klasy_train": {
+  "0": 363,
+  "1": 348,
+  "2": 376,
+  "3": 304,
+  "4": 300
+ },
+ "rankingi": {
+  "FISHER": [
+   "S(0,1)Contrast",
+   "Mean",
+   "Horzl_RLNonUni",
+   "S(1,0)InvDfMom",
+   "Skewness",
+   "S(1,0)Correlat",
+   "Teta3",
+   "Kurtosis",
+   "S(1,0)SumEntrp",
+   "Variance",
+   "GrSkewness",
+   "Perc.01%",
+   "S(1,0)Contrast",
+   "S(1,0)AngScMom",
+   "S(0,1)Correlat",
+   "Teta2",
+   "GrKurtosis",
+   "Teta4",
+   "Horzl_GLevNonU",
+   "Teta1",
+   "WavEnLH_s-2",
+   "Horzl_LngREmph"
+  ],
+  "ANOVA": [
+   "Variance",
+   "S(1,0)SumEntrp",
+   "Perc.01%",
+   "S(1,0)Correlat",
+   "S(0,1)Correlat",
+   "Horzl_GLevNonU",
+   "Horzl_RLNonUni",
+   "S(1,0)AngScMom",
+   "Kurtosis",
+   "S(1,0)InvDfMom",
+   "Mean",
+   "Horzl_LngREmph",
+   "Skewness",
+   "Teta2",
+   "WavEnLH_s-2",
+   "S(0,1)Contrast",
+   "GrKurtosis",
+   "Teta3",
+   "GrSkewness",
+   "S(1,0)Contrast",
+   "Teta1",
+   "Teta4"
+  ],
+  "RELIEF": [
+   "S(1,0)AngScMom",
+   "Teta1",
+   "Kurtosis",
+   "Mean",
+   "GrKurtosis",
+   "Skewness",
+   "Perc.01%",
+   "S(1,0)InvDfMom",
+   "Variance",
+   "S(1,0)SumEntrp",
+   "Teta3",
+   "Horzl_GLevNonU",
+   "S(1,0)Correlat",
+   "S(0,1)Contrast",
+   "Teta4",
+   "Teta2",
+   "S(0,1)Correlat",
+   "WavEnLH_s-2",
+   "GrSkewness",
+   "Horzl_RLNonUni",
+   "Horzl_LngREmph",
+   "S(1,0)Contrast"
+  ],
+  "SFS": [
+   "Horzl_RLNonUni",
+   "S(0,1)Correlat",
+   "S(1,0)InvDfMom",
+   "GrSkewness",
+   "S(1,0)AngScMom",
+   "S(1,0)Contrast",
+   "Kurtosis",
+   "Teta2",
+   "Mean",
+   "S(1,0)SumEntrp",
+   "S(0,1)Contrast",
+   "Teta1",
+   "Variance",
+   "Horzl_LngREmph",
+   "GrKurtosis",
+   "WavEnLH_s-2",
+   "Teta3",
+   "Horzl_GLevNonU",
+   "Skewness",
+   "S(1,0)Correlat",
+   "Teta4",
+   "Perc.01%"
+  ],
+  "SBS": [
+   "Variance",
+   "Horzl_GLevNonU",
+   "Teta1",
+   "Mean",
+   "Teta4",
+   "GrSkewness",
+   "S(0,1)Correlat",
+   "Teta2",
+   "S(1,0)InvDfMom",
+   "Kurtosis",
+   "Horzl_RLNonUni",
+   "S(1,0)SumEntrp",
+   "GrKurtosis",
+   "S(1,0)AngScMom",
+   "Skewness",
+   "S(1,0)Contrast",
+   "S(0,1)Contrast",
+   "S(1,0)Correlat",
+   "Teta3",
+   "WavEnLH_s-2",
+   "Horzl_LngREmph",
+   "Perc.01%"
+  ],
+  "RFE": [
+   "S(1,0)Correlat",
+   "GrKurtosis",
+   "GrSkewness",
+   "Variance",
+   "Horzl_RLNonUni",
+   "S(1,0)InvDfMom",
+   "S(1,0)SumEntrp",
+   "S(1,0)AngScMom",
+   "S(0,1)Correlat",
+   "Teta3",
+   "Teta4",
+   "Perc.01%",
+   "WavEnLH_s-2",
+   "S(0,1)Contrast",
+   "Skewness",
+   "Mean",
+   "Kurtosis",
+   "S(1,0)Contrast",
+   "Teta1",
+   "Horzl_GLevNonU",
+   "Horzl_LngREmph",
+   "Teta2"
+  ]
+ },
+ "k_min": 2,
+ "k_max": 22,
+ "liczba_k": 21,
+ "cv": 10,
+ "scoring": "accuracy",
+ "siatki": {
+  "LDA": {
+   "funkcja": "lda",
+   "siatka": "[{'clf__solver': ['svd', 'lsqr', 'eigen']}]",
+   "kombinacje": 3,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "LinearDiscriminantAnalysis()",
+   "trenowan_na_serie": 630
+  },
+  "SVM": {
+   "funkcja": "svm",
+   "siatka": "[{'clf__estimator__C': [0.001, 0.01, 0.1, 1.0, 10.0, 100.0], 'clf__estimator__kernel': ['linear', 'poly', 'rbf', 'sigmoid'], 'clf__estimator__gamma': ['scale', 'auto']}]",
+   "kombinacje": 48,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "SVC(random_state=777)",
+   "trenowan_na_serie": 10080
+  },
+  "KNN": {
+   "funkcja": "knn",
+   "siatka": "[{'clf__n_neighbors': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}]",
+   "kombinacje": 10,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "KNeighborsClassifier()",
+   "trenowan_na_serie": 2100
+  },
+  "DT": {
+   "funkcja": "dt",
+   "siatka": "[{'clf__criterion': ['gini', 'entropy'], 'clf__max_depth': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}]",
+   "kombinacje": 20,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "DecisionTreeClassifier(random_state=777)",
+   "trenowan_na_serie": 4200
+  },
+  "MLP": {
+   "funkcja": "mlp",
+   "siatka": "[{'clf__hidden_layer_sizes': [(1,), (2,), (3,), (4,), (5,), (6,), (7,), (8,), (9,), (10,)], 'clf__activation': ['relu'], 'clf__solver': ['lbfgs'], 'clf__alpha': [1e-05, 0.0001, 0.001, 0.01, 0.1, 1.0], 'clf__max_iter': [1000]}]",
+   "kombinacje": 60,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "MLPClassifier(random_state=777)",
+   "trenowan_na_serie": 12600
+  },
+  "RF": {
+   "funkcja": "rf",
+   "siatka": "[{'clf__n_estimators': [10, 20, 50, 75, 100], 'clf__max_depth': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}]",
+   "kombinacje": 50,
+   "cv": "10",
+   "scoring": "'accuracy'",
+   "n_jobs": "-1",
+   "konstruktor": "RandomForestClassifier(random_state=777)",
+   "trenowan_na_serie": 10500
+  }
+ },
+ "trenowan_lacznie": 240660,
+ "odpowiedzi_menu": {
+  "FISHER": [
+   "1",
+   "t"
+  ],
+  "ANOVA": [
+   "2",
+   "t"
+  ],
+  "RELIEF": [
+   "3",
+   "t"
+  ],
+  "SFS": [
+   "4",
+   "t"
+  ],
+  "SBS": [
+   "5",
+   "t"
+  ],
+  "RFE": [
+   "6",
+   "t"
+  ]
+ },
+ "funkcje": {
+  "LDA": "lda",
+  "SVM": "svm",
+  "KNN": "knn",
+  "DT": "dt",
+  "MLP": "mlp",
+  "RF": "rf"
+ },
+ "serie": [
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "LDA",
+   "model": "MODEL_21_FISHER_LDA",
+   "plik": "MODEL_21_FISHER_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/LDA/MODEL_21_FISHER_LDA.sav",
+   "ACC": 0.39,
+   "ACC_tekst": "0.39",
+   "N": 21,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    21,
+    22
+   ],
+   "ACC_min": 0.27,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "SVM",
+   "model": "MODEL_16_FISHER_SVM",
+   "plik": "MODEL_16_FISHER_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/SVM/MODEL_16_FISHER_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 16,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = auto; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    16,
+    22
+   ],
+   "ACC_min": 0.28,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "KNN",
+   "model": "MODEL_22_FISHER_KNN",
+   "plik": "MODEL_22_FISHER_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/KNN/MODEL_22_FISHER_KNN.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 22,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    22
+   ],
+   "ACC_min": 0.24,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "DT",
+   "model": "MODEL_20_FISHER_DT",
+   "plik": "MODEL_20_FISHER_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/DT/MODEL_20_FISHER_DT.sav",
+   "ACC": 0.38,
+   "ACC_tekst": "0.38",
+   "N": 20,
+   "hiperparametry": "{'clf__criterion': 'entropy', 'clf__max_depth': 6}",
+   "hiperparametry_czytelnie": "criterion = entropy; max_depth = 6",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20
+   ],
+   "ACC_min": 0.28,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "MLP",
+   "model": "MODEL_8_FISHER_MLP",
+   "plik": "MODEL_8_FISHER_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/MLP/MODEL_8_FISHER_MLP.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 8,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (8,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    8
+   ],
+   "ACC_min": 0.3,
+   "ACC_dla_d": 0.42,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "FISHER",
+   "klasyfikator": "RF",
+   "model": "MODEL_19_FISHER_RF",
+   "plik": "MODEL_19_FISHER_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/01 Fisher/RF/MODEL_19_FISHER_RF.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 19,
+   "hiperparametry": "{'clf__max_depth': 9, 'clf__n_estimators': 100}",
+   "hiperparametry_czytelnie": "max_depth = 9; n_estimators = 100",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    19,
+    21
+   ],
+   "ACC_min": 0.28,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "LDA",
+   "model": "MODEL_18_ANOVA_LDA",
+   "plik": "MODEL_18_ANOVA_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/LDA/MODEL_18_ANOVA_LDA.sav",
+   "ACC": 0.39,
+   "ACC_tekst": "0.39",
+   "N": 18,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    18,
+    21,
+    22
+   ],
+   "ACC_min": 0.29,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "SVM",
+   "model": "MODEL_14_ANOVA_SVM",
+   "plik": "MODEL_14_ANOVA_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/SVM/MODEL_14_ANOVA_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 14,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = scale; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "KNN",
+   "model": "MODEL_17_ANOVA_KNN",
+   "plik": "MODEL_17_ANOVA_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/KNN/MODEL_17_ANOVA_KNN.sav",
+   "ACC": 0.42,
+   "ACC_tekst": "0.42",
+   "N": 17,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    17
+   ],
+   "ACC_min": 0.31,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "DT",
+   "model": "MODEL_8_ANOVA_DT",
+   "plik": "MODEL_8_ANOVA_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/DT/MODEL_8_ANOVA_DT.sav",
+   "ACC": 0.37,
+   "ACC_tekst": "0.37",
+   "N": 8,
+   "hiperparametry": "{'clf__criterion': 'gini', 'clf__max_depth': 7}",
+   "hiperparametry_czytelnie": "criterion = gini; max_depth = 7",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    8,
+    9,
+    10,
+    17,
+    21,
+    22
+   ],
+   "ACC_min": 0.32,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "MLP",
+   "model": "MODEL_21_ANOVA_MLP",
+   "plik": "MODEL_21_ANOVA_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/MLP/MODEL_21_ANOVA_MLP.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 21,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (8,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    21
+   ],
+   "ACC_min": 0.35,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "ANOVA",
+   "klasyfikator": "RF",
+   "model": "MODEL_19_ANOVA_RF",
+   "plik": "MODEL_19_ANOVA_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/02 Anova/RF/MODEL_19_ANOVA_RF.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 19,
+   "hiperparametry": "{'clf__max_depth': 8, 'clf__n_estimators': 75}",
+   "hiperparametry_czytelnie": "max_depth = 8; n_estimators = 75",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    19
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "LDA",
+   "model": "MODEL_19_RELIEF_LDA",
+   "plik": "MODEL_19_RELIEF_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/LDA/MODEL_19_RELIEF_LDA.sav",
+   "ACC": 0.39,
+   "ACC_tekst": "0.39",
+   "N": 19,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    19,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.28,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "SVM",
+   "model": "MODEL_12_RELIEF_SVM",
+   "plik": "MODEL_12_RELIEF_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/SVM/MODEL_12_RELIEF_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 12,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = scale; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    12,
+    13,
+    14,
+    22
+   ],
+   "ACC_min": 0.29,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "KNN",
+   "model": "MODEL_21_RELIEF_KNN",
+   "plik": "MODEL_21_RELIEF_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/KNN/MODEL_21_RELIEF_KNN.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 21,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    21,
+    22
+   ],
+   "ACC_min": 0.24,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "DT",
+   "model": "MODEL_20_RELIEF_DT",
+   "plik": "MODEL_20_RELIEF_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/DT/MODEL_20_RELIEF_DT.sav",
+   "ACC": 0.37,
+   "ACC_tekst": "0.37",
+   "N": 20,
+   "hiperparametry": "{'clf__criterion': 'entropy', 'clf__max_depth': 6}",
+   "hiperparametry_czytelnie": "criterion = entropy; max_depth = 6",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.28,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "MLP",
+   "model": "MODEL_16_RELIEF_MLP",
+   "plik": "MODEL_16_RELIEF_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/MLP/MODEL_16_RELIEF_MLP.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 16,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    16,
+    22
+   ],
+   "ACC_min": 0.29,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RELIEF",
+   "klasyfikator": "RF",
+   "model": "MODEL_12_RELIEF_RF",
+   "plik": "MODEL_12_RELIEF_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/03 Relief/RF/MODEL_12_RELIEF_RF.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 12,
+   "hiperparametry": "{'clf__max_depth': 10, 'clf__n_estimators': 100}",
+   "hiperparametry_czytelnie": "max_depth = 10; n_estimators = 100",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    12,
+    16,
+    19,
+    22
+   ],
+   "ACC_min": 0.29,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "LDA",
+   "model": "MODEL_21_SFS_LDA",
+   "plik": "MODEL_21_SFS_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/LDA/MODEL_21_SFS_LDA.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 21,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    21
+   ],
+   "ACC_min": 0.33,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "SVM",
+   "model": "MODEL_12_SFS_SVM",
+   "plik": "MODEL_12_SFS_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/SVM/MODEL_12_SFS_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 12,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = auto; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.35,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "KNN",
+   "model": "MODEL_9_SFS_KNN",
+   "plik": "MODEL_9_SFS_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/KNN/MODEL_9_SFS_KNN.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 9,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    9,
+    19,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.32,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "DT",
+   "model": "MODEL_10_SFS_DT",
+   "plik": "MODEL_10_SFS_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/DT/MODEL_10_SFS_DT.sav",
+   "ACC": 0.39,
+   "ACC_tekst": "0.39",
+   "N": 10,
+   "hiperparametry": "{'clf__criterion': 'gini', 'clf__max_depth': 9}",
+   "hiperparametry_czytelnie": "criterion = gini; max_depth = 9",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    10
+   ],
+   "ACC_min": 0.35,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "MLP",
+   "model": "MODEL_8_SFS_MLP",
+   "plik": "MODEL_8_SFS_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/MLP/MODEL_8_SFS_MLP.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 8,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 0.0001; hidden_layer_sizes = (9,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    8
+   ],
+   "ACC_min": 0.38,
+   "ACC_dla_d": 0.42,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SFS",
+   "klasyfikator": "RF",
+   "model": "MODEL_9_SFS_RF",
+   "plik": "MODEL_9_SFS_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/04 Sfs/RF/MODEL_9_SFS_RF.sav",
+   "ACC": 0.43,
+   "ACC_tekst": "0.43",
+   "N": 9,
+   "hiperparametry": "{'clf__max_depth': 8, 'clf__n_estimators': 100}",
+   "hiperparametry_czytelnie": "max_depth = 8; n_estimators = 100",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    9,
+    12,
+    13,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.36,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "LDA",
+   "model": "MODEL_20_SBS_LDA",
+   "plik": "MODEL_20_SBS_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/LDA/MODEL_20_SBS_LDA.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 20,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20,
+    21
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "SVM",
+   "model": "MODEL_20_SBS_SVM",
+   "plik": "MODEL_20_SBS_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/SVM/MODEL_20_SBS_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 20,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = auto; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.35,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "KNN",
+   "model": "MODEL_15_SBS_KNN",
+   "plik": "MODEL_15_SBS_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/KNN/MODEL_15_SBS_KNN.sav",
+   "ACC": 0.41,
+   "ACC_tekst": "0.41",
+   "N": 15,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    15,
+    16
+   ],
+   "ACC_min": 0.33,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "DT",
+   "model": "MODEL_12_SBS_DT",
+   "plik": "MODEL_12_SBS_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/DT/MODEL_12_SBS_DT.sav",
+   "ACC": 0.38,
+   "ACC_tekst": "0.38",
+   "N": 12,
+   "hiperparametry": "{'clf__criterion': 'gini', 'clf__max_depth': 6}",
+   "hiperparametry_czytelnie": "criterion = gini; max_depth = 6",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    12,
+    13,
+    14,
+    17,
+    18,
+    19
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "MLP",
+   "model": "MODEL_17_SBS_MLP",
+   "plik": "MODEL_17_SBS_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/MLP/MODEL_17_SBS_MLP.sav",
+   "ACC": 0.45,
+   "ACC_tekst": "0.45",
+   "N": 17,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    17
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": true
+  },
+  {
+   "metoda_selekcji": "SBS",
+   "klasyfikator": "RF",
+   "model": "MODEL_10_SBS_RF",
+   "plik": "MODEL_10_SBS_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/05 Sbs/RF/MODEL_10_SBS_RF.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 10,
+   "hiperparametry": "{'clf__max_depth': 8, 'clf__n_estimators': 50}",
+   "hiperparametry_czytelnie": "max_depth = 8; n_estimators = 50",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    10,
+    11,
+    13,
+    14,
+    16,
+    22
+   ],
+   "ACC_min": 0.36,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "LDA",
+   "model": "MODEL_10_RFE_LDA",
+   "plik": "MODEL_10_RFE_LDA.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/LDA/MODEL_10_RFE_LDA.sav",
+   "ACC": 0.39,
+   "ACC_tekst": "0.39",
+   "N": 10,
+   "hiperparametry": "{'clf__solver': 'svd'}",
+   "hiperparametry_czytelnie": "solver = svd",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    10,
+    11,
+    15,
+    21,
+    22
+   ],
+   "ACC_min": 0.3,
+   "ACC_dla_d": 0.39,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "SVM",
+   "model": "MODEL_22_RFE_SVM",
+   "plik": "MODEL_22_RFE_SVM.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/SVM/MODEL_22_RFE_SVM.sav",
+   "ACC": 0.44,
+   "ACC_tekst": "0.44",
+   "N": 22,
+   "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}",
+   "hiperparametry_czytelnie": "C = 10.0; gamma = auto; kernel = rbf",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    22
+   ],
+   "ACC_min": 0.33,
+   "ACC_dla_d": 0.44,
+   "najlepszy_dla_metody": true,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "KNN",
+   "model": "MODEL_20_RFE_KNN",
+   "plik": "MODEL_20_RFE_KNN.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/KNN/MODEL_20_RFE_KNN.sav",
+   "ACC": 0.4,
+   "ACC_tekst": "0.40",
+   "N": 20,
+   "hiperparametry": "{'clf__n_neighbors': 10}",
+   "hiperparametry_czytelnie": "n_neighbors = 10",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20,
+    22
+   ],
+   "ACC_min": 0.3,
+   "ACC_dla_d": 0.4,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "DT",
+   "model": "MODEL_22_RFE_DT",
+   "plik": "MODEL_22_RFE_DT.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/DT/MODEL_22_RFE_DT.sav",
+   "ACC": 0.37,
+   "ACC_tekst": "0.37",
+   "N": 22,
+   "hiperparametry": "{'clf__criterion': 'entropy', 'clf__max_depth': 6}",
+   "hiperparametry_czytelnie": "criterion = entropy; max_depth = 6",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    22
+   ],
+   "ACC_min": 0.31,
+   "ACC_dla_d": 0.37,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "MLP",
+   "model": "MODEL_11_RFE_MLP",
+   "plik": "MODEL_11_RFE_MLP.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/MLP/MODEL_11_RFE_MLP.sav",
+   "ACC": 0.43,
+   "ACC_tekst": "0.43",
+   "N": 11,
+   "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 0.1, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+   "hiperparametry_czytelnie": "activation = relu; alpha = 0.1; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    11,
+    15,
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.34,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  },
+  {
+   "metoda_selekcji": "RFE",
+   "klasyfikator": "RF",
+   "model": "MODEL_20_RFE_RF",
+   "plik": "MODEL_20_RFE_RF.sav",
+   "sciezka": "wyniki/WYNIKI UCZENIA MODELI/06 Rfe/RF/MODEL_20_RFE_RF.sav",
+   "ACC": 0.43,
+   "ACC_tekst": "0.43",
+   "N": 20,
+   "hiperparametry": "{'clf__max_depth': 9, 'clf__n_estimators': 100}",
+   "hiperparametry_czytelnie": "max_depth = 9; n_estimators = 100",
+   "hiperparametry_zrodlo": "plik UCZENIE",
+   "N_z_ta_sama_ACC": [
+    20,
+    21,
+    22
+   ],
+   "ACC_min": 0.32,
+   "ACC_dla_d": 0.43,
+   "najlepszy_dla_metody": false,
+   "najlepszy_ogolnie": false
+  }
+ ],
+ "najlepsze_metod": {
+  "FISHER": [
+   "MODEL_8_FISHER_MLP"
+  ],
+  "ANOVA": [
+   "MODEL_14_ANOVA_SVM"
+  ],
+  "RELIEF": [
+   "MODEL_12_RELIEF_SVM",
+   "MODEL_12_RELIEF_RF"
+  ],
+  "SFS": [
+   "MODEL_8_SFS_MLP"
+  ],
+  "SBS": [
+   "MODEL_17_SBS_MLP"
+  ],
+  "RFE": [
+   "MODEL_22_RFE_SVM"
+  ]
+ },
+ "najlepsze_ogolnie": [
+  "MODEL_17_SBS_MLP"
+ ],
+ "najlepsze_modele_folder": [
+  "MODEL_10_RFE_LDA.sav",
+  "MODEL_10_SBS_RF.sav",
+  "MODEL_10_SFS_DT.sav",
+  "MODEL_11_RFE_MLP.sav",
+  "MODEL_12_RELIEF_RF.sav",
+  "MODEL_12_RELIEF_SVM.sav",
+  "MODEL_12_SBS_DT.sav",
+  "MODEL_12_SFS_SVM.sav",
+  "MODEL_14_ANOVA_SVM.sav",
+  "MODEL_15_SBS_KNN.sav",
+  "MODEL_16_FISHER_SVM.sav",
+  "MODEL_16_RELIEF_MLP.sav",
+  "MODEL_17_ANOVA_KNN.sav",
+  "MODEL_17_SBS_MLP.sav",
+  "MODEL_18_ANOVA_LDA.sav",
+  "MODEL_19_ANOVA_RF.sav",
+  "MODEL_19_FISHER_RF.sav",
+  "MODEL_19_RELIEF_LDA.sav",
+  "MODEL_20_FISHER_DT.sav",
+  "MODEL_20_RELIEF_DT.sav",
+  "MODEL_20_RFE_KNN.sav",
+  "MODEL_20_RFE_RF.sav",
+  "MODEL_20_SBS_LDA.sav",
+  "MODEL_20_SBS_SVM.sav",
+  "MODEL_21_ANOVA_MLP.sav",
+  "MODEL_21_FISHER_LDA.sav",
+  "MODEL_21_RELIEF_KNN.sav",
+  "MODEL_21_SFS_LDA.sav",
+  "MODEL_22_FISHER_KNN.sav",
+  "MODEL_22_RFE_DT.sav",
+  "MODEL_22_RFE_SVM.sav",
+  "MODEL_8_ANOVA_DT.sav",
+  "MODEL_8_FISHER_MLP.sav",
+  "MODEL_8_SFS_MLP.sav",
+  "MODEL_9_SFS_KNN.sav",
+  "MODEL_9_SFS_RF.sav"
+ ],
+ "czasy_serii_min": {
+  "FISHER_KNN": 0.17,
+  "ANOVA_KNN": 0.17,
+  "RELIEF_KNN": 0.17,
+  "SFS_KNN": 0.17,
+  "SBS_KNN": 0.18,
+  "RFE_KNN": 0.18,
+  "FISHER_LDA": 0.13,
+  "ANOVA_LDA": 0.13,
+  "RELIEF_LDA": 0.13,
+  "SFS_LDA": 0.13,
+  "SBS_LDA": 0.13,
+  "RFE_LDA": 0.12,
+  "FISHER_DT": 0.37,
+  "ANOVA_DT": 0.37,
+  "RELIEF_DT": 0.37,
+  "SFS_DT": 0.37,
+  "SBS_DT": 0.44,
+  "RFE_DT": 0.42,
+  "FISHER_RF": 6.0,
+  "ANOVA_RF": 5.9,
+  "RELIEF_RF": 5.61,
+  "SFS_RF": 5.61,
+  "SBS_RF": 5.94,
+  "RFE_RF": 5.53,
+  "FISHER_MLP": 16.63,
+  "ANOVA_MLP": 18.06,
+  "RELIEF_MLP": 16.93,
+  "SFS_MLP": 16.28,
+  "SBS_MLP": 15.35,
+  "RFE_MLP": 17.1,
+  "FISHER_SVM": 75.79,
+  "ANOVA_SVM": 59.37,
+  "RELIEF_SVM": 62.91,
+  "SFS_SVM": 58.68,
+  "SBS_SVM": 61.91,
+  "RFE_SVM": 58.08
+ },
+ "czas_lacznie_h": 8.6,
+ "prognoza_h": 4.86,
+ "kontrola": {
+  "wszystko_ok": true,
+  "przeliczen": 36,
+  "przeliczen_zgodnych": 36
+ },
+ "wersje": {
+  "python": "3.13.14",
+  "scikit_learn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "joblib": "1.6.0",
+  "matplotlib": "3.11.2"
+ },
+ "system": "Windows 11",
+ "procesor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+ "wersja_sklearn_prowadzacego": "taka jak w .venv (brak ostrzeżenia)",
+ "rysunki": [
+  "czasy.png",
+  "krzywe_ANOVA.png",
+  "krzywe_FISHER.png",
+  "krzywe_RELIEF.png",
+  "krzywe_RFE.png",
+  "krzywe_SBS.png",
+  "krzywe_SFS.png",
+  "krzywe_przeglad.png",
+  "mapa_acc.png",
+  "mapa_k.png",
+  "schemat.png"
+ ]
+}
