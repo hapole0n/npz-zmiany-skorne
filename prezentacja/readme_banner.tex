@@ -1,0 +1,19 @@
+% Baner README repozytorium (docs/readme/banner.png, 2560 × 800): okno Win95 jak na slajdach (win95.sty).
+% Kompilacja w tym folderze: tectonic readme_banner.tex; PNG: strona PDF wyrenderowana na 2560 px szerokości (np. pymupdf).
+% Współrzędne w px banera 1440 × 450 (oś y w dół, jak na slajdach).
+\documentclass{article}
+\usepackage[paperwidth=360mm, paperheight=112.5mm, margin=0pt]{geometry}
+\usepackage{win95}
+\setlength\px{\dimexpr\paperwidth/1440\relax}
+\pagestyle{empty}
+\pagecolor{desk}
+\begin{document}
+\noindent\begin{tikzpicture}[w95]
+  \window{68}{45}{1305}{360}{NPZ — Klasyfikacja zmian skórnych na podstawie tekstury}
+  \node[head, font=\vtfamily\fpx{200}{180}] at (244,151) {NPZ};% wyśrodkowane w lewej części, góra na wysokości pytania
+  \node[head, font=\vtfamily\fpx{66}{66}] (Q) at (652,152) {> Czerniak czy znamię?};
+  \fill[navy] ($(Q.north east)+(12,-6)$) rectangle ++(22,52);
+  \node[txt, font=\sffamily\fpx{29}{43}] at (652,246) {5 typów zmian skórnych z ISIC Archive,\\rozpoznawanych po teksturze obrazu.};
+  \node[small, font=\sffamily\fpx{21}{26}] at (652,348) {Politechnika Lubelska 2026 · IZIwE IP 2.3};
+\end{tikzpicture}
+\end{document}
