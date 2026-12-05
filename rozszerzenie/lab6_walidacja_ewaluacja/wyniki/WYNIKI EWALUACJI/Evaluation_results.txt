@@ -1,0 +1,19 @@
+Model file: MODEL_17_SBS_MLP.sav 
+Number of features: 17 
+Test file: DATA_SBS_TEST.csv
+
+               precision    recall  f1-score   support
+
+           0       0.53      0.51      0.52       179
+           1       0.41      0.41      0.41       150
+           2       0.40      0.46      0.43       156
+           3       0.40      0.42      0.41       111
+           4       0.39      0.33      0.36       130
+
+    accuracy                           0.43       726
+   macro avg       0.43      0.42      0.42       726
+weighted avg       0.43      0.43      0.43       726
+
+****************************************
+
+UWAGA: Klasy w zbiorze testowym są zbliżone liczebnie (udziały od 15,3% do 24,7%, różnica 9,4 p.p. < 10 p.p.) – stosujemy agregację makro (każda klasa ma taki sam udział w wyniku).

@@ -1,0 +1,62 @@
+{
+ "model": "MODEL_17_SBS_MLP",
+ "plik": "wyniki/WYNIKI WALIDACJI/MODEL_17_SBS_MLP.sav",
+ "sha256": "d86ce75749cc4eb571c0f9dfcfc1da366a4678208f793be0a98a363fdf073a37",
+ "symbol": "17_SBS_MLP",
+ "metoda_selekcji": "SBS",
+ "klasyfikator": "MLP",
+ "liczba_cech": 17,
+ "cechy": [
+  "Variance",
+  "Horzl_GLevNonU",
+  "Teta1",
+  "Mean",
+  "Teta4",
+  "GrSkewness",
+  "S(0,1)Correlat",
+  "Teta2",
+  "S(1,0)InvDfMom",
+  "Kurtosis",
+  "Horzl_RLNonUni",
+  "S(1,0)SumEntrp",
+  "GrKurtosis",
+  "S(1,0)AngScMom",
+  "Skewness",
+  "S(1,0)Contrast",
+  "S(0,1)Contrast"
+ ],
+ "hiperparametry": "activation = relu; alpha = 1.0; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+ "klasy": {
+  "0": "Znamię barwnikowe",
+  "1": "Brodawka łojotokowa",
+  "2": "Czerniak złośliwy",
+  "3": "Rak kolczystokomórkowy",
+  "4": "Rak podstawnokomórkowy"
+ },
+ "symbole_klas": [
+  "N",
+  "SK",
+  "MM",
+  "SCC",
+  "BCC"
+ ],
+ "dokladnosc_walidacji": 0.45,
+ "dokladnosc_testowa": 0.43112947658402206,
+ "metryki_testowe": {
+  "macro": {
+   "precision": 0.42589697404596893,
+   "recall": 0.4248734828511365,
+   "f1-score": 0.42444512933986617,
+   "support": 726.0
+  },
+  "accuracy": 0.43112947658402206,
+  "agregacja": "macro"
+ },
+ "wersje": {
+  "python": "3.13.14",
+  "scikit_learn": "1.9.1",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5"
+ },
+ "uzycie": "model = pickle.load(open(plik, 'rb')); X = 17 kolumn z listy „cechy” (ta kolejność; dane przetworzone jak w lab 4); model.predict(X) → klasa 0…4"
+}

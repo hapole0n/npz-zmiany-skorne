@@ -1,0 +1,558 @@
+{
+ "meta": {
+  "przedmiot": "Naukowy projekt zespołowy",
+  "lab": 6,
+  "u_prowadzacego": "Lab07",
+  "tytul": "Podsumowanie walidacji i ewaluacja najlepszego modelu klasyfikacyjnego"
+ },
+ "wersje": {
+  "python": "3.13.14",
+  "platforma": "Windows-11-10.0.26100-SP0",
+  "scikit_learn": "1.9.1",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "lab5": {
+   "scikit_learn": "1.9.1",
+   "pandas": "2.3.3",
+   "numpy": "2.5.5"
+  }
+ },
+ "konfiguracja": {
+  "skrypt_walidacji": "Lab07 – Zmiany skórne – ewaluacja modeli/PROGRAMY/wykresyWalidacji.py",
+  "skrypt_ewaluacji": "Lab07 – Zmiany skórne – ewaluacja modeli/PROGRAMY/ewaluacjaModeli.py",
+  "symbole_klas": [
+   "N",
+   "SK",
+   "MM",
+   "SCC",
+   "BCC"
+  ],
+  "regula_walidacji": "acc_n",
+  "agregacja": "auto",
+  "prog_nierownowagi_pp": 10.0
+ },
+ "klasy": {
+  "0": {
+   "pl": "Znamię barwnikowe",
+   "skrot": "Znamię",
+   "lac": "naevus pigmentosus"
+  },
+  "1": {
+   "pl": "Brodawka łojotokowa",
+   "skrot": "Brodawka łoj.",
+   "lac": "keratosis seborrhoica"
+  },
+  "2": {
+   "pl": "Czerniak złośliwy",
+   "skrot": "Czerniak",
+   "lac": "melanoma malignum"
+  },
+  "3": {
+   "pl": "Rak kolczystokomórkowy",
+   "skrot": "SCC",
+   "lac": "carcinoma spinocellulare"
+  },
+  "4": {
+   "pl": "Rak podstawnokomórkowy",
+   "skrot": "BCC",
+   "lac": "carcinoma basocellulare"
+  }
+ },
+ "zbiory": {
+  "n_train": 1691,
+  "n_test": 726,
+  "licznosci_train": {
+   "0": 363,
+   "1": 348,
+   "2": 376,
+   "3": 304,
+   "4": 300
+  },
+  "licznosci_test": {
+   "0": 179,
+   "1": 150,
+   "2": 156,
+   "3": 111,
+   "4": 130
+  },
+  "udzialy_test": {
+   "0": 0.2465564738292011,
+   "1": 0.2066115702479339,
+   "2": 0.21487603305785125,
+   "3": 0.15289256198347106,
+   "4": 0.1790633608815427
+  },
+  "udzialy_train": {
+   "0": 0.21466587817859256,
+   "1": 0.2057953873447664,
+   "2": 0.22235363690124188,
+   "3": 0.1797752808988764,
+   "4": 0.17740981667652278
+  },
+  "liczba_cech": 22,
+  "poziom_losowy": 0.2,
+  "poziom_najliczniejszej_test": 0.2465564738292011,
+  "poziom_najliczniejszej_train": 0.22235363690124188
+ },
+ "walidacja": {
+  "regula": "acc_n",
+  "opis_reguly": "max ACC (wartość z pliku UCZENIE, 2 miejsca); remis → mniejsza liczba cech; remis ACC i N → wszystkie",
+  "najlepsze_metod": [
+   {
+    "metoda_selekcji": "FISHER",
+    "model": "MODEL_8_FISHER_MLP",
+    "symbol": "8_FISHER_MLP",
+    "klasyfikator": "MLP",
+    "ACC": 0.44,
+    "N": 8,
+    "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (8,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+    "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (8,); max_iter = 1000; solver = lbfgs",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   },
+   {
+    "metoda_selekcji": "ANOVA",
+    "model": "MODEL_14_ANOVA_SVM",
+    "symbol": "14_ANOVA_SVM",
+    "klasyfikator": "SVM",
+    "ACC": 0.44,
+    "N": 14,
+    "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}",
+    "hiperparametry_czytelnie": "C = 10.0; gamma = scale; kernel = rbf",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   },
+   {
+    "metoda_selekcji": "RELIEF",
+    "model": "MODEL_12_RELIEF_RF",
+    "symbol": "12_RELIEF_RF",
+    "klasyfikator": "RF",
+    "ACC": 0.44,
+    "N": 12,
+    "hiperparametry": "{'clf__max_depth': 10, 'clf__n_estimators': 100}",
+    "hiperparametry_czytelnie": "max_depth = 10; n_estimators = 100",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   },
+   {
+    "metoda_selekcji": "RELIEF",
+    "model": "MODEL_12_RELIEF_SVM",
+    "symbol": "12_RELIEF_SVM",
+    "klasyfikator": "SVM",
+    "ACC": 0.44,
+    "N": 12,
+    "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'scale', 'clf__estimator__kernel': 'rbf'}",
+    "hiperparametry_czytelnie": "C = 10.0; gamma = scale; kernel = rbf",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   },
+   {
+    "metoda_selekcji": "SFS",
+    "model": "MODEL_8_SFS_MLP",
+    "symbol": "8_SFS_MLP",
+    "klasyfikator": "MLP",
+    "ACC": 0.44,
+    "N": 8,
+    "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (9,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+    "hiperparametry_czytelnie": "activation = relu; alpha = 0.0001; hidden_layer_sizes = (9,); max_iter = 1000; solver = lbfgs",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   },
+   {
+    "metoda_selekcji": "SBS",
+    "model": "MODEL_17_SBS_MLP",
+    "symbol": "17_SBS_MLP",
+    "klasyfikator": "MLP",
+    "ACC": 0.45,
+    "N": 17,
+    "hiperparametry": "{'clf__activation': 'relu', 'clf__alpha': 1.0, 'clf__hidden_layer_sizes': (10,), 'clf__max_iter': 1000, 'clf__solver': 'lbfgs'}",
+    "hiperparametry_czytelnie": "activation = relu; alpha = 1.0; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+    "najlepszy_ogolnie_lab5": true,
+    "najlepszy_ogolnie": true,
+    "ACC_proc": 45.0
+   },
+   {
+    "metoda_selekcji": "RFE",
+    "model": "MODEL_22_RFE_SVM",
+    "symbol": "22_RFE_SVM",
+    "klasyfikator": "SVM",
+    "ACC": 0.44,
+    "N": 22,
+    "hiperparametry": "{'clf__estimator__C': 10.0, 'clf__estimator__gamma': 'auto', 'clf__estimator__kernel': 'rbf'}",
+    "hiperparametry_czytelnie": "C = 10.0; gamma = auto; kernel = rbf",
+    "najlepszy_ogolnie_lab5": false,
+    "najlepszy_ogolnie": false,
+    "ACC_proc": 44.0
+   }
+  ],
+  "max_acc": 0.45,
+  "remis_acc": [
+   "MODEL_17_SBS_MLP"
+  ],
+  "do_ewaluacji": [
+   "MODEL_17_SBS_MLP"
+  ],
+  "zgodne_z_lab5": true,
+  "wartosci_skryptu": {
+   "modele": [
+    "MODEL_8_FISHER_MLP",
+    "MODEL_8_SFS_MLP",
+    "MODEL_12_RELIEF_RF",
+    "MODEL_12_RELIEF_SVM",
+    "MODEL_14_ANOVA_SVM",
+    "MODEL_17_SBS_MLP",
+    "MODEL_22_RFE_SVM"
+   ],
+   "symbole": [
+    "8_FISHER_MLP",
+    "8_SFS_MLP",
+    "12_RELIEF_RF",
+    "12_RELIEF_SVM",
+    "14_ANOVA_SVM",
+    "17_SBS_MLP",
+    "22_RFE_SVM"
+   ],
+   "acc": [
+    44,
+    44,
+    44,
+    44,
+    44,
+    45,
+    44
+   ],
+   "etykiety": [
+    "44",
+    "44",
+    "44",
+    "44",
+    "44",
+    "45",
+    "44"
+   ],
+   "pozycje": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "zakres_y": [
+    42,
+    47
+   ]
+  },
+  "blad_std_walidacji": 0.012098061776918289,
+  "skrypt": "OK"
+ },
+ "ewaluacja": {
+  "modele": [
+   "MODEL_17_SBS_MLP"
+  ],
+  "agregacja": {
+   "agregacja": "macro",
+   "roznica_pp": 9.366391184573002,
+   "iloraz_max_min": 1.6126126126126126,
+   "prog_pp": 10.0,
+   "powod": "różnica udziałów 9,4 p.p. < 10 p.p.",
+   "udzial_max_proc": 24.655647382920108,
+   "udzial_min_proc": 15.289256198347106
+  },
+  "tabela": [
+   {
+    "model": "MODEL_17_SBS_MLP",
+    "symbol": "17_SBS_MLP",
+    "dokladnosc": 0.43112947658402206,
+    "precyzja": 0.42589697404596893,
+    "czulosc": 0.4248734828511365,
+    "f1": 0.42444512933986617,
+    "agregacja": "macro",
+    "miejsce": 1
+   }
+  ],
+  "model_docelowy": [
+   "MODEL_17_SBS_MLP"
+  ],
+  "kontrola": "ZGODNE",
+  "wyniki": [
+   {
+    "model": "MODEL_17_SBS_MLP",
+    "symbol": "17_SBS_MLP",
+    "metoda": "SBS",
+    "klasyfikator": "MLP",
+    "N": 17,
+    "plik_testowy": "dane/DATA_SBS_TEST.csv",
+    "cechy": [
+     "Variance",
+     "Horzl_GLevNonU",
+     "Teta1",
+     "Mean",
+     "Teta4",
+     "GrSkewness",
+     "S(0,1)Correlat",
+     "Teta2",
+     "S(1,0)InvDfMom",
+     "Kurtosis",
+     "Horzl_RLNonUni",
+     "S(1,0)SumEntrp",
+     "GrKurtosis",
+     "S(1,0)AngScMom",
+     "Skewness",
+     "S(1,0)Contrast",
+     "S(0,1)Contrast"
+    ],
+    "cechy_zgodne_z_modelem": true,
+    "n_features_in": 17,
+    "n": 726,
+    "accuracy": 0.43112947658402206,
+    "accuracy_ci95": [
+     0.3955605589623731,
+     0.46742340906575797
+    ],
+    "blad_std": 0.01837986273073234,
+    "balanced_accuracy": 0.4248734828511365,
+    "kappa": 0.2842065559133804,
+    "macro": {
+     "precision": 0.42589697404596893,
+     "recall": 0.4248734828511365,
+     "f1-score": 0.42444512933986617,
+     "support": 726.0
+    },
+    "weighted": {
+     "precision": 0.4320767010557288,
+     "recall": 0.43112947658402206,
+     "f1-score": 0.43069397874023063,
+     "support": 726.0
+    },
+    "klasy": {
+     "0": {
+      "precision": 0.5290697674418605,
+      "recall": 0.5083798882681564,
+      "f1": 0.5185185185185185,
+      "support": 179,
+      "specificity": 0.8519195612431444
+     },
+     "1": {
+      "precision": 0.4066666666666667,
+      "recall": 0.4066666666666667,
+      "f1": 0.4066666666666667,
+      "support": 150,
+      "specificity": 0.8454861111111112
+     },
+     "2": {
+      "precision": 0.4011299435028249,
+      "recall": 0.4551282051282051,
+      "f1": 0.4264264264264264,
+      "support": 156,
+      "specificity": 0.8140350877192982
+     },
+     "3": {
+      "precision": 0.4017094017094017,
+      "recall": 0.42342342342342343,
+      "f1": 0.41228070175438597,
+      "support": 111,
+      "specificity": 0.8861788617886179
+     },
+     "4": {
+      "precision": 0.39090909090909093,
+      "recall": 0.33076923076923076,
+      "f1": 0.35833333333333334,
+      "support": 130,
+      "specificity": 0.8875838926174496
+     }
+    },
+    "macierz": [
+     [
+      91,
+      19,
+      51,
+      12,
+      6
+     ],
+     [
+      28,
+      61,
+      24,
+      16,
+      21
+     ],
+     [
+      35,
+      27,
+      71,
+      9,
+      14
+     ],
+     [
+      8,
+      21,
+      9,
+      47,
+      26
+     ],
+     [
+      10,
+      22,
+      22,
+      33,
+      43
+     ]
+    ],
+    "y_true_licznosci": {
+     "0": 179,
+     "1": 150,
+     "2": 156,
+     "3": 111,
+     "4": 130
+    },
+    "y_pred_licznosci": {
+     "0": 172,
+     "1": 150,
+     "2": 177,
+     "3": 117,
+     "4": 110
+    },
+    "raport_2": "              precision    recall  f1-score   support\n\n           0       0.53      0.51      0.52       179\n           1       0.41      0.41      0.41       150\n           2       0.40      0.46      0.43       156\n           3       0.40      0.42      0.41       111\n           4       0.39      0.33      0.36       130\n\n    accuracy                           0.43       726\n   macro avg       0.43      0.42      0.42       726\nweighted avg       0.43      0.43      0.43       726\n",
+    "raport_4": "              precision    recall  f1-score   support\n\n           0     0.5291    0.5084    0.5185       179\n           1     0.4067    0.4067    0.4067       150\n           2     0.4011    0.4551    0.4264       156\n           3     0.4017    0.4234    0.4123       111\n           4     0.3909    0.3308    0.3583       130\n\n    accuracy                         0.4311       726\n   macro avg     0.4259    0.4249    0.4244       726\nweighted avg     0.4321    0.4311    0.4307       726\n",
+    "porownanie": {
+     "stan": "ZGODNE",
+     "miejsca": 2,
+     "roznice": [],
+     "macierz_zgodna": null,
+     "porownano": [
+      "accuracy",
+      "macro avg",
+      "weighted avg",
+      "5 wierszy klas"
+     ]
+    }
+   }
+  ],
+  "licznosci_test": {
+   "0": 179,
+   "1": 150,
+   "2": 156,
+   "3": 111,
+   "4": 130
+  },
+  "roznica_walidacja_test": 0.018870523415977947,
+  "najwieksze_pomylki": [
+   {
+    "liczba": 51,
+    "rzeczywista": 0,
+    "przewidywana": 2
+   },
+   {
+    "liczba": 35,
+    "rzeczywista": 2,
+    "przewidywana": 0
+   },
+   {
+    "liczba": 33,
+    "rzeczywista": 4,
+    "przewidywana": 3
+   },
+   {
+    "liczba": 28,
+    "rzeczywista": 1,
+    "przewidywana": 0
+   },
+   {
+    "liczba": 27,
+    "rzeczywista": 2,
+    "przewidywana": 1
+   }
+  ],
+  "wydruk": "wyniki/WYNIKI EWALUACJI/Evaluation_results.txt",
+  "rysunki_skryptu": [
+   "wyniki/WYNIKI EWALUACJI/MODEL_17_SBS_MLP.png"
+  ]
+ },
+ "model_docelowy": {
+  "model": "MODEL_17_SBS_MLP",
+  "plik": "wyniki/WYNIKI WALIDACJI/MODEL_17_SBS_MLP.sav",
+  "sha256": "d86ce75749cc4eb571c0f9dfcfc1da366a4678208f793be0a98a363fdf073a37",
+  "symbol": "17_SBS_MLP",
+  "metoda_selekcji": "SBS",
+  "klasyfikator": "MLP",
+  "liczba_cech": 17,
+  "cechy": [
+   "Variance",
+   "Horzl_GLevNonU",
+   "Teta1",
+   "Mean",
+   "Teta4",
+   "GrSkewness",
+   "S(0,1)Correlat",
+   "Teta2",
+   "S(1,0)InvDfMom",
+   "Kurtosis",
+   "Horzl_RLNonUni",
+   "S(1,0)SumEntrp",
+   "GrKurtosis",
+   "S(1,0)AngScMom",
+   "Skewness",
+   "S(1,0)Contrast",
+   "S(0,1)Contrast"
+  ],
+  "hiperparametry": "activation = relu; alpha = 1.0; hidden_layer_sizes = (10,); max_iter = 1000; solver = lbfgs",
+  "klasy": {
+   "0": "Znamię barwnikowe",
+   "1": "Brodawka łojotokowa",
+   "2": "Czerniak złośliwy",
+   "3": "Rak kolczystokomórkowy",
+   "4": "Rak podstawnokomórkowy"
+  },
+  "symbole_klas": [
+   "N",
+   "SK",
+   "MM",
+   "SCC",
+   "BCC"
+  ],
+  "dokladnosc_walidacji": 0.45,
+  "dokladnosc_testowa": 0.43112947658402206,
+  "metryki_testowe": {
+   "macro": {
+    "precision": 0.42589697404596893,
+    "recall": 0.4248734828511365,
+    "f1-score": 0.42444512933986617,
+    "support": 726.0
+   },
+   "accuracy": 0.43112947658402206,
+   "agregacja": "macro"
+  },
+  "wersje": {
+   "python": "3.13.14",
+   "scikit_learn": "1.9.1",
+   "pandas": "2.3.3",
+   "numpy": "2.5.5"
+  },
+  "uzycie": "model = pickle.load(open(plik, 'rb')); X = 17 kolumn z listy „cechy” (ta kolejność; dane przetworzone jak w lab 4); model.predict(X) → klasa 0…4"
+ },
+ "lab5": {
+  "serii": 36,
+  "trenowan": 240660,
+  "czas_kolejki_h": 8.6,
+  "k_min": 2,
+  "k_max": 22,
+  "cv": 10,
+  "wersja_sklearn_prowadzacego": "taka jak w .venv (brak ostrzeżenia)"
+ },
+ "rysunki": [
+  "schemat.png",
+  "walidacja_slupki.png",
+  "klasy_test.png",
+  "macierz_pomylek.png",
+  "metryki_klas.png",
+  "walidacja_vs_test.png"
+ ]
+}
