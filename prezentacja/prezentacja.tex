@@ -112,12 +112,14 @@
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
   \window{44}{36}{960}{936}{NPZ — Naukowy projekt zespołowy}
-  \IfFileExists{zdjecia/logo_pl.png}%
-    {\node[inner sep=0] at (150,180) {\includegraphics[width=124\px, height=112\px, keepaspectratio]{zdjecia/logo_pl.png}};}%
-    {\zaslepka{96}{126}{108}{108}{LOGO\\PL}}
-  \node[txt, font=\sffamily\bfseries\fpx{32}{38}] at (236,138) {Politechnika Lubelska};
-  \node[txt, font=\sffamily\fpx{26}{32}] at (236,184) {Wydział Elektrotechniki i Informatyki};
-  \node[head, font=\vtfamily\fpx{110}{100}, text width=880\px] (T) at (84,318) {Klasyfikacja zmian skórnych};
+  % logo w okienku: znak bez białego tła (narzedzia/logo_bez_tla.py), wysokość 80 px ≈ blok dwóch linii obok
+  \child{84}{116}{198}{170}{LOGO WEII}
+  \IfFileExists{zdjecia/logo_weii.png}%
+    {\node[inner sep=0] at (183,224) {\includegraphics[width=150\px]{zdjecia/logo_weii.png}};}%
+    {\zaslepka{108}{184}{150}{80}{LOGO}}
+  \node[txt, font=\sffamily\bfseries\fpx{32}{38}] at (312,188) {Politechnika Lubelska};
+  \node[txt, font=\sffamily\fpx{26}{32}] at (312,234) {Wydział Elektrotechniki i Informatyki};
+  \node[head, font=\vtfamily\fpx{110}{100}, text width=880\px] (T) at (84,342) {Klasyfikacja zmian skórnych};
   \node[head, font=\vtfamily\fpx{76}{76}] (S) at ($(T.south west)+(0,14)$) {na podstawie tekstury};
   \node[head, font=\vtfamily\fpx{54}{58}, text width=880\px] (P) at ($(S.south west)+(0,40)$) {> Przebieg projektu —\\laboratorium po laboratorium};
   \fill[navy] ($(P.south west)+(616,-52)$) rectangle ++(27,46);
