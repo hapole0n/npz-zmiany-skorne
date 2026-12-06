@@ -93,11 +93,11 @@
 
 % ---------- adresy kodów QR ----------
 \newcommand\urlRepo{https://github.com/hapole0n/npz-zmiany-skorne}
-\newcommand\urlRepoKrotki{github.com/hapole0n/npz-zmiany-skorne}
 \newcommand\urlOleh{https://www.linkedin.com/in/oleh-kropyva}
 \def\urlIllia{https://www.linkedin.com/in/illia-lipsha-983b17244}% odczytany z materialy\zrodla\qrcode_illia.png (kopia Downloads\qrcode.png), bez końcowego /
-% kod QR bez marginesu (margines daje białe pole wokół): \qr{bok w px}{adres}
-\newcommand\qr[2]{{\color{ink}\qrcode[height=#1\px, level=M, tight, nolink]{#2}}}
+% kod QR jako obraz z narzedzia/kody_qr.py (pełna czerń, bez szczelin między modułami; bez marginesu – margines
+% daje białe pole wokół): \qr{bok w px}{repo|oleh|illia}
+\newcommand\qr[2]{\includegraphics[height=#1\px]{rysunki/qr_#2.png}}
 % liczba z kropką → z przecinkiem (0.453 → 0,453)
 \newcommand\pl[1]{\StrSubstitute{#1}{.}{,}}
 \usepackage{xstring}
@@ -123,7 +123,7 @@
   \node[head, font=\vtfamily\fpx{76}{76}] (S) at ($(T.south west)+(0,14)$) {na podstawie tekstury};
   \node[head, font=\vtfamily\fpx{54}{58}, text width=880\px] (P) at ($(S.south west)+(0,40)$) {> Przebieg projektu —\\laboratorium po laboratorium};
   \fill[navy] ($(P.south west)+(616,-52)$) rectangle ++(27,46);
-  \node[txt, font=\sffamily\bfseries\fpx{32}{38}] at (84,800) {Oleh Kropyva · Illia Lipsha};
+  \node[txt, font=\sffamily\bfseries\fpx{32}{38}] at (84,800) {Oleh Kropyva, Illia Lipsha};
   \node[txt, font=\sffamily\fpx{26}{32}] at (84,850) {dr hab. inż. Zbigniew Omiotek, prof. uczelni};
   \node[small, font=\sffamily\fpx{24}{30}] at (84,896) {Naukowy projekt zespołowy · IZIwE IP 2.3 · Lublin, 07.12.2026};
   % prawe okno: 5 klas
@@ -507,25 +507,28 @@
   \node[head, font=\vtfamily\fpx{140}{124}] (D) at (84,128) {Dziękujemy\\za uwagę!};
   \node[head, font=\vtfamily\fpx{96}{96}] (Q) at (84,412) {Pytania?};
   \fill[navy] ($(Q.north east)+(14,18)$) rectangle ++(34,62);
-  \sunken{84}{540}{668}{410}
-  \node[anchor=north west, inner sep=0] at (124,580) {\qr{250}{\urlRepo}};
-  \node[tag, font=\sffamily\bfseries\fpx{24}{32}] at (414,592) {KOD QR:\\REPOZYTORIUM\\PROJEKTU\\NA GITHUBIE};
-  \node[anchor=north west, inner sep=0, text=muted, font=\sffamily\fpx{24}{28}] at (124,874) {\urlRepoKrotki};
+  % okienko REPOZYTORIUM: kod QR (biały margines ≥ 4 moduły) i adres obok, wyśrodkowany na kodzie
+  \child{84}{530}{668}{420}{REPOZYTORIUM}
+  \sunken{90}{582}{656}{362}
+  \node[anchor=north west, inner sep=0] at (130,623) {\qr{280}{repo}};
+  \node[tag, font=\sffamily\bfseries\fpx{24}{32}] at (450,699) {KOD QR:};
+  \node[anchor=north west, inner sep=0, align=left, text=ink, font=\sffamily\bfseries\fpx{24}{32}] at (450,739)
+    {github.com/\\hapole0n/\\npz-zmiany-skorne};
   % zdjęcie 672 × 665 (proporcja zespol.jpg 1096 × 1084), KONTAKT węższy – bez pustego pasa pod podpisem
   \child{792}{112}{684}{723}{ZESPOL.JPG}
   \obrazalbo{798}{164}{672}{665}{zdjecia/zespol.jpg}{ZDJĘCIE: Oleh i Illia\\z photo\_2025-03-05\_21-17-39.jpg\\przycięte do obu twarzy}
-  \node[inner sep=0, text=ink, font=\sffamily\bfseries\fpx{30}{34}] at (1134,880) {Illia Lipsha · Oleh Kropyva};% kolejność jak na zdjęciu (Illia z lewej)
+  \node[inner sep=0, text=ink, font=\sffamily\bfseries\fpx{30}{34}] at (1134,880) {Illia Lipsha, Oleh Kropyva};% kolejność jak na zdjęciu (Illia z lewej)
   \child{1516}{112}{320}{838}{KONTAKT}
   \sunken{1522}{164}{308}{780}
   \node[anchor=north west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{26}{30}] at (1554,190) {Oleh Kropyva};
   \node[tag] at (1554,226) {LINKEDIN};
-  \node[anchor=north west, inner sep=0] at (1554,272) {\qr{230}{\urlOleh}};
+  \node[anchor=north west, inner sep=0] at (1554,272) {\qr{230}{oleh}};
   \node[anchor=north west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{26}{30}] at (1554,560) {Illia Lipsha};
   \node[tag] at (1554,596) {LINKEDIN};
   \ifx\urlIllia\empty
     \zaslepka{1554}{642}{230}{230}{QR Illi\\z qrcode.png}
   \else
-    \node[anchor=north west, inner sep=0] at (1554,642) {\qr{230}{\urlIllia}};
+    \node[anchor=north west, inner sep=0] at (1554,642) {\qr{230}{illia}};
   \fi
   \taskbar{14}
 \end{tikzpicture}
