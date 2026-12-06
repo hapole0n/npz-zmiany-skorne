@@ -78,8 +78,8 @@
 \def\WyborNaglowek{\Wybrany{} wygrywa: \AccWal{} wobec 0,44}                     % slajd 09
 \def\WyborPunktJeden{Najlepsze modele metod: 0,44–\AccWal}
 \def\WyborDlaczego{Wybieramy najwyższą dokładność walidacji, a~przy remisie — model z~mniejszą liczbą cech.}
-\def\EwaluacjaSrednie{Makro: precyzja \MakroP{} · czułość~\MakroR{} · F1~\MakroF}  % slajd 10
-\def\EwaluacjaDrobny{Udziały klas \UdzialyMin–\UdzialyMax\% (różnica < 10 pp) → średnia makro · wybór: dokładność → czułość → F1}
+\def\EwaluacjaSrednie{Makro: precyzja \MakroP{}; czułość~\MakroR{}; F1~\MakroF}  % slajd 10
+\def\EwaluacjaDrobny{Udziały klas \UdzialyMin–\UdzialyMax\% (różnica < 10 pp) → średnia makro; wybór: dokładność → czułość → F1}
 \def\MacierzNaglowek{Znamię i~czerniak mylone najczęściej}                      % slajd 11
 \def\MacierzPunktJeden{51 ze 179 znamion → czerniak}                             % ramka 1
 \def\MacierzPunktDwa{35 ze 156 czerniaków → znamię}                              % ramka 2
@@ -88,7 +88,7 @@
 \def\MacierzOknoTekst{Prowadzący na lab 1: znamię we wczesnym stadium jest bardzo podobne do czerniaka. Macierz to potwierdza.}
 \def\PredNaglowek{Predykcja: \PredAcc{} — blisko testu (\AccTest)}               % slajd 12
 \def\PredPunktTrzy{Brodawka: czułość \PredSKczul{} (test:~\PredSKtest)}
-\def\PredPasek{Czerniak ISIC\_0024702 → MM · fot.: MILK study team, CC-BY-NC}
+\def\PredPasek{Czerniak ISIC\_0024702 → MM; fot.: MILK study team, CC-BY-NC}
 \def\WnioskiLista{{\AccTest{} — ponad dwa razy więcej niż losowo}, {Najtrudniej: czerniak–znamię, SCC–BCC}, {Hipoteza: brak cech koloru i~kształtu}}  % slajd 13
 
 % ---------- adresy kodów QR ----------
@@ -125,7 +125,7 @@
   \fill[navy] ($(P.south west)+(616,-52)$) rectangle ++(27,46);
   \node[txt, font=\sffamily\bfseries\fpx{32}{38}] at (84,800) {Oleh Kropyva, Illia Lipsha};
   \node[txt, font=\sffamily\fpx{26}{32}] at (84,850) {dr hab. inż. Zbigniew Omiotek, prof. uczelni};
-  \node[small, font=\sffamily\fpx{24}{30}] at (84,896) {Naukowy projekt zespołowy · IZIwE IP 2.3 · Lublin, 07.12.2026};
+  \node[small, font=\sffamily\fpx{24}{30}] at (84,896) {Naukowy projekt zespołowy, IZIwE IP 2.3, Lublin, 07.12.2026};
   % prawe okno: 5 klas
   \window{1076}{36}{800}{936}{ISIC\_5\_KLAS.PNG}
   \sunken{1086}{102}{780}{860}
@@ -134,7 +134,7 @@
     \pgfmathtruncatemacro\yy{130+\k*164}
     \node[anchor=north west, inner sep=0] at (1108,\yy) {\includegraphics[width=144\px,height=144\px]{rysunki/klasa\k.png}};
     \draw[ink, line width=2\px] (1108,\yy) rectangle ++(144,144);
-    \node[txt, font=\sffamily\bfseries\fpx{28}{32}] at (1276,\yy+30) {\k\ · \nazwa};
+    \node[txt, font=\sffamily\bfseries\fpx{28}{32}] at (1276,\yy+30) {\k\ — \nazwa};
     \if\typ L
       \node[tag] at (1276,\yy+84) {[ ŁAGODNA ]};
     \else
@@ -164,14 +164,14 @@
 \begin{tikzpicture}[w95]
   \window{44}{36}{1832}{936}{Plan projektu}
   \node[head] at (95,122) {8 etapów, 7 laboratoriów};
-  \etap{95}{236}{1}{Akwizycja obrazów}{lab 1 · 19.10}{0}
-  \etap{545}{236}{2}{Przetwarzanie obrazów}{lab 2 · 26.10}{0}
-  \etap{995}{236}{3}{Ekstrakcja cech}{lab 3 · 08.11}{0}
-  \etap{1445}{236}{4}{Przygotowanie danych}{lab 4 · 12.11}{0}
-  \etap{1445}{456}{5}{Selekcja cech}{lab 4 · 12.11}{0}
-  \etap{995}{456}{6}{Trenowanie i~walidacja}{lab 5 · 18.11}{0}
-  \etap{545}{456}{7}{Wybór i~ewaluacja}{lab 6 · 28.11}{0}
-  \etap{95}{456}{8}{Predykcja nowych obrazów}{lab 7 · 05.12}{0}
+  \etap{95}{236}{1}{Akwizycja obrazów}{lab 1, 19.10}{0}
+  \etap{545}{236}{2}{Przetwarzanie obrazów}{lab 2, 26.10}{0}
+  \etap{995}{236}{3}{Ekstrakcja cech}{lab 3, 08.11}{0}
+  \etap{1445}{236}{4}{Przygotowanie danych}{lab 4, 12.11}{0}
+  \etap{1445}{456}{5}{Selekcja cech}{lab 4, 12.11}{0}
+  \etap{995}{456}{6}{Trenowanie i~walidacja}{lab 5, 18.11}{0}
+  \etap{545}{456}{7}{Wybór i~ewaluacja}{lab 6, 28.11}{0}
+  \etap{95}{456}{8}{Predykcja nowych obrazów}{lab 7, 05.12}{0}
   \draw[strz] (483,311) -- (537,311);
   \draw[strz] (933,311) -- (987,311);
   \draw[strz] (1383,311) -- (1437,311);
@@ -183,7 +183,7 @@
   \ifnum\Rozszerzone=1
     \wbutton{95}{638}{1730}{92}
     \badge{117}{662}{R}
-    \node[anchor=west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{28}{34}] at (185,684) {Grudzień: zbiór rozszerzony do \NaKlase{} na klasę (SCC \NaKlaseSCC; cel: 500–600) · etapy 2–7 powtórzone};
+    \node[anchor=west, inner sep=0, text=ink, font=\sffamily\bfseries\fpx{28}{34}] at (185,684) {Grudzień: zbiór rozszerzony do \NaKlase{} na klasę (SCC \NaKlaseSCC; cel: 500–600), etapy 2–7 powtórzone};
   \fi
   \wdash{95}{768}{1730}{100}
   \node[anchor=west, inner sep=0, text=navy, font=\vtfamily\fpx{50}{50}] at (125,818) {Cel: rozpoznać 5 typów zmian — przede wszystkim odróżnić czerniaka od znamienia.};
@@ -196,12 +196,12 @@
 % 03 · Lab 1
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 1 · Zbiór obrazów ISIC}{\ifnum\Rozszerzone=1 5 klas: po~\NaKlase, SCC~\NaKlaseSCC\else 5 klas po \NaKlase{} obrazów\fi}
+  \leftpanel{Lab 1 — Zbiór obrazów ISIC}{\ifnum\Rozszerzone=1 5 klas: po~\NaKlase, SCC~\NaKlaseSCC\else 5 klas po \NaKlase{} obrazów\fi}
     {Dermoskopia z~archiwum ISIC}
     {2 klasy łagodne, 3 złośliwe}
     {Odrzucone: ramka, włosy, markery, linijka}
     {Czarna ramka to ślad sprzętu szpitala, nie cecha zmiany — model mógłby nauczyć się ramki.}
-    {\ifnum\Rozszerzone=1 Na lab 1: \NaKlaseLabJeden{} na klasę · w~grudniu: \NaKlase, SCC~\NaKlaseSCC\else Każdy wybrany obraz przeszedł kontrolę wizualną · \InSitu{} czerniaków to zmiany in situ\fi}
+    {\ifnum\Rozszerzone=1 Na lab 1: \NaKlaseLabJeden{} na klasę; w~grudniu: \NaKlase, SCC~\NaKlaseSCC\else Każdy wybrany obraz przeszedł kontrolę wizualną; \InSitu{} czerniaków to zmiany in situ\fi}
   \window{876}{36}{1000}{936}{ARTEFAKTY.PNG}
   \sunken{886}{102}{980}{860}
   \foreach \i/\opis/\kol [count=\n from 0] in {1/✓ pełna klatka/navy, 2/× czarna ramka/alert, 3/× zdjęcie kliniczne/alert,
@@ -219,7 +219,7 @@
 % 04 · Lab 2
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 2 · Kadrowanie}{\Kadry{} kadrów: 256 odcieni szarości}
+  \leftpanel{Lab 2 — Kadrowanie}{\Kadry{} kadrów: 256 odcieni szarości}
     {Kwadratowy kadr: zmiana + mały margines}
     {Duża zmiana → kwadrat w~jej wnętrzu}
     {Kolor → 8 bitów na piksel}
@@ -227,11 +227,11 @@
     {\ObrazyRazem{} → \Kadry{} kadrów: \KadryOdrzucone}
   \window{876}{36}{1000}{936}{TRYBY\_KADRU.PNG}
   \sunken{886}{102}{980}{860}
-  \node[tag, font=\sffamily\bfseries\fpx{26}{30}] at (976,134) {TRYB Z · zmiana + 10\% marginesu};
+  \node[tag, font=\sffamily\bfseries\fpx{26}{30}] at (976,134) {TRYB Z: zmiana + 10\% marginesu};
   \node[anchor=north west, inner sep=0] at (976,182) {\includegraphics[width=320\px,height=320\px]{rysunki/tryb_Z_kolor.png}};
   \draw[strz] (1322,342) -- (1446,342);
   \node[anchor=north west, inner sep=0] at (1456,182) {\includegraphics[width=320\px,height=320\px]{rysunki/tryb_Z_szary.png}};
-  \node[tag, font=\sffamily\bfseries\fpx{26}{30}] at (976,550) {TRYB T · kwadrat we wnętrzu zmiany};
+  \node[tag, font=\sffamily\bfseries\fpx{26}{30}] at (976,550) {TRYB T: kwadrat we wnętrzu zmiany};
   \node[anchor=north west, inner sep=0] at (976,598) {\includegraphics[width=320\px,height=320\px]{rysunki/tryb_T_kolor.png}};
   \draw[strz] (1322,758) -- (1446,758);
   \node[anchor=north west, inner sep=0] at (1456,598) {\includegraphics[width=320\px,height=320\px]{rysunki/tryb_T_szary.png}};
@@ -243,12 +243,12 @@
 % 05 · Lab 3 — zrzut MaZdy w oknie jak na macOS, bez ramki Windows
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 3 · Cechy tekstury (MaZda)}{Obraz zamieniony na 283 cechy}
+  \leftpanel{Lab 3 — Cechy tekstury (MaZda)}{Obraz zamieniony na 283 cechy}
     {PNG → BMP, numeracja 1…n w~klasach}
     {MaZda: partie po 250 obrazów}
     {data\_full.csv: \Kadry{} wierszy × 307~kolumn}
     {Klasyfikator nie widzi obrazu — widzi tylko liczby opisujące teksturę.}
-    {Raport jednego obrazu: 306 wartości (283 cechy + 23 pola \_Area) · scalanie: skrypt ekstrakcjaDanych}
+    {Raport jednego obrazu: 306 wartości (283 cechy + 23 pola \_Area); scalanie: skrypt ekstrakcjaDanych}
   % 695 × 555 px zrzutu → 900 × 719 na slajdzie; okno wyśrodkowane w prawej części
   \macwindow{926}{120}{900}{719}{rysunki/mazda_raport_mac.png}
   \taskbar{5}
@@ -259,7 +259,7 @@
 % 06 · Lab 4 — podział i standaryzacja
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 4 · Przygotowanie danych}{Najpierw podział, potem standaryzacja}
+  \leftpanel{Lab 4 — Przygotowanie danych}{Najpierw podział, potem standaryzacja}
     {Podział 70/30, random\_state~=~100}
     {Średnia i wariancja tylko z~treningu}
     {\CechyPoCzyszczeniu{} → \CechyKoncowe~\formacech{\CechyKoncowe} (bez~skorelowanych)}
@@ -269,23 +269,23 @@
   \sunken{886}{102}{980}{860}
   \wbutton{1126}{150}{500}{110}
   \node[inner sep=0, text=ink, font=\sffamily\bfseries\fpx{30}{34}] at (1376,186) {data\_full.csv};
-  \node[inner sep=0, text=ink, font=\sffamily\fpx{26}{30}] at (1376,228) {\Kadry{} obrazów · \CechyPoCzyszczeniu{} cech};
+  \node[inner sep=0, text=ink, font=\sffamily\fpx{26}{30}] at (1376,228) {\Kadry{} obrazów, \CechyPoCzyszczeniu{} cech};
   \draw[navy, line width=6\px] (1376,268) -- (1376,330);
   \node[anchor=east, inner sep=0, align=right, text=navy, font=\sffamily\bfseries\fpx{24}{28}] at (1356,298) {podział 70/30\\random\_state = 100};
   \draw[navy, line width=6\px] (1127,330) -- (1625,330);
   \draw[strz] (1130,327) -- (1130,384);
   \draw[strz] (1622,327) -- (1622,384);
   \wbutton{930}{394}{400}{170}
-  \node[anchor=north west, inner sep=0, text=navy, font=\sffamily\bfseries\fpx{30}{34}] at (956,414) {TRENING · \Trening};
+  \node[anchor=north west, inner sep=0, text=navy, font=\sffamily\bfseries\fpx{30}{34}] at (956,414) {TRENING: \Trening};
   \node[anchor=north west, inner sep=0, text=ink, align=left, font=\sffamily\fpx{26}{34}] at (956,466) {fit: średnia,\\wariancja};
   \wbutton{1422}{394}{400}{170}
-  \node[anchor=north west, inner sep=0, text=navy, font=\sffamily\bfseries\fpx{30}{34}] at (1448,414) {TEST · \Test};
+  \node[anchor=north west, inner sep=0, text=navy, font=\sffamily\bfseries\fpx{30}{34}] at (1448,414) {TEST: \Test};
   \node[anchor=north west, inner sep=0, text=ink, align=left, font=\sffamily\fpx{26}{34}] at (1448,466) {transform:\\te same parametry};
   \draw[strz] (1338,520) -- (1414,520);
   \draw[strz] (1130,572) -- (1130,640);
   \wbutton{930}{650}{892}{110}
   \node[anchor=west, inner sep=0, text=ink, font=\sffamily\fpx{26}{30}] at (956,705) {zapis średnich i wariancji → skalowanie nowych obrazów};
-  \node[small, text width=892\px] at (930,800) {Potem usunięte cechy: stałe \Stale{} · prawie stałe \PrawieStale{} · duplikaty \Duplikaty{} · skorelowane |r|~>~0,9: \Skorelowane{} → zostają \CechyKoncowe};
+  \node[small, text width=892\px] at (930,800) {Potem usunięte cechy: stałe \Stale{}; prawie stałe \PrawieStale{}; duplikaty \Duplikaty{}; skorelowane |r|~>~0,9: \Skorelowane{} → zostają \CechyKoncowe};
   \taskbar{6}
 \end{tikzpicture}
 \end{frame}
@@ -294,12 +294,12 @@
 % 07 · Lab 4 — selekcja cech
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 4 · Selekcja cech}{Sześć metod, sześć różnych rankingów}
+  \leftpanel{Lab 4 — Selekcja cech}{Sześć metod, sześć różnych rankingów}
     {Filtry: Fisher, ANOVA, ReliefF~—~\CzasFiltry}
     {Wrappery: SFS, SBS, RFE~—~\CzasWrappery}
     {Wspólne tylko \WspolneZakres{} z~top-10~cech}
     {Żadna metoda nie jest zawsze najlepsza — dlatego sprawdzamy wszystkie sześć.}
-    {Selekcja, nie ekstrakcja: cechy zachowują znaczenie · metody wbudowane poza zakresem}
+    {Selekcja, nie ekstrakcja: cechy zachowują znaczenie; metody wbudowane poza zakresem}
   \window{876}{36}{1000}{936}{WSPOLNE\_TOP10.PNG}
   \sunken{886}{102}{980}{860}
   \node[tag] at (1135,132) {FILTRY};
@@ -335,13 +335,13 @@
 % 08 · Lab 5
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 5 · Trenowanie modeli}{Szukanie „górki”: 36~serii modeli}
+  \leftpanel{Lab 5 — Trenowanie modeli}{Szukanie „górki”: 36~serii modeli}
     {6 klasyfikatorów × 6 rankingów}
     {N = 2…\CechyKoncowe, 10-krotna walidacja}
-    {\Trenowania{} trenowań · \CzasUczenia}
+    {\Trenowania{} trenowań, \CzasUczenia}
     {Więcej cech nie znaczy lepiej — szukamy liczby cech z~najwyższą dokładnością.}
-    {LDA · SVM · KNN · DT · MLP · RF · GridSearchCV · modele zapisane (.sav)}
-  \figwindowS{KRZYWE\_\MetodaWybrana.PNG}{rysunki/krzywe_\MetodaWybrana.png}{width=950\px}{Gwiazdka: MODEL\_\Wybrany{} · N = \WybranyN{} · ACC = \AccWal}
+    {LDA, SVM, KNN, DT, MLP, RF; GridSearchCV; modele zapisane (.sav)}
+  \figwindowS{KRZYWE\_\MetodaWybrana.PNG}{rysunki/krzywe_\MetodaWybrana.png}{width=950\px}{Gwiazdka: MODEL\_\Wybrany{}, N = \WybranyN{}, ACC = \AccWal}
   \taskbar{8}
 \end{tikzpicture}
 \end{frame}
@@ -350,16 +350,16 @@
 % 09 · Lab 6 — walidacja i wybór (słupki: ponowne przeliczenie 10-krotnej CV, 3 miejsca po przecinku)
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 6 · Walidacja i wybór}{\WyborNaglowek}
+  \leftpanel{Lab 6 — Walidacja i wybór}{\WyborNaglowek}
     {\WyborPunktJeden}
     {Wybrany \Wybrany: \WybranyN~\formacech{\WybranyN}}
     {\WybranyOpis}
     {\WyborDlaczego}
-    {Skrypt prowadzącego zaokrągla ACC do 0,01 · słupki: ponowne przeliczenie, 3 miejsca}
+    {Skrypt prowadzącego zaokrągla ACC do 0,01; słupki: ponowne przeliczenie, 3 miejsca}
   \window{876}{36}{1000}{936}{WALIDACJA\_DOKLADNIE.PNG}
   \sunken{886}{102}{980}{860}
   % oś: \CVosMin–\CVosMax na wysokości 560 px (y = 800 dla \CVosMin), linie co 0,05
-  \node[anchor=west, inner sep=0, text=muted, font=\sffamily\bfseries\fpx{22}{26}] at (930,140) {ACC (10-krotna walidacja) · średnia ± odchylenie std};
+  \node[anchor=west, inner sep=0, text=muted, font=\sffamily\bfseries\fpx{22}{26}] at (930,140) {ACC (10-krotna walidacja): średnia ± odchylenie std};
   \pgfmathsetmacro\osZakres{\CVosMax-\CVosMin}
   \pgfmathtruncatemacro\osTiki{round(\osZakres/0.05)}
   \foreach \k in {0,...,\osTiki}{%
@@ -401,13 +401,13 @@
 % 10 · Lab 6 — ewaluacja
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 6 · Ewaluacja}{Ewaluacja: \AccTest{} na~nowych~danych}
+  \leftpanel{Lab 6 — Ewaluacja}{Ewaluacja: \AccTest{} na~nowych~danych}
     {\Test{} obrazów testowych, użytych tylko raz}
     {Dokładność \AccTest{} (walidacja:~\AccWal)}
     {\EwaluacjaSrednie}
     {Walidacja wybiera model; ewaluacja mówi, czego spodziewać się w~praktyce.}
     {\EwaluacjaDrobny}
-  \figwindowS{WALIDACJA\_VS\_TEST.PNG}{rysunki/walidacja_vs_test.png}{width=950\px}{Walidacja \AccWal{} → test \AccTestProc{} · przedział 95\%: \CIdol–\CIgora\%}
+  \figwindowS{WALIDACJA\_VS\_TEST.PNG}{rysunki/walidacja_vs_test.png}{width=950\px}{Walidacja \AccWal{} → test \AccTestProc{}; przedział 95\%: \CIdol–\CIgora\%}
   \taskbar{10}
 \end{tikzpicture}
 \end{frame}
@@ -416,13 +416,13 @@
 % 11 · Lab 6 — macierz pomyłek
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanelnum{Lab 6 · Macierz pomyłek}{\MacierzNaglowek}
+  \leftpanelnum{Lab 6 — Macierz pomyłek}{\MacierzNaglowek}
     {\MacierzPunktJeden}
     {\MacierzPunktDwa}
     {\MacierzPunktTrzy}
     {\MacierzOknoTytul}
     {\MacierzOknoTekst}
-    {Wiersze: klasa rzeczywista · kolumny: przewidywana · zbiór testowy, n = \Test}
+    {Wiersze: klasa rzeczywista; kolumny: przewidywana; zbiór testowy, n = \Test}
   \window{876}{36}{1000}{936}{MACIERZ\_\Wybrany.PNG}
   \sunken{886}{102}{980}{860}
   \node[inner sep=0, text=muted, font=\sffamily\bfseries\fpx{22}{26}] at (1476,140) {przewidywana →};
@@ -454,7 +454,7 @@
   \pgfmathtruncatemacro\bx{1130+\BladDwaK*140}\pgfmathtruncatemacro\by{234+\BladDwaW*120}
   \amberframe{\bx}{\by}{132}{112}
   \badge{\bx-26}{\by-26}{2}
-  \node[small, text width=900\px] at (926,860) {Przekątna: poprawne rozpoznania · liczby: obrazy ze zbioru testowego};
+  \node[small, text width=900\px] at (926,860) {Przekątna: poprawne rozpoznania; liczby: obrazy ze zbioru testowego};
   \taskbar{11}
 \end{tikzpicture}
 \end{frame}
@@ -463,12 +463,12 @@
 % 12 · Lab 7 — predykcja nowych obrazów (etap 8 = lab 8 prowadzącego „Prognozowanie przynależności do klasy”)
 \begin{frame}[plain]
 \begin{tikzpicture}[w95]
-  \leftpanel{Lab 7 · Predykcja nowych obrazów}{\PredNaglowek}
+  \leftpanel{Lab 7 — Predykcja nowych obrazów}{\PredNaglowek}
     {\PredObrazy{} nowych obrazów — model ich nie widział}
     {Skrypt prowadzącego: obraz + CSV cech + model}
     {\PredPunktTrzy}
     {Model ma rozpoznawać zdjęcia spoza zbioru uczącego — tak jak w~praktyce.}
-    {Nowe obrazy: ISIC, inne zmiany i~pacjenci · po~\PredNaKlase{} na klasę, SCC~\PredSCC{} · kadry i~cechy jak w~lab 2–3}
+    {Nowe obrazy: ISIC, inne zmiany i~pacjenci; po~\PredNaKlase{} na klasę, SCC~\PredSCC{}; kadry i~cechy jak w~lab 2–3}
   \figwindowS{PROGNOZOWANIE.PY}{rysunki/predykcja_przyklad.png}{height=770\px}{\PredPasek}
   \taskbar{12}
 \end{tikzpicture}
