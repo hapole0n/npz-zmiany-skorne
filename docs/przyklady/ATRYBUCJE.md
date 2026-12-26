@@ -32,15 +32,16 @@ Po 5 obrazów na klasę z wariantu A (zbiór z lab 1), zmniejszone do 512 px. Ka
 
 ## Rysunki zrobione z tych obrazów (pictures made from these images)
 
-Rysunki w [`docs/assets/`](../assets) i w notatniku powstały z obrazów z tabeli powyżej. Zmiany: obraz przycięty i pomniejszony,
-liczba kolorów ograniczona, dorysowany obrys zmiany i kwadrat kadru, część obrazu zastąpiona mapą tekstury w zielonych
+Rysunki w [`docs/assets/`](../assets) i w notatniku powstały z obrazów z tabeli powyżej. Zmiany: obraz przycięty i przeskalowany,
+dorysowany obrys zmiany i kwadrat kadru, część obrazu zastąpiona mapą tekstury w zielonych
 odcieniach. Licencje i atrybucje pozostają takie jak w tabeli.
 
-The pictures in [`docs/assets/`](../assets) and in the notebook use the images of the table above. Changes: cropped and reduced,
-fewer colours, outline of the lesion and square of the crop drawn on top, a part replaced by a green map of texture.
+The pictures in [`docs/assets/`](../assets) and in the notebook use the images of the table above. Changes: cropped and
+rescaled, outline of the lesion and square of the crop drawn on top, a part replaced by a green map of texture.
 
 | Rysunek | Obrazy |
 |---|---|
-| `banner.gif` | ISIC_5311130 (CC-BY, Imperial College London), ISIC_0012058 (CC-0), ISIC_0022214 (CC-0), ISIC_8814513 (CC-BY, Imperial College London), ISIC_9652293 (CC-BY, Imperial College London) |
-| `segmentation.gif` | ISIC_0015375 (CC-0), ISIC_9652293 (CC-BY, Imperial College London) |
+| `banner.webp` | ISIC_5311130 (CC-BY, Imperial College London), ISIC_0012058 (CC-0), ISIC_0022214 (CC-0), ISIC_1152880 (CC-BY, Imperial College London), ISIC_9652293 (CC-BY, Imperial College London) |
+| `examples.webp` | wszystkie 25 obrazów z tabeli powyżej, licencja i źródło na pasku stanu (all 25 images, licence and source in the status bar) |
+| `segmentation.webp` | ISIC_0015375 (CC-0), ISIC_9652293 (CC-BY, Imperial College London) |
 | `notebooks/skintex_tour.ipynb` | ISIC_5311130 (CC-BY, Imperial College London) |

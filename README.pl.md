@@ -1,6 +1,6 @@
 [English](README.md) | **Polski**
 
-![Nazwa projektu, skanowana zmiana skórna i pięć słupków z odpowiedzią sieci](docs/assets/banner.gif)
+![Nazwa projektu, skanowana zmiana skórna i pięć słupków z odpowiedzią sieci](docs/assets/banner.webp)
 
 [![CI](https://github.com/hapole0n/npz-zmiany-skorne/actions/workflows/ci.yml/badge.svg)](https://github.com/hapole0n/npz-zmiany-skorne/actions/workflows/ci.yml)
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-000080)](LICENSE)
@@ -13,18 +13,23 @@ Na przedmiocie Naukowy projekt zespołowy na Politechnice Lubelskiej sprawdzali�
 odczytać z samej tekstury obrazu dermoskopowego. Sieć neuronowa z 17 cechami tekstury i 235 wagami rozpoznaje poprawnie
 **313 z 726 obrazów testowych, czyli 43,1%** (95% przedział ufności od 39,6 do 46,7%). Klas jest pięć, więc losowanie daje 20%,
 a wskazywanie zawsze najliczniejszej klasy 24,7%. Klasyfikator, który nie widzi żadnego piksela i zna tylko źródło oraz rozmiary zdjęcia,
-osiąga 35,3%. Na obrazach ze szpitala, którego nie było w uczeniu, dokładność spada do 32,3%.
+osiąga 35,3%. Na obrazach ze źródła (szpitala albo badania), którego nie było w uczeniu, dokładność spada do 32,3%.
 
 **To projekt z zajęć, a nie wyrób medyczny.** Nie oceniaj nim znamion, od tego jest lekarz.
 
 W repozytorium są prace z siedmiu laboratoriów i pakiet `skintex`, który powstał później. Pakiet liczy cechy tekstury bez
 zamkniętego programu używanego na zajęciach i sprawdza opublikowany wynik według ostrzejszych zasad.
 
-![Włosy, cztery maski, głosowanie, kwadratowy kadr, mapa tekstury i 17 cech dwóch zdjęć](docs/assets/segmentation.gif)
+![Włosy, cztery maski, głosowanie, kwadratowy kadr, mapa tekstury i 17 cech dwóch zdjęć](docs/assets/segmentation.webp)
 
 *Od zdjęcia do liczb: cztery maski głosują, gdzie jest zmiana, a z kwadratu wokół niej powstaje 17 cech.*
 
 ## Wyniki
+
+![Dwadzieścia pięć przykładowych zdjęć skanowanych po kolei i odpowiedzi sieci, które ich nie widziały](docs/assets/examples.webp)
+
+*25 zdjęć z tego repozytorium. Na każde odpowiada sieć, która nie widziała go w uczeniu: poprawnych jest 12 z 25. To tylko
+ilustracja, pomiary są w tabeli. Obrysy liczy `skintex`, a odpowiedzi pochodzą z cech MaZdy dla opublikowanych kadrów. Licencja i źródło każdego zdjęcia są na pasku stanu.*
 
 | Sprawdzian | Dokładność | 95% przedział albo zakres |
 |---|---|---|
@@ -33,9 +38,12 @@ zamkniętego programu używanego na zajęciach i sprawdza opublikowany wynik wed
 | Wszystkie 2417 obrazów, żaden pacjent po obu stronach, każdy krok wewnątrz foldu | 42,2% | od 41,2 do 43,2% |
 | To samo, ale klasyfikator i liczba cech też wybierane wewnątrz | 42,7% | od 41,0 do 44,4% |
 | 487 nowych obrazów innych pacjentów | 40,5% | od 36,2 do 44,9% |
-| Obrazy ze szpitala, którego nie było w uczeniu | 32,3% | od 30,3 do 34,3% |
+| Obrazy ze źródła, którego nie było w uczeniu | 32,3% | od 30,3 do 34,3% |
 | Dla porównania: tylko źródło i rozmiary, bez pikseli, zbiór testowy | 35,3% | |
 | To samo zgadywanie na 100 losowych podziałach, średnia | 37,9% | zakres od 34,3 do 41,9% |
+
+Przedziały w dwóch wierszach z foldami dotyczą średniej z foldów. Foldy mają wspólne obrazy uczące, więc rzeczywista niepewność
+jest większa.
 
 ![Dokładność tego samego przepisu w ośmiu sprawdzianach, z poziomem losowym, najliczniejszą klasą i zgadywaniem bez pikseli](docs/assets/honest_tests.png)
 
@@ -90,7 +98,7 @@ Obrazy pochodzą z 15 źródeł. Jedno z nich, MILK study team, dało 929 z 2417
 2. Sieć z tego korzysta. Na 259 obrazach testowych z tego źródła odpowiada „brodawka” jeden raz, chociaż brodawek jest tam 16.
    Na pozostałych 467 obrazach daje tę odpowiedź 149 razy.
 3. Wagi, które uniezależniają klasę od źródła, trochę pomagają. Średnio dla 20 sieci czułość dla nowych brodawek rośnie z 4%
-   do 15%, a dla raków podstawnokomórkowych spada z 52% do 36%, czyli część tego wyniku dawało źródło.
+   do 15%, a dla raków podstawnokomórkowych spada z 52% do 37%, czyli część tego wyniku dawało źródło.
 4. Bez danego źródła w uczeniu dokładność spada do 32,3%. Te same 2100 obrazów dają 43,1%, gdy inne obrazy
    z ich źródła są w zbiorze uczącym.
 
@@ -105,8 +113,9 @@ Na 100 losowych podziałach sieć wygrywa 97 razy, średnio o 3,5 punktu.
 MaZda 4.6 to zamknięty program dla Windows, dlatego `skintex` liczy te same cechy w numpy. Odtwarzają wartości odniesienia fantomu IBSI,
 zgadzają się ze scikit-image i spełniają tożsamości, które zachodzą we wszystkich 2417 wierszach tabeli z MaZdy. 25
 przykładowych zdjęć jest mniejszych niż oryginały, które widziała MaZda. Na 13 zdjęciach, które straciły mniej niż 40% rozmiaru,
-mediana korelacji rang dla 22 cech wynosi 0,97. Cechy jasności zgadzają się co do kilku procent. Cechy najdrobniejszych szczegółów
-zachowują kolejność, ale nie wartość, bo zmniejszone zdjęcie już tych szczegółów nie ma.
+mediana korelacji rang dla 22 cech wynosi 0,97. Cechy jasności zgadzają się co do kilku procent. Kontrast zachowuje kolejność zdjęć
+(0,93 i 0,97), ale ma tylko około 0,6 wartości z MaZdy, bo zmniejszone zdjęcie straciło najdrobniejsze szczegóły. Najsłabiej
+zgadzają się cechy gradientu i modelu autoregresyjnego: od 0,65 do 0,85.
 
 ![Dwanaście cech policzonych przez skintex i przez MaZdę dla 25 zdjęć](docs/assets/mazda.png)
 
@@ -145,7 +154,7 @@ w [`notebooks/skintex_tour.ipynb`](notebooks/skintex_tour.ipynb) (po angielsku).
 | Folder | Zawartość |
 |---|---|
 | `src/skintex/` | `features/`, `segment.py`, `preprocess.py`, `selection.py`, `models.py`, `validate.py`, `experiments.py`, wiersz poleceń |
-| `tests/` | 75 testów: wartości odniesienia, opublikowane liczby, foldy, segmentacja |
+| `tests/` | 79 testów: wartości odniesienia, opublikowane liczby, foldy, segmentacja |
 | `lab1_...` do `lab7_...`, `rozszerzenie/` | prace z zajęć: skrypty, tabele, sprawozdania. Wersja grudniowa jest w `rozszerzenie/` |
 | `prezentacja/` | slajdy projektu |
 | `docs/` | [przebieg laboratoriów](docs/PRZEBIEG.md), [karta danych](docs/DATA_CARD.md) i [karta modelu](docs/MODEL_CARD.md) (po angielsku), [przykładowe zdjęcia i licencje](docs/przyklady/ATRYBUCJE.md) |
@@ -164,7 +173,11 @@ w [`notebooks/skintex_tour.ipynb`](notebooks/skintex_tour.ipynb) (po angielsku).
 ## O projekcie
 
 Naukowy projekt zespołowy, studia magisterskie, Politechnika Lubelska, jesień 2026. Prace z zajęć przygotowali Oleh Kropyva
-i Illia Lipsha. Pakiet i nowe pomiary powstały później i odpowiadam za nie tylko ja. Kod ma [licencję MIT](LICENSE). Obrazy
-należą do szpitali wymienionych w listach, a każdy ma własną licencję (CC-0, CC-BY albo CC-BY-NC).
+i Illia Lipsha. Pakiet i nowe pomiary powstały później i odpowiadam za nie tylko ja. Kod ma [licencję MIT](LICENSE). Licencja
+nie obejmuje obrazów, także tych w filmach i rysunkach z `docs/assets/`: należą do szpitali i badań wymienionych
+w [spisie](docs/przyklady/ATRYBUCJE.md), a każdy ma własną licencję (CC-0, CC-BY albo CC-BY-NC).
+
+Daty commitów z zajęć (od 19 października do 6 grudnia 2026) pochodzą z dat plików i sprawozdań, więc commit może mieć datę
+wcześniejszą niż dzień, w którym trafił do gita. Wszystko, co dodałem 26 grudnia, ma datę dnia, w którym powstało.
 
 Kontakt: mail@kropyva.com

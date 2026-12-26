@@ -45,7 +45,7 @@ always names one of the five, also for a picture of a table.
 
 ## Where it fails
 
-**Other hospitals.** When the source of the images is missing in training, the recipe gives 32.3% instead of 43.1% on the same
+**Other sources.** When the source (a hospital or a study) of the images is missing in training, the recipe gives 32.3% instead of 43.1% on the same
 images. The network recognises the largest source by its texture and uses that. Details are in the [README](../README.md).
 
 | Source left out | Images | Balanced accuracy, source in training | Balanced accuracy, source left out |

@@ -14,6 +14,7 @@ The coursework becomes a package. The folders of the labs stay where they were.
 - Stricter tests of the published result: steps inside the folds, folds by patient, unseen source, random splits, seeds.
 - A check of what can be guessed from the source and the size of a picture without looking at its pixels.
 - `results.json` with every number of the README, a notebook, a data card, a model card, tests and CI.
+- A film of all 25 example pictures, scanned and answered by networks that did not see them.
 - English README. The Polish one is short now, the description of the labs moved to `docs/PRZEBIEG.md`.
 
 ### Fixed

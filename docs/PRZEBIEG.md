@@ -283,7 +283,7 @@ python -m venv .venv
 - **Dokładna walidacja:** skrypt prowadzącego podaje dokładność z 2 miejscami po przecinku; `cv_dokladnie.csv` z 3 miejscami
   i odchyleniem standardowym dla wszystkich 7 najlepszych modeli metod.
 - **Liczby z plików:** każda liczba w tym opisie i na slajdach pochodzi z plików wyników (źródła przy tabelach).
-- **Daty commitów** odpowiadają rzeczywistym datom prac.
+- **Daty commitów** z zajęć pochodzą z dat plików i sprawozdań (rozdział [Historia](#historia)).
 
 ## Ograniczenia i znane braki
 
@@ -327,4 +327,5 @@ python -m venv .venv
 
 ## Historia
 
-Daty commitów odpowiadają rzeczywistym datom prac (na podstawie dat plików i sprawozdań). Lista: [commity](https://github.com/hapole0n/npz-zmiany-skorne/commits/main).
+Daty commitów z zajęć (od 19 października do 6 grudnia 2026) pochodzą z dat plików i sprawozdań, więc commit może mieć datę
+wcześniejszą niż dzień, w którym trafił do gita. Commity od 26 grudnia mają datę dnia, w którym powstały. Lista: [commity](https://github.com/hapole0n/npz-zmiany-skorne/commits/main).

@@ -1,6 +1,6 @@
 **English** | [Polski](README.pl.md)
 
-![Name of the project, a skin lesion being scanned and five bars with the answer of the network](docs/assets/banner.gif)
+![Name of the project, a skin lesion being scanned and five bars with the answer of the network](docs/assets/banner.webp)
 
 [![CI](https://github.com/hapole0n/npz-zmiany-skorne/actions/workflows/ci.yml/badge.svg)](https://github.com/hapole0n/npz-zmiany-skorne/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-000080)](LICENSE)
@@ -13,18 +13,25 @@ In the Scientific Team Project at Lublin University of Technology Illia Lipsha a
 read from the texture of a dermoscopic image alone. A network with 17 texture features and 235 weights is right on
 **313 of 726 test images, 43.1%** (95% interval 39.6 to 46.7%). There are five classes, so chance is 20%, and naming the
 largest class every time gives 24.7%. A classifier that sees no pixel, only the source and the size of the picture, gets 35.3%.
-On images from a hospital that was not in training the accuracy falls to 32.3%.
+On images from a source (a hospital or a study) that was not in training
+the accuracy falls to 32.3%.
 
 **This is a course project and not a medical device.** Do not judge a mole with it, see a doctor.
 
 The repository holds the coursework of seven labs and the package `skintex`, which came later. The package computes the
 texture features without the closed program we used in class and tests the published result under stricter rules.
 
-![Hair, four masks, the vote, the square crop, the texture map and the 17 features of two pictures](docs/assets/segmentation.gif)
+![Hair, four masks, the vote, the square crop, the texture map and the 17 features of two pictures](docs/assets/segmentation.webp)
 
 *From a picture to numbers: four masks vote on the lesion, and the square around it becomes 17 features.*
 
 ## Results
+
+![Twenty-five example pictures scanned one after another, with the answers of networks that did not see them](docs/assets/examples.webp)
+
+*The 25 pictures of this repository, each answered by a network that did not see it in training: 12 of 25 are right. That is
+only an illustration, the measurements are in the table. The outlines come from `skintex`, the answers from the MaZda features of
+the published crops. Licence and source of each picture stand in the status bar.*
 
 | Test | Accuracy | 95% interval or range |
 |---|---|---|
@@ -33,9 +40,12 @@ texture features without the closed program we used in class and tests the publi
 | All 2417 images, no patient on both sides, every step inside the fold | 42.2% | 41.2 to 43.2% |
 | The same, classifier and number of features chosen inside too | 42.7% | 41.0 to 44.4% |
 | 487 new images of other patients | 40.5% | 36.2 to 44.9% |
-| Images from a hospital that was not in training | 32.3% | 30.3 to 34.3% |
+| Images from a source that was not in training | 32.3% | 30.3 to 34.3% |
 | For comparison: only source and size, no pixels, test set | 35.3% | |
 | The same guess on the 100 random splits, mean | 37.9% | range 34.3 to 41.9% |
+
+The intervals of the two rows with folds describe the mean over the folds. The folds share training images, so the real
+uncertainty is larger.
 
 ![Accuracy of the same recipe in eight tests, with chance, the largest class and the guess without pixels](docs/assets/honest_tests.png)
 
@@ -90,7 +100,7 @@ The images come from 15 sources. One of them, the MILK study team, gave 929 of 2
 2. The network uses it. On the 259 test images from this source it answers "keratosis" once, although 16 of them are
    keratoses. On the other 467 it gives this answer 149 times.
 3. Weights that make class and source independent help a little. Over 20 networks the recall for new keratoses rises from 4%
-   to 15%, and the recall for basal cell carcinomas falls from 52% to 36%. A part of it had been the source.
+   to 15%, and the recall for basal cell carcinomas falls from 52% to 37%. A part of it had been the source.
 4. Without the source in training the recipe drops to 32.3%. The same 2100 images give 43.1% when other images
    of their source were in training.
 
@@ -105,8 +115,9 @@ Over 100 random splits the network wins 97 times, by 3.5 points on average.
 MaZda 4.6 is a closed program for Windows, so `skintex` computes the same features in numpy. They reproduce the reference values of the IBSI
 benchmark phantom, agree with scikit-image, and satisfy the identities that hold in all 2417 rows of the MaZda table. The 25
 example pictures are smaller than the originals that MaZda saw. On the 13 that lost less than 40% of their size the median rank
-correlation over 22 features is 0.97. Brightness features agree within a few percent. Features of the finest detail keep the
-order but not the value, because the reduced picture has lost that detail.
+correlation over 22 features is 0.97. Brightness features agree within a few percent. Contrast keeps
+the order of the pictures (0.93 and 0.97) but only about 0.6 of the value, because the reduced picture has lost the finest
+detail. The gradient and autoregressive features agree worst, from 0.65 to 0.85.
 
 ![Twelve features computed by skintex and by MaZda for 25 pictures](docs/assets/mazda.png)
 
@@ -145,7 +156,7 @@ The versions behind the numbers are in [`requirements-lock.txt`](requirements-lo
 | Folder | Content |
 |---|---|
 | `src/skintex/` | `features/`, `segment.py`, `preprocess.py`, `selection.py`, `models.py`, `validate.py`, `experiments.py`, command line |
-| `tests/` | 75 tests: reference values, published numbers, folds, segmentation |
+| `tests/` | 79 tests: reference values, published numbers, folds, segmentation |
 | `lab1_...` to `lab7_...`, `rozszerzenie/` | the coursework in Polish: scripts, tables, reports. The December version is in `rozszerzenie/` |
 | `prezentacja/` | slides of the project |
 | `docs/` | [data card](docs/DATA_CARD.md), [model card](docs/MODEL_CARD.md), [log of the labs](docs/PRZEBIEG.md) (Polish), [example pictures and licences](docs/przyklady/ATRYBUCJE.md) |
@@ -165,7 +176,12 @@ The versions behind the numbers are in [`requirements-lock.txt`](requirements-lo
 
 Scientific Team Project (Naukowy projekt zespołowy), master's degree, Lublin University of Technology, autumn 2026.
 The coursework is by Oleh Kropyva and Illia Lipsha. The package and the new measurements came later, and I alone answer for
-them. The code has the [MIT licence](LICENSE). The images belong to the hospitals named in the lists, each with its own licence
-(CC-0, CC-BY or CC-BY-NC).
+them. The code has the [MIT licence](LICENSE). The images, also inside the
+films and pictures of `docs/assets/`, are not covered by it: they belong to the hospitals and studies named in the
+[list](docs/przyklady/ATRYBUCJE.md), each with its own licence (CC-0, CC-BY or CC-BY-NC).
+
+The dates of the coursework commits (19 October to 6 December 2026) come from the dates of the files and reports, so a commit
+can carry an earlier day than the one on which it was put into git. Everything added on 26 December carries the day on which it was
+written.
 
 Contact: mail@kropyva.com
