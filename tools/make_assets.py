@@ -3,6 +3,7 @@
     pip install -e ".[notebook]"
     python tools/make_assets.py              # everything
     python tools/make_assets.py banner       # one picture
+    python tools/make_assets.py --films out  # the moving pictures also as mp4 (needs ffmpeg)
 
 The drawing kit in tools/style draws windows of a 1995 desktop without antialiasing.
 """
@@ -11,9 +12,11 @@ from __future__ import annotations
 
 import ast
 import json
+import subprocess
 import sys
 import warnings
 from pathlib import Path
+from subprocess import PIPE
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "style"))
@@ -21,8 +24,8 @@ sys.path.insert(0, str(ROOT / "tools" / "style"))
 import cv2  # noqa: E402
 import film  # noqa: E402
 import numpy as np  # noqa: E402
-import okna as o  # noqa: E402
-from okna import BLACK, BLUE, GOLD, GREEN, GRID, NAVY, RED, SCOPE, SHADOW, WHITE, Box, Screen  # noqa: E402
+from okna import BLACK, BLUE, GOLD, GREEN, GRID, NAVY, RED, SCOPE, SHADOW, WHITE, Box, Screen, font  # noqa: E402
+from ostre import Ostry, kadr  # noqa: E402
 from PIL import Image  # noqa: E402
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis  # noqa: E402
 from sklearn.neural_network import MLPClassifier  # noqa: E402
@@ -49,60 +52,109 @@ def results() -> dict:
 
 
 # pictures ------------------------------------------------------------------------------------------------------------
+RAMP = np.array([(6, 24, 32), (0, 98, 84), (46, 230, 110), (236, 255, 196)], float)
+
+
+def heat(level: np.ndarray) -> np.ndarray:
+    """Values from 0 to 1 as colours: dark for smooth skin, green and then pale yellow for strong texture."""
+    at = np.clip(level, 0, 1) * (len(RAMP) - 1)
+    return np.stack([np.interp(at, range(len(RAMP)), RAMP[:, c]) for c in range(3)], -1).astype(np.uint8)
+
+
+def loudness(gray: np.ndarray, window: int) -> np.ndarray:
+    """Local contrast on a logarithmic scale from 0 to 1."""
+    level = np.log(contrast_map(gray, window) + 0.02)
+    low, high = np.percentile(level, (3, 99))
+    return np.clip((level - low) / (high - low), 0, 1).astype(np.float32)
+
+
 class Lesion:
-    """One example picture cut to the size of a window, with its texture map, outline and square."""
+    """One example picture cut to a window of w x h units (2w x 2h pixels), with its texture map, outline and square."""
 
-    def __init__(self, isic_id: str, w: int, h: int, colors: int = 24, cy: float = 0.5):
+    def __init__(self, isic_id: str, w: int, h: int):
         row = tables.example_images(ROOT).set_index("isic_id").loc[isic_id]
-        self.isic_id, self.y, self.source, self.licence = isic_id, int(row["y"]), row["source"], row["licence"]
-        image = Image.open(ROOT / row["file"]).convert("RGB")
+        self.isic_id, self.y, self.licence = isic_id, int(row["y"]), row["licence"]
+        self.source = SOURCES.get(row["source"], row["source"])
+        self.crop_px = int(row["crop_px"])
+        self.image = image = Image.open(ROOT / row["file"]).convert("RGB")
         self.found: Segmentation = segment(image)
-        k = max(w / image.width, h / image.height)
-        self.k = k
-        self.ox = (image.width * k - w) / 2
-        self.oy = (image.height * k - h) * cy
-        self.w, self.h = w, h
-        a = np.asarray(o.fit(image, w, h, 0.5, 0.5 if image.height * k <= h + 1 else self._centre(image, k, h, cy)))
-        self.photo = film.dither_all(a[None], colors, 20)[0]
-        gray = np.asarray(image.convert("L"))
-        self.gray = gray
-        level = np.log(contrast_map(gray, 7) + 0.02)
-        low, high = np.percentile(level, (3, 99))
-        self.level = self._cut(np.clip((level - low) / (high - low), 0, 1).astype(np.float32), cv2.INTER_AREA)
-        self.map = scope_colours(self.level)
-        self.mask = self._cut(self.found.mask.astype(np.float32), cv2.INTER_AREA) > 0.5
-        self.outline = outline(self.mask)
+        self.w, self.h = 2 * w, 2 * h
+        self.k = max(self.w / image.width, self.h / image.height)
         c = self.found.crop
-        self.square = [
-            round(c.x0 * k - self.ox),
-            round(c.y0 * k - self.oy),
-            round(c.x1 * k - self.ox) - 1,
-            round(c.y1 * k - self.oy) - 1,
-        ]
+        # the window shows the part of the picture around the crop
+        self.ox = self._start((c.x0 + c.x1) / 2, image.width, self.w)
+        self.oy = self._start((c.y0 + c.y1) / 2, image.height, self.h)
+        self.gray = np.asarray(image.convert("L"))
+        self.photo = self.cut(np.asarray(image), Image.LANCZOS)
+        self.map = heat(self.cut(loudness(self.gray, 7)))
+        self.square = [round(v) for v in (*self.place(c.x0, c.y0), *self.place(c.x1, c.y1))]
 
-    @staticmethod
-    def _centre(image: Image.Image, k: float, h: int, cy: float) -> float:
-        return ((image.height * k - h) * cy + h / 2) / (image.height * k)
+    def _start(self, centre: float, size: int, shown: int) -> float:
+        return min(max(centre * self.k - shown / 2, 0), size * self.k - shown)
 
-    def _cut(self, a: np.ndarray, how: int) -> np.ndarray:
-        big = cv2.resize(a, (round(a.shape[1] * self.k), round(a.shape[0] * self.k)), interpolation=how)
-        x, y = min(round(self.ox), big.shape[1] - self.w), min(round(self.oy), big.shape[0] - self.h)
-        return big[y : y + self.h, x : x + self.w]
+    def place(self, x: float, y: float) -> tuple[float, float]:
+        """A point of the picture in pixels of the window."""
+        return x * self.k - self.ox, y * self.k - self.oy
+
+    def cut(self, a: np.ndarray, how: int = Image.BICUBIC) -> np.ndarray:
+        """The visible part of a map of the picture, enlarged."""
+        ky, kx = a.shape[0] / self.image.height, a.shape[1] / self.image.width
+        x0, y0 = self.ox / self.k, self.oy / self.k
+        box = (x0 * kx, y0 * ky, (x0 + self.w / self.k) * kx, (y0 + self.h / self.k) * ky)
+        box = (max(box[0], 0), max(box[1], 0), min(box[2], a.shape[1]), min(box[3], a.shape[0]))
+        return np.asarray(Image.fromarray(a).resize((self.w, self.h), how, box=box))
+
+    def curves(self, mask: np.ndarray) -> list[np.ndarray]:
+        """Smooth outlines of a mask."""
+        big = cv2.GaussianBlur(self.cut(mask.astype(np.float32)), (0, 0), 3)
+        return list(cv2.findContours((big > 0.5).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0])
 
 
-def outline(mask: np.ndarray) -> np.ndarray:
-    """Pixels of the mask that touch the outside."""
-    m = mask.astype(np.uint8)
-    return mask & (cv2.erode(m, np.ones((3, 3), np.uint8), borderValue=1) == 0)
+# full source names stand in docs/przyklady/ATRYBUCJE.md, the narrow status bars need shorter ones
+SOURCES = {
+    "Department of Dermatology, Hospital Clínic de Barcelona": "Hospital Clínic de Barcelona",
+    "Department of Dermatology, Medical University of Vienna": "Medical University of Vienna",
+}
 
 
-def scope_colours(level: np.ndarray, steps: int = 9) -> Image.Image:
-    """Values from 0 to 1 as shades of an oscilloscope screen, with ordered dithering."""
-    ramp = np.array([[SCOPE[c] + (GREEN[c] - SCOPE[c]) * (i / (steps - 1)) for c in range(3)] for i in range(steps)])
-    h, w = level.shape
-    t = np.tile(o.BAYER, (h // 8 + 1, w // 8 + 1))[:h, :w]
-    index = np.clip(np.rint(level * (steps - 1) + t * 0.9), 0, steps - 1).astype(int)
-    return Image.fromarray(ramp[index].astype(np.uint8))
+def draw(a: np.ndarray, curves: list[np.ndarray], colour: tuple[int, int, int], width: int = 4) -> np.ndarray:
+    """Outline with a dark edge, readable on light skin and on dark lesions."""
+    a = a.copy()
+    cv2.polylines(a, curves, True, (20, 12, 8), width + 3, cv2.LINE_AA)
+    cv2.polylines(a, curves, True, colour, width, cv2.LINE_AA)
+    return a
+
+
+def corners(a: np.ndarray, square: list[int], share: float) -> np.ndarray:
+    """Corners of the crop that grow to the full square."""
+    a = a.copy()
+    h, w = a.shape[:2]
+    x0, y0, x1, y1 = max(square[0], 3), max(square[1], 3), min(square[2], w - 4), min(square[3], h - 4)
+    nx, ny = (round(24 + share * ((n + 1) // 2 - 24)) for n in (x1 - x0, y1 - y0))
+    for colour, width in (((20, 12, 8), 7), (WHITE, 4)):
+        for px, py, dx, dy in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
+            cv2.line(a, (px, py), (px + dx * nx, py), colour, width)
+            cv2.line(a, (px, py), (px, py + dy * ny), colour, width)
+    return a
+
+
+def scan(p: Lesion, t: float) -> Image.Image:
+    """Picture with a scan line at the share t of its width. Behind the line: texture map and outline."""
+    a = p.photo.copy()
+    x = round(p.w * t)
+    if x > 0:
+        a[:, :x] = draw(p.map, p.curves(p.found.mask), GOLD)[:, :x]
+    if 0 < x < p.w:
+        glow = np.linspace(0, 0.75, min(x, 36))[None, :, None]
+        part = a[:, x - glow.shape[1] : x]
+        a[:, x - glow.shape[1] : x] = (part * (1 - glow) + np.array(GREEN) * glow).astype(np.uint8)
+        a[:, x : x + 4] = WHITE
+    return Image.fromarray(a)
+
+
+def result(p: Lesion, share: float) -> Image.Image:
+    """Picture with the outline of the lesion and the square crop."""
+    return Image.fromarray(corners(draw(p.photo, p.curves(p.found.mask), GOLD), p.square, share))
 
 
 def smooth(t: float) -> float:
@@ -111,70 +163,69 @@ def smooth(t: float) -> float:
     return t * t * (3 - 2 * t)
 
 
+# films ---------------------------------------------------------------------------------------------------------------
+FILMS: list[Path] = []  # folder for full films in mp4, set by --films
+
+
+def mp4(shots: list[Image.Image], ms: list[int], path: Path, fps: int = 25) -> None:
+    """The same film as H.264, for the release."""
+    w, h = (v // 2 * 2 for v in shots[0].size)
+    size = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps), "-i", "-"]
+    how = ["-an", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+    run = subprocess.Popen(["ffmpeg", "-v", "error", "-y", *size, *how, "-map_metadata", "-1", path], stdin=PIPE)
+    end = sent = 0
+    for im, d in zip(shots, ms, strict=True):
+        end += d
+        raw = im.crop((0, 0, w, h)).tobytes()
+        while sent * 1000 / fps < end:
+            run.stdin.write(raw)
+            sent += 1
+    run.stdin.close()
+    if run.wait():
+        raise RuntimeError(f"ffmpeg could not write {path}")
+
+
+def save_webp(shots: list[Image.Image], name: str, ms: list[int], quality: int = 80) -> None:
+    """Animated WebP: photos stay in full colour. ``shots`` may start in the middle, the film in mp4 does too."""
+    path = OUT / f"{name}.webp"
+    more = {"quality": quality, "method": 4, "kmax": 40, "sharp_yuv": True}
+    shots[0].save(path, save_all=True, append_images=shots[1:], duration=ms, loop=0, **more)
+    for folder in FILMS:
+        mp4(shots, ms, folder / f"{name}.mp4")
+    print(name, len(shots), "frames,", round(sum(ms) / 1000, 1), "s,", round(path.stat().st_size / 1e6, 2), "MB")
+
+
 # windows -------------------------------------------------------------------------------------------------------------
 def name_window(
-    s: Screen, title: str, icon: str, heading: str, lines: list[str], facts, status, big: str = "h1"
+    s: Screen, title: str, icon: str, heading: str, lines: list[str], facts, status, big: str = "h1", w: int = 292
 ) -> None:
     """The window with the name, the same layout in all my repositories."""
-    c = s.window(10, 10, 292, 236, title, icon, menu=["File", "View", "Help"], status=status)
+    c = s.window(10, 10, w, 236, title, icon, menu=["File", "View", "Help"], status=status)
     s.text(c.x + 10, c.y + 4, heading, big, NAVY)
-    s.lines(c.x + 11, c.y + 4 + int(o.font(big).size) + 12, lines, "lead", step=19)
+    s.lines(c.x + 11, c.y + 4 + int(font(big).size) + 12, lines, "lead", step=19)
     y = c.b - 20 * len(facts) - 2
     for i, (ic, text) in enumerate(facts):
         s.icon(ic, c.x + 11, y + i * 20, 16)
         s.text(c.x + 34, y + 2 + i * 20, text, "ui")
 
 
-def corners(s: Screen, b: Box, square: list[int], share: float) -> None:
-    """Corners of the crop that grow to the full square."""
-    x0, y0, x1, y1 = square
-    x0, y0, x1, y1 = max(x0, 0), max(y0, 0), min(x1, b.w - 1), min(y1, b.h - 1)
-    n = round(10 + share * max(b.w, b.h) / 2)
-    for px, py, dx, dy in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
-        ex, ey = px + dx * min(n, (x1 - x0) // 2 + 1), py + dy * min(n, (y1 - y0) // 2 + 1)
-        for off in (0, 1):
-            s.d.line([(b.x + px, b.y + py + dy * off), (b.x + ex, b.y + py + dy * off)], fill=WHITE)
-            s.d.line([(b.x + px + dx * off, b.y + py), (b.x + px + dx * off, b.y + ey)], fill=WHITE)
-
-
-def contour(s: Screen, b: Box, mask: np.ndarray, colour: tuple[int, int, int], right: int | None = None) -> None:
-    """Outline of a mask, two pixels wide, up to the given column."""
-    wider = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
-    line = outline(mask) | outline(wider)
-    ys, xs = np.nonzero(line[:, :right])
-    s.d.point([(b.x + int(i), b.y + int(j)) for i, j in zip(xs, ys, strict=True)], fill=colour)
-
-
-def scan(s: Screen, b: Box, p: Lesion, t: float) -> None:
-    """Picture with a scan line at the share t of its width. Behind the line: texture map and outline."""
-    s.photo(b, p.photo)
-    x = round(b.w * t)
-    if x > 0:
-        s.im.paste(p.map.crop((0, 0, x, b.h)), (b.x, b.y))
-        contour(s, b, p.mask, GOLD, x)
-    if 0 < x < b.w:
-        s.d.line([(b.x + x, b.y), (b.x + x, b.b - 1)], fill=WHITE)
-        if x + 1 < b.w:
-            s.d.line([(b.x + x + 1, b.y), (b.x + x + 1, b.b - 1)], fill=GREEN)
-
-
-def bars(s: Screen, b: Box, p: np.ndarray, step: int = 29) -> None:
+def bars(s: Screen, b: Box, p: np.ndarray, step: int = 29, high: int = 20) -> None:
     """Five rows: name, bar, percent."""
     best = int(np.argmax(p))
     for i, name in enumerate(SHORT):
         y = b.y + i * step
-        s.text(b.x, y + 3, name, "uib" if i == best else "ui")
-        t = Box(b.x + 66, y, b.w - 66 - 40, 20)
+        s.text(b.x, y + high // 2 - 7, name, "uib" if i == best else "ui")
+        t = Box(b.x + 66, y, b.w - 66 - 34, high)
         s.sunken(t)
         inner = t.pad(3)
         n = round(inner.w * float(p[i]))
         if n > 0:
             s.d.rectangle([inner.x, inner.y, inner.x + n - 1, inner.b - 1], fill=CLASS_RGB[i])
-        s.text(b.r - 2, y + 3, f"{100 * p[i]:.0f}%", "uib" if i == best else "ui", anchor="ra")
+        s.text(b.r - 1, y + high // 2 - 7, f"{100 * p[i]:.0f}%", "uib" if i == best else "ui", anchor="ra")
 
 
 # banner --------------------------------------------------------------------------------------------------------------
-BANNER = ("ISIC_5311130", "ISIC_0012058", "ISIC_0022214", "ISIC_8814513", "ISIC_9652293")
+BANNER = ("ISIC_5311130", "ISIC_0012058", "ISIC_0022214", "ISIC_1152880", "ISIC_9652293")
 
 
 def running_contrast(p: Lesion, x: int) -> float | None:
@@ -187,14 +238,14 @@ def running_contrast(p: Lesion, x: int) -> float | None:
     return cooccurrence(cooccurrence_matrix(part >> 2, 1, 0, 64))["Contrast"]
 
 
-def banner(wait: int = 2, sweep: int = 15, hold: int = 10) -> None:
+def banner(wait: int = 3, sweep: int = 14, hold: int = 12) -> None:
     """Name, a scanned picture, and the answer of a network that did not see the picture."""
     examples = results()["examples"]["pictures"]
-    w, h = 268, 226
-    box = Screen(840, 280).window(294, 16, w, h, "", None, status=["", ""])
+    where, answer = (274, 14, 336, 236), (602, 22, 230, 218)
+    box = Screen(840, 280).window(*where, "", None, status=["", ""])
     pic = Box(box.x + 1, box.y + 1, box.w - 2, box.h - 2)
-    lesions = [Lesion(i, pic.w, pic.h, 26) for i in BANNER]
-    base = Screen(840, 280)
+    lesions = [Lesion(i, pic.w, pic.h) for i in BANNER]
+    base = Ostry(840, 280)
     facts = [
         ("skin", "2417 dermoscopic images, ISIC"),
         ("chart", "43% right on the test set, chance 20%"),
@@ -202,7 +253,7 @@ def banner(wait: int = 2, sweep: int = 15, hold: int = 10) -> None:
     ]
     lines = ["Five types of skin lesions", "told apart by texture alone."]
     status = ["Scientific Team Project", "2026"]
-    name_window(base, "npz-zmiany-skorne", "skin", "Skin texture", lines, facts, status, "h1s")
+    name_window(base, "npz-zmiany-skorne", "skin", "Skin texture", lines, facts, status, "h1s", 270)
     shots = []
     answers = [np.array(examples[p.isic_id]["probabilities"]) for p in lesions]
     for k, p in enumerate(lesions):
@@ -211,31 +262,82 @@ def banner(wait: int = 2, sweep: int = 15, hold: int = 10) -> None:
             s = base.copy()
             t = min(max((i - wait + 1) / sweep, 0.0), 1.0)
             done = i >= wait + sweep
-            value = running_contrast(p, round(pic.w * t))
-            source = p.source.replace("Imperial College London", "Imperial College")
-            cells = [f"{p.licence}, {source}", "contrast ..." if value is None else f"contrast {value:.2f}"]
-            s.window(294, 16, w, h, p.isic_id.lower() + ".jpg", "photos", active=not done, status=cells)
-            if done:
-                s.photo(pic, p.photo)
-                contour(s, pic, p.mask, GOLD)
-                corners(s, pic, p.square, smooth((i - wait - sweep) / 4))
-            else:
-                scan(s, pic, p, t)
-            c = s.window(566, 24, w, h, "answer", "chart", active=done, status=["picture not used for training"])
-            now = before + (after - before) * smooth(t)
-            bars(s, Box(c.x + 8, c.y + 7, c.w - 16, 145), now)
+            value = running_contrast(p, round(p.w * t))
+            cells = [f"{p.licence}, {p.source}", "contrast ..." if value is None else f"contrast {value:.2f}"]
+            s.window(*where, p.isic_id.lower() + ".jpg", "photos", active=not done, status=cells)
+            s.foto(pic, result(p, smooth((i - wait - sweep) / 4)) if done else scan(p, t))
+            c = s.window(*answer, "answer", "chart", active=done, status=["picture not used for training"])
+            bars(s, Box(c.x + 6, c.y + 6, c.w - 12, 145), before + (after - before) * smooth(t), 28)
             if done:
                 ok = int(after.argmax()) == p.y
-                s.text(c.x + 8, c.y + 155, f"truth: {SHORT[p.y]}", "ui")
-                s.text(c.r - 10, c.y + 155, "right" if ok else "wrong", "uib", DARK_GREEN if ok else RED, anchor="ra")
+                s.text(c.x + 6, c.y + 150, f"truth: {SHORT[p.y]}", "ui")
+                s.text(c.r - 7, c.y + 150, "right" if ok else "wrong", "uib", DARK_GREEN if ok else RED, anchor="ra")
             else:
-                s.text(c.x + 8, c.y + 155, "truth: ...", "ui", SHADOW)
+                s.text(c.x + 6, c.y + 150, "truth: ...", "ui", SHADOW)
             tasks = [("skin", "npz-zmiany-skorne"), ("photos", "lesion.jpg"), ("chart", "answer")]
             s.taskbar(tasks, "05.12.2026", active=2 if done else 1)
-            shots.append(s)
+            shots.append(Image.fromarray(s.gotowa()))
     first = wait + sweep + 5  # the still picture shown by feeds: a finished scan
-    shots = shots[first:] + shots[:first]
-    print("banner", film.save_gif(shots, OUT / "banner.gif", 110, lossy=30), len(shots), "frames")
+    save_webp(shots[first:] + shots[:first], "banner", [100] * len(shots))
+
+
+# all example pictures ------------------------------------------------------------------------------------------------
+def examples(sweep: int = 7) -> None:
+    """All 25 example pictures one after another, with the score of networks that did not see them."""
+    data = results()["examples"]
+    base = Ostry(840, 424)
+    a = base.window(8, 8, 448, 380, "", None, status=["", ""])
+    pic = Box(a.x + 1, a.y + 1, a.w - 2, a.h - 2)
+    every = tables.example_images(ROOT)
+    rows = [list(every["isic_id"][every["y"] == c]) for c in range(5)]
+    order = [rows[c][j] for j in range(5) for c in range(5)]
+    tw, th = 58, 45
+    thumbs = {}
+    for name, file in zip(every["isic_id"], every["file"], strict=True):
+        with Image.open(ROOT / file) as im:
+            thumbs[name] = kadr(im, tw, th)
+    shots, ms, answered, right = [], [], {}, 0
+    before = np.full(5, 0.2)
+    for name in order:
+        p = Lesion(name, pic.w, pic.h)
+        after = np.array(data["pictures"][name]["probabilities"])
+        for i in range(sweep + 2):
+            t, done = min(i / sweep, 1.0), i > sweep
+            if done:
+                answered[name] = int(after.argmax()) == p.y
+                right += answered[name]
+            s = base.copy()
+            texts = [f"{p.licence}, {p.source}", "outline and square crop" if done else "local contrast"]
+            s.window(8, 8, 448, 380, name.lower() + ".jpg", "photos", active=not done, status=texts)
+            s.foto(pic, result(p, 1.0) if done else scan(p, t))
+            c = s.window(464, 8, 368, 268, "25 pictures of this repository", "folder", active=False)
+            for r, ids in enumerate(rows):
+                s.text(c.x + 4, c.y + 18 + r * 49, SHORT[r], "ui")
+                for j, other in enumerate(ids):
+                    q = Box(c.x + 62 + j * 60, c.y + 2 + r * 49, tw, th)
+                    s.foto(q, thumbs[other])
+                    frame = GOLD if other == name and not done else None
+                    if other in answered:
+                        frame = GREEN if answered[other] else RED
+                    if frame:
+                        for e in range(3):
+                            s.d.rectangle([q.x + e, q.y + e, q.r - 1 - e, q.b - 1 - e], outline=frame)
+            c = s.window(464, 282, 368, 106, "answer", "chart", active=done)
+            bars(s, Box(c.x + 6, c.y + 2, 232, 80), before + (after - before) * smooth(t), 16, 14)
+            s.text(c.x + 300, c.y + 4, "right", "ui", anchor="ma")
+            s.text(c.x + 300, c.y + 18, str(right), "h1", DARK_GREEN, anchor="ma")
+            s.text(c.x + 300, c.y + 60, f"of {len(answered)}", "leadb", anchor="ma")
+            s.taskbar(
+                [("photos", "lesion.jpg"), ("folder", "25 pictures"), ("chart", "answer")],
+                "skintex 1.0",
+                active=2 * done,
+            )
+            shots.append(Image.fromarray(s.gotowa()))
+            ms.append(1000 if done else 80)
+        before = after
+    assert right == data["hits"]
+    ms[-1] = 3000
+    save_webp(shots, "examples", ms, 48)
 
 
 # segmentation --------------------------------------------------------------------------------------------------------
@@ -250,35 +352,44 @@ class Steps:
     """Everything that the segmentation of one picture produces, ready to be drawn."""
 
     def __init__(self, isic_id: str, pic: Box, network: PlainNetwork):
-        row = tables.example_images(ROOT).set_index("isic_id").loc[isic_id]
-        image = Image.open(ROOT / row["file"]).convert("RGB")
-        p = self.lesion = Lesion(isic_id, pic.w, pic.h, 28)
+        p = self.lesion = Lesion(isic_id, pic.w, pic.h)
         f = self.found = p.found
         self.name = isic_id.lower() + ".jpg"
-        self.credit = f"{p.licence}, {p.source.replace('Imperial College London', 'Imperial College')}"
-        self.clean = film.dither_all(np.asarray(o.fit(Image.fromarray(f.clean), pic.w, pic.h))[None], 28, 20)[0]
-        self.hair = p._cut(f.hair.astype(np.float32), cv2.INTER_AREA) > 0.4
-        self.masks = {i: p._cut(m.astype(np.float32), cv2.INTER_AREA) > 0.5 for i, m in f.masks.items()}
+        self.credit = f"{p.licence}, {p.source}"
+        self.clean = p.cut(f.clean, Image.LANCZOS)
+        self.hair = p.cut(f.hair.astype(np.float32)) > 0.4
+        self.curves = {i: p.curves(m) for i, m in f.masks.items()}
         others = max(1, len(f.crops) - 1)
         self.votes = {i: sum(iou(f.masks[i], f.masks[j]) for j in f.crops if j != i) / others for i in f.crops}
-        gray = cut_gray(image, f.crop, int(row["crop_px"]))
+        gray = cut_gray(p.image, f.crop, p.crop_px)
         self.values = extract(gray, distances=(1,))
         self.z = network.standardise(self.values)[0]
-        n = 97
-        small = np.asarray(Image.fromarray(gray).resize((n, n), Image.LANCZOS))
-        self.crop = Image.fromarray((small >> 4) * 17).convert("RGB")
-        level = np.log(contrast_map(gray, 9) + 0.02)
-        low, high = np.percentile(level, (3, 99))
-        level = np.clip((level - low) / (high - low), 0, 1).astype(np.float32)
-        self.map = scope_colours(cv2.resize(level, (n, n), interpolation=cv2.INTER_AREA))
+        self.crop = np.asarray(Image.fromarray(gray).resize((194, 194), Image.LANCZOS).convert("RGB"))
+        self.map = heat(np.asarray(Image.fromarray(loudness(gray, 9)).resize((194, 194), Image.BOX)))
 
 
 STEPS = ("photo", "hair", "clean", "masks", "vote", "crop")
 
 
+def _picture(p: Steps, step: str, i: int, shown: int) -> Image.Image:
+    """The large picture at one moment of a step."""
+    at = STEPS.index(step)
+    a = p.lesion.photo if at < 2 else p.clean
+    if step == "hair":
+        a = a.copy()
+        x = round(p.lesion.w * (i + 1) / 7)
+        a[:, :x][p.hair[:, :x]] = MASK_RGB[2]
+    for k in range(1, shown + 1):
+        if at < 4 or k == p.found.chosen:
+            a = draw(a, p.curves[k], MASK_RGB[k])
+    if at >= 4:
+        a = corners(a, p.lesion.square, 1.0 if at == 5 else smooth(i / 4))
+    return Image.fromarray(a)
+
+
 def _segmentation_frame(
-    base: Screen, pic: Box, p: Steps, old: Steps, names: tuple[str, ...], step: str, i: int
-) -> Screen:
+    base: Ostry, pic: Box, p: Steps, old: Steps, names: tuple[str, ...], step: str, i: int
+) -> Image.Image:
     s = base.copy()
     at, f = STEPS.index(step), p.found
     texts = (
@@ -290,16 +401,8 @@ def _segmentation_frame(
         f"square of {f.crop.side} px",
     )
     s.window(8, 8, 326, 260, p.name, "photos", active=at < 5, status=[p.credit, texts[at]])
-    s.photo(pic, p.lesion.photo if at < 2 else p.clean)
-    if step == "hair":
-        ys, xs = np.nonzero(p.hair[:, : round(pic.w * (i + 1) / 6)])
-        s.d.point([(pic.x + int(q), pic.y + int(r)) for q, r in zip(xs, ys, strict=True)], fill=MASK_RGB[2])
     shown = min(4, i // 3 + 1) if step == "masks" else 4 if at > 3 else 0
-    for k in range(1, shown + 1):
-        if at < 4 or k == f.chosen:
-            contour(s, pic, p.masks[k], MASK_RGB[k])
-    if at >= 4:
-        corners(s, pic, p.lesion.square, 1.0 if at == 5 else smooth(i / 4))
+    s.foto(pic, _picture(p, step, i, shown))
     # list of masks
     c = s.window(342, 8, 232, 126, "masks", "chart", active=False)
     s.sunken(Box(c.x, c.y, c.w, c.h), WHITE)
@@ -315,11 +418,11 @@ def _segmentation_frame(
     # crop and its texture map
     c = s.window(342, 140, 232, 128, "crop.bmp", "texture", active=at == 5)
     s.sunken(Box(c.x, c.y, c.w, c.h), SCOPE)
-    n = p.crop.width
+    n = 97
     now = p if at == 5 else old
-    s.im.paste(now.crop, (c.x + 8, c.y + 3))
+    s.foto(Box(c.x + 8, c.y + 3, n, n), Image.fromarray(now.crop))
     w = min(n, round(n * (i + 1) / 10)) if at == 5 else n
-    s.im.paste(now.map.crop((0, 0, w, n)), (c.x + 16 + n, c.y + 3))
+    s.foto(Box(c.x + 16 + n, c.y + 3, w, n), Image.fromarray(now.map[:, : 2 * w]))
     # features
     c = s.window(582, 8, 250, 260, "features.csv", "notepad", active=at == 5)
     s.sunken(Box(c.x, c.y, c.w, c.h), WHITE)
@@ -340,13 +443,13 @@ def _segmentation_frame(
             s.d.rectangle([min(mid, mid + e), y + 2, max(mid, mid + e), y + 9], fill=colour)
     tasks = [("photos", "lesion.jpg"), ("chart", "masks"), ("texture", "crop.bmp"), ("notepad", "features.csv")]
     s.taskbar(tasks, "skintex 1.0", active=(0, 0, 0, 1, 1, 3)[at])
-    return s
+    return Image.fromarray(s.gotowa())
 
 
 def segmentation(pictures: tuple[str, ...] = ("ISIC_0015375", "ISIC_9652293")) -> None:
     """Hair, four masks, the vote, the square crop and the first features, step by step."""
     network = PlainNetwork.load()
-    base = Screen(840, 300)
+    base = Ostry(840, 300)
     a = base.window(8, 8, 326, 260, "", None, status=["", ""])
     pic = Box(a.x + 1, a.y + 1, a.w - 2, a.h - 2)
     parts = [Steps(i, pic, network) for i in pictures]
@@ -356,7 +459,7 @@ def segmentation(pictures: tuple[str, ...] = ("ISIC_0015375", "ISIC_9652293")) -
             names = network.features
             shots += [_segmentation_frame(base, pic, p, parts[k - 1], names, step, i) for i in range(n)]
     shots = shots[50:] + shots[:50]
-    print("segmentation", film.save_gif(shots, OUT / "segmentation.gif", 120, lossy=40), len(shots), "frames")
+    save_webp(shots, "segmentation", [120] * len(shots))
 
 
 # decision border -----------------------------------------------------------------------------------------------------
@@ -527,6 +630,8 @@ def border(steps: int = 4) -> None:
                 shots.append(frame(n, i / steps))
                 ms.append(70)
     print("border", film.save_gif(shots, OUT / "border.gif", ms, lossy=20), len(shots), "frames")
+    for folder in FILMS:
+        mp4([s.big() for s in shots], ms, folder / "border.mp4")
 
 
 # charts --------------------------------------------------------------------------------------------------------------
@@ -604,7 +709,7 @@ def ladder() -> None:
             (spread["splits"]["mean"], spread["splits"]["min"], spread["splits"]["max"]),
         ),
         ("487 new images of other patients", (new["accuracy"], *new["ci95"])),
-        ("Hospital not seen in training", (unseen["accuracy"], *unseen["ci95"])),
+        ("Source not seen in training", (unseen["accuracy"], *unseen["ci95"])),
     ]
     fig, ax = plt.subplots(figsize=(8.2, 4.1))
     blind = r["shortcut"]["published_vs_no_pixels_on_test"]["no_pixels"]
@@ -678,7 +783,7 @@ def shortcut() -> None:
         c.plot(0, old, "o", ms=7, color=CLASS_HEX[i])
         nudge = {"SCC": -1.6, "BCC": 1.6}.get(s, 0)
         c.text(-0.07, old, f"{s} {old:.0f}", ha="right", va="center", fontsize=9, color=INK)
-        c.text(1.07, new + nudge, f"{new:.0f}", ha="left", va="center", fontsize=9, color=INK)
+        c.text(1.07, new + nudge, f"{int(new + 0.5)}", ha="left", va="center", fontsize=9, color=INK)
     c.set_xticks([0, 1], ["as published", "class made\nindependent\nof source"])
     c.set(title="Recall on 487 new images,\nmean of 20 networks", xlim=(-0.45, 1.3), ylim=(0, 72), ylabel="percent")
     c.grid(axis="x", visible=False)
@@ -845,12 +950,18 @@ def mazda() -> None:
 
 
 PICTURES = {
-    f.__name__: f for f in (banner, segmentation, border, confusion, ladder, shortcut, learning, ranking, mazda)
+    f.__name__: f
+    for f in (banner, examples, segmentation, border, confusion, ladder, shortcut, learning, ranking, mazda)
 }
 
 
 def main(names: list[str]) -> None:
-    """Draw the named pictures, or all of them."""
+    """Draw the named pictures, or all of them. ``--films FOLDER`` writes the moving ones as mp4 too."""
+    if "--films" in names:
+        at = names.index("--films")
+        FILMS.append(Path(names[at + 1]))
+        FILMS[0].mkdir(parents=True, exist_ok=True)
+        names = names[:at] + names[at + 2 :]
     for name in names or list(PICTURES):
         PICTURES[name]()
 
