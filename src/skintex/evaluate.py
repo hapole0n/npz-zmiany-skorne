@@ -26,7 +26,7 @@ def report(y: np.ndarray, predicted: np.ndarray) -> dict:
     y, predicted = np.asarray(y), np.asarray(predicted)
     labels = list(range(N_CLASSES))
     hits = int((y == predicted).sum())
-    p, r, f, n = precision_recall_fscore_support(y, predicted, labels=labels, zero_division=0)
+    p, r, f, n = precision_recall_fscore_support(y, predicted, labels=labels, average=None, zero_division=0)
     present = n > 0
     return {
         "n": len(y),
