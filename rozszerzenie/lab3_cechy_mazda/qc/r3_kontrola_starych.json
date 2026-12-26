@@ -1,6 +1,6 @@
 {
- "stary": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\stare\\data_full_lab3.csv",
- "nowy": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+ "stary": "NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\stare\\data_full_lab3.csv",
+ "nowy": "NPZ_prezentacja\\rozszerzenie\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
  "wiersze_stary": 1999,
  "wiersze_nowy": 2417,
  "kolumny_identyczne": true,

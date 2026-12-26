@@ -9,3 +9,9 @@ __MACOSX/
 *.fls
 *.fdb_latexmk
 *.xdv
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/

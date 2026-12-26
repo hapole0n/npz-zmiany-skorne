@@ -1,5 +1,5 @@
---- <npz_omiotek>/NPZ_prezentacja/rozszerzenie/NPZ_lab3/src/wspolne.py	2026-11-08 22:58:00.380840700 +0100
-+++ <npz_omiotek>/NPZ_prezentacja/predykcja/NPZ_lab3/src/wspolne.py	2026-12-05 17:42:29.973063100 +0100
+--- <npz>/NPZ_prezentacja/rozszerzenie/NPZ_lab3/src/wspolne.py	2026-11-08 22:58:00.380840700 +0100
++++ <npz>/NPZ_prezentacja/predykcja/NPZ_lab3/src/wspolne.py	2026-12-05 17:42:29.973063100 +0100
 @@ -43,6 +43,8 @@
  ZBIORY_LAB2 = {
      "A": dict(wej="A_wariant_glowny_crop", wyj="A_mazda", opis="wariant główny, klasy 0–4"),

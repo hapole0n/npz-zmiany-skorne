@@ -1,5 +1,5 @@
 {
- "plik": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+ "plik": "NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
  "separator": ";",
  "dziesietny": ".",
  "kodowanie": "utf-8-sig",

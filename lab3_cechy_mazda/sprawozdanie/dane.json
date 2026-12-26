@@ -160,7 +160,7 @@
   "czas": "2026-11-08 22:50:30"
  },
  "porownanie": {
-  "plik": "C:\\Users\\cebularz\\Documents\\npz_omiotek\\NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
+  "plik": "NPZ_lab3\\zbiory\\A_mazda\\data_full.csv",
   "separator": ";",
   "dziesietny": ".",
   "kodowanie": "utf-8-sig",

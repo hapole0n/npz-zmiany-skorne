@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Classification of skin lesions by texture (npz-zmiany-skorne, package skintex)"
+message: "If you use the code or the feature tables, please cite this repository."
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/hapole0n/npz-zmiany-skorne"
+abstract: >-
+  Five types of skin lesions in dermoscopic images of the ISIC Archive told apart by texture features. Course project of
+  the Scientific Team Project at Lublin University of Technology, autumn 2026. Not a medical device.
+authors:
+  - family-names: Kropyva
+    given-names: Oleh
+    email: mail@kropyva.com
+    affiliation: "Lublin University of Technology"
+  - family-names: Lipsha
+    given-names: Illia
+    affiliation: "Lublin University of Technology"
+keywords:
+  - dermoscopy
+  - isic
+  - texture-analysis
+  - feature-selection
+  - scikit-learn
