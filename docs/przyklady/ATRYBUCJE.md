@@ -41,7 +41,7 @@ rescaled, outline of the lesion and square of the crop drawn on top, a part repl
 
 | Rysunek | Obrazy |
 |---|---|
-| `banner.webp` | ISIC_5311130 (CC-BY, Imperial College London), ISIC_0012058 (CC-0), ISIC_0022214 (CC-0), ISIC_1152880 (CC-BY, Imperial College London), ISIC_9652293 (CC-BY, Imperial College London) |
+| `banner.webp` | ISIC_0012058 (CC-0), ISIC_5311130 (CC-BY, Imperial College London), ISIC_0022214 (CC-0), ISIC_3161093 (CC-BY, Imperial College London), ISIC_9337475 (CC-BY, Imperial College London) |
 | `examples.webp` | wszystkie 25 obrazów z tabeli powyżej, licencja i źródło na pasku stanu (all 25 images, licence and source in the status bar) |
 | `segmentation.webp` | ISIC_0015375 (CC-0), ISIC_9652293 (CC-BY, Imperial College London) |
 | `notebooks/skintex_tour.ipynb` | ISIC_5311130 (CC-BY, Imperial College London) |

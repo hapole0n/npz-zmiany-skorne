@@ -225,7 +225,8 @@ def bars(s: Screen, b: Box, p: np.ndarray, step: int = 29, high: int = 20) -> No
 
 
 # banner --------------------------------------------------------------------------------------------------------------
-BANNER = ("ISIC_5311130", "ISIC_0012058", "ISIC_0022214", "ISIC_1152880", "ISIC_9652293")
+# two of five are right, close to the 43% of the test set
+BANNER = ("ISIC_0012058", "ISIC_5311130", "ISIC_0022214", "ISIC_3161093", "ISIC_9337475")
 
 
 def running_contrast(p: Lesion, x: int) -> float | None:
