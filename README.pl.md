@@ -145,7 +145,8 @@ python -m pytest
 ```
 
 `skintex experiments` powtarza wszystkie pomiary i zapisuje [`results.json`](results.json). Na zajętym komputerze z dwoma rdzeniami trwało to
-69 minut. `skintex experiments shortcut` uruchamia jedną część. `python tools/make_assets.py` rysuje obrazki (potrzebuje
+69 minut. `skintex experiments shortcut` uruchamia jedną część. Dziewięć z 14 części
+uruchomiłem drugi raz i wartości wyszły takie same. `python tools/make_assets.py` rysuje obrazki (potrzebuje
 `.[notebook]`). Wersje bibliotek, z których pochodzą liczby, są w [`requirements-lock.txt`](requirements-lock.txt), a przewodnik z wynikami
 w [`notebooks/skintex_tour.ipynb`](notebooks/skintex_tour.ipynb) (po angielsku).
 

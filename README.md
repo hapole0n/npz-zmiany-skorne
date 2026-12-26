@@ -147,7 +147,7 @@ python -m pytest
 ```
 
 `skintex experiments` measures everything again and writes [`results.json`](results.json). It took 69 minutes on a busy machine with two
-cores. `skintex experiments shortcut` runs one part. `python tools/make_assets.py` draws the pictures (needs `.[notebook]`).
+cores. `skintex experiments shortcut` runs one part. I ran nine of the 14 parts a second time and got the same values. `python tools/make_assets.py` draws the pictures (needs `.[notebook]`).
 The versions behind the numbers are in [`requirements-lock.txt`](requirements-lock.txt), a tour with output is in
 [`notebooks/skintex_tour.ipynb`](notebooks/skintex_tour.ipynb).
 
