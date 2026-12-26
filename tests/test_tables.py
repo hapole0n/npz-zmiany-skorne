@@ -86,3 +86,19 @@ def test_missing_tables_are_reported(tmp_path, monkeypatch):
     assert tables.data_root() == tmp_path
     with pytest.raises(FileNotFoundError):
         tables.load()
+
+
+def test_one_place_has_one_name(ds):
+    """The hospital in Barcelona (337 and 57 images) and the university in Vienna (26 and 24) have two names in ISIC."""
+    counts = ds.meta["source"].value_counts()
+    assert counts[counts.index.str.contains("Barcelona")].tolist() == [394]
+    assert counts[counts.index.str.contains("Vienna")].tolist() == [50]
+
+
+def test_known_patients(ds):
+    patient, lesion = ds.meta["patient_id"].notna(), ds.meta["lesion_id"].notna()
+    assert (patient.sum(), (lesion & ~patient).sum(), (~lesion & ~patient).sum()) == (783, 1305, 329)
+    new = tables.load_new_images().meta
+    assert new["patient_id"].notna().sum() == 1
+    for column in ("patient_id", "lesion_id"):
+        assert not set(new[column].dropna()) & set(ds.meta[column].dropna())

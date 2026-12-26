@@ -61,10 +61,15 @@ def data(ds: tables.Dataset, jobs: int) -> dict:
     m = ds.meta
     groups = tables.patient_groups(m)
     sizes = pd.Series(groups).value_counts()
-    known = m["patient_id"].notna() | m["lesion_id"].notna()
+    patient, lesion = m["patient_id"].notna(), m["lesion_id"].notna()
+    new = tables.load_new_images().meta
+    new_patient, new_lesion = new["patient_id"].notna(), new["lesion_id"].notna()
     train, test = tables.published_split(len(ds))
     shared = np.isin(groups[test], groups[train])
     types = tables.skin_types()
+    november = tables.load("first").meta["isic_id"]
+    fitted, checked = (november.iloc[rows] for rows in tables.published_split(len(november)))
+    test_ids = m["isic_id"].iloc[test]
     by_class = pd.crosstab(m["source"], ds.y)
     return {
         "images": len(ds),
@@ -74,7 +79,14 @@ def data(ds: tables.Dataset, jobs: int) -> dict:
         "licences": m["licence"].value_counts().to_dict(),
         "sources": {k: v.tolist() for k, v in by_class.assign(n=by_class.sum(axis=1)).nlargest(7, "n").iterrows()},
         "median_crop_px": {c.symbol: float(m["crop_px"][ds.y == c.code].median()) for c in CLASSES},
-        "patients_or_lesions_known": int(known.sum()),
+        "number_of_sources": int(m["source"].nunique()),
+        "patient_known": int(patient.sum()),
+        "only_lesion_known": int((lesion & ~patient).sum()),
+        "neither_known": int((~lesion & ~patient).sum()),
+        "new_images_patient_known": int(new_patient.sum()),
+        "new_images_only_lesion_known": int((new_lesion & ~new_patient).sum()),
+        "test_images_in_november_training": int(test_ids.isin(fitted).sum()),
+        "test_images_in_november_test": int(test_ids.isin(checked).sum()),
         "groups": len(sizes),
         "groups_with_more_images": int((sizes > 1).sum()),
         "test_images_of_patients_in_training": int(shared.sum()),
@@ -354,7 +366,7 @@ def shortcut(ds: tables.Dataset, jobs: int, seeds: int = 20) -> dict:
 
 
 def new_images(ds: tables.Dataset, jobs: int) -> dict:
-    """The published network on 487 images of other patients."""
+    """The published network on 487 new images, no known patient or lesion in common."""
     new = tables.load_new_images()
     network = PlainNetwork.load()
     p = network.predict_proba(new.x[list(network.features)].to_numpy())
@@ -543,7 +555,7 @@ def mazda(ds: tables.Dataset, jobs: int) -> dict:
 
 
 def examples(ds: tables.Dataset, jobs: int) -> dict:
-    """Probabilities for the 25 example pictures from networks that did not see them (ten folds by patient)."""
+    """Probabilities for the 25 example pictures from networks that did not see them (ten folds)."""
     y = ds.y
     names = tables.published_ranking("SBS")[:N_CHOSEN]
     folds = validate.patient_folds(y, tables.patient_groups(ds.meta), 10)

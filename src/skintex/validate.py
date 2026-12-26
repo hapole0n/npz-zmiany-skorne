@@ -21,7 +21,7 @@ def random_folds(y: np.ndarray, n_folds: int = 10, repeats: int = 1) -> list[Fol
 
 
 def patient_folds(y: np.ndarray, groups: np.ndarray, n_folds: int = 10, repeats: int = 1) -> list[Fold]:
-    """Stratified folds that never put one patient on both sides."""
+    """Stratified folds that never put one known patient or lesion on both sides."""
     folds: list[Fold] = []
     for r in range(repeats):
         folds += list(StratifiedGroupKFold(n_folds, shuffle=True, random_state=r).split(y, y, groups))

@@ -14,6 +14,12 @@ LABEL = "F"
 SPLIT_SEED = 100
 TEST_SHARE = 0.3
 MILK = "MILK study team"  # the largest source of images
+# ISIC lists these places under two names each. For tests by source they are one place, credits keep the full name.
+SAME_SOURCE = {
+    "Department of Dermatology, Hospital Clínic de Barcelona": "Hospital Clínic de Barcelona",
+    "ViDIR Group, Department of Dermatology, Medical University of Vienna": "Medical University of Vienna",
+    "Department of Dermatology, Medical University of Vienna": "Medical University of Vienna",
+}
 
 _TABLES = {
     "extended": "rozszerzenie/lab3_cechy_mazda/dane/data_full.csv",
@@ -89,6 +95,7 @@ def load(kind: str = "extended", root: Path | None = None) -> Dataset:
     if not np.array_equal(legend["klasa_id"].to_numpy(int), y):
         raise ValueError("classes in the legend and in the table differ")
     meta = legend[list(_META)].rename(columns=_META).reset_index(drop=True)
+    meta["source"] = meta["source"].replace(SAME_SOURCE)
     return Dataset(table[texture_columns(table)], y, meta)
 
 
@@ -101,7 +108,9 @@ def load_new_images(root: Path | None = None) -> Dataset:
     meta = pd.DataFrame(
         {
             "isic_id": meta["isic_id"],
-            "source": meta["attribution"],
+            "source": meta["attribution"].replace(SAME_SOURCE),
+            "patient_id": meta["patient_id"],
+            "lesion_id": meta["lesion_id"],
             "crop_px": meta["bok_px"],
             "licence": meta["copyright_license"],
         }
@@ -119,9 +128,10 @@ def published_split(n: int) -> tuple[np.ndarray, np.ndarray]:
 
 
 def patient_groups(meta: pd.DataFrame) -> np.ndarray:
-    """One number per patient. Images that share a patient or a lesion identifier belong together.
+    """One number per known patient. Images that share a patient or a lesion identifier belong together.
 
-    An image without any identifier forms a group of its own, so a hidden repetition of such a patient stays possible.
+    Only 783 of 2417 images have a patient identifier. 1305 have only that of the lesion, 329 have none. Two lesions of
+    one person can therefore end in two groups.
     """
     parent = list(range(len(meta)))
 

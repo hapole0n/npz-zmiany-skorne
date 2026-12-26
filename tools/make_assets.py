@@ -702,14 +702,14 @@ def ladder() -> None:
     rows = [
         ("Cross-validation as published: features ranked before the folds", fold(leak["published_way"])),
         ("The same folds, every step inside the fold", fold(leak["steps_inside_folds"])),
-        ("All 2417 images, no patient on both sides", fold(leak["all_images_patient_folds"])),
-        ("Classifier and number of features chosen inside, by patient", fold(leak["nested_choice"])),
+        ("All 2417 images, known patients and lesions on one side", fold(leak["all_images_patient_folds"])),
+        ("The same, classifier and number of features chosen inside", fold(leak["nested_choice"])),
         ("Published test set, 726 images", (test["accuracy"], *test["ci95"])),
         (
             f"{spread['splits']['n']} other random splits, mean and range",
             (spread["splits"]["mean"], spread["splits"]["min"], spread["splits"]["max"]),
         ),
-        ("487 new images of other patients", (new["accuracy"], *new["ci95"])),
+        ("487 new images, no known patient or lesion in common", (new["accuracy"], *new["ci95"])),
         ("Source not seen in training", (unseen["accuracy"], *unseen["ci95"])),
     ]
     fig, ax = plt.subplots(figsize=(8.2, 4.1))
@@ -770,7 +770,7 @@ def shortcut() -> None:
         b.text(0.8, i, label, va="center", color="white" if key == "texture" else INK, fontsize=9)
     b.axvline(20, color=MUTED, lw=1, ls=(0, (4, 3)), zorder=0)
     b.set(
-        title="Accuracy of a forest that knows\nonly this (five folds by patient)",
+        title="Accuracy of a forest that knows\nonly this (folds by known patient)",
         xlim=(0, 57),
         ylim=(4.6, -0.6),
         xlabel="percent, dashed: chance",
