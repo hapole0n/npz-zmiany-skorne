@@ -1,7 +1,7 @@
 """Przygotowanie rysunków do prezentacji NPZ z rysunków sprawozdań lab 1–6.
 
 Użycie (z folderu prezentacja):
-    python narzedzia/przygotuj_rysunki.py --npz "C:/Users/cebularz/Documents/npz_omiotek"
+    python narzedzia/przygotuj_rysunki.py --npz "<folder z NPZ_lab1 ... NPZ_lab6>"
 Po rozszerzeniu zbioru krzywe i wykres „walidacja vs test” bierzemy z nowego przebiegu:
     ... --krzywe "<nowy przebieg>/krzywe_<METODA>.png" --walidacja-vs-test "<nowy przebieg>/walidacja_vs_test.png"
 
@@ -95,7 +95,7 @@ def tryby_kadru(src, cel):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--npz", required=True, help="folder npz_omiotek z NPZ_lab1 … NPZ_lab6")
+    p.add_argument("--npz", required=True, help="folder z NPZ_lab1 … NPZ_lab6")
     p.add_argument("--cel", default="rysunki")
     p.add_argument("--krzywe", help="krzywe_<METODA>.png z nowego przebiegu (domyślnie krzywe_SBS.png z lab 5)")
     p.add_argument("--walidacja-vs-test", dest="wvt", help="walidacja_vs_test.png z nowego przebiegu (domyślnie z lab 6)")
