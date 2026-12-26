@@ -1,6 +1,6 @@
-# Wyniki laboratorium 6 – podsumowanie walidacji i ewaluacja modelu
+# Wyniki laboratorium 6: podsumowanie walidacji i ewaluacja modelu
 
-Naukowy projekt zespołowy, Politechnika Lubelska – Oleh Kropyva, Illia Lipsha (IZIwE IP 2.3); prowadzący: dr hab. inż. Zbigniew Omiotek. U prowadzącego: „Lab07 – Zmiany skórne – ewaluacja modeli”.
+Naukowy projekt zespołowy, Politechnika Lubelska. Zespół: Oleh Kropyva, Illia Lipsha (IZIwE IP 2.3). W materiałach zajęć to laboratorium 7 (ewaluacja modeli).
 
 Układ folderów jak w materiałach prowadzącego.
 
@@ -9,15 +9,15 @@ Układ folderów jak w materiałach prowadzącego.
 | Ścieżka | Co zawiera |
 |---|---|
 | `WYNIKI WALIDACJI/WYKRES_WALIDACJI.png` | wykres skryptu prowadzącego `wykresyWalidacji.py`: najlepsze modele 6 metod selekcji i ich dokładność walidacji [%] |
-| `WYNIKI WALIDACJI/<MODEL>.sav` | najlepszy model wg walidacji (MODEL_12_SBS_RF) – kopia z lab 5 (bajt w bajt) |
-| `WYNIKI WALIDACJI/Wyniki walidacji – Kropyva, Lipsha.docx` | dokument „Wyniki walidacji” (układ prowadzącego) |
+| `WYNIKI WALIDACJI/<MODEL>.sav` | najlepszy model wg walidacji (MODEL_12_SBS_RF), kopia z lab 5 (bajt w bajt) |
+| `WYNIKI WALIDACJI/Wyniki walidacji*.docx` | dokument „Wyniki walidacji” (układ prowadzącego) |
 | `WYNIKI WALIDACJI/najlepsze_modele_metod.csv` | najlepsze modele metod: ACC, liczba cech, hiperparametry |
 | `WYNIKI EWALUACJI/Evaluation_results.txt` | wydruk skryptu prowadzącego `ewaluacjaModeli.py`: raport klasyfikacji na zbiorze testowym (+ uwaga o agregacji) |
 | `WYNIKI EWALUACJI/<MODEL>.png` | macierz pomyłek (rysunek skryptu prowadzącego) |
-| `WYNIKI EWALUACJI/Wyniki ewaluacji – Kropyva, Lipsha.docx` | dokument „Wyniki ewaluacji”: tabela metryk i macierz pomyłek |
+| `WYNIKI EWALUACJI/Wyniki ewaluacji*.docx` | dokument „Wyniki ewaluacji”: tabela metryk i macierz pomyłek |
 | `WYNIKI EWALUACJI/metryki_ewaluacji.csv` | dokładność, precyzja, czułość, F1 |
 | `ZBIORY TESTOWE/` | zbiory testowe użyte w ewaluacji (kopie z lab 5 = lab 4) |
-| `model_docelowy.json` | model docelowy: plik, cechy (kolejność), klasy, metryki, wersje – do lab 7 |
+| `model_docelowy.json` | model docelowy: plik, cechy (kolejność), klasy, metryki, wersje, do lab 7 |
 
 ## Walidacja (lab 5, walidacja krzyżowa na zbiorze treningowym)
 
@@ -32,7 +32,7 @@ Układ folderów jak w materiałach prowadzącego.
 
 Reguła: max ACC (wartość z pliku UCZENIE, 2 miejsca); remis → mniejsza liczba cech; remis ACC i N → wszystkie. Do ewaluacji: MODEL_12_SBS_RF.
 
-## Ewaluacja (zbiór testowy – jeden raz)
+## Ewaluacja (zbiór testowy, jeden raz)
 
 | Model | Dokładność | Precyzja | Czułość | F1 |
 |---|---|---|---|---|

@@ -1,20 +1,20 @@
-# Wyniki laboratorium 5 – trenowanie modeli klasyfikacyjnych (walidacja)
+# Wyniki laboratorium 5: trenowanie modeli klasyfikacyjnych (walidacja)
 
-Naukowy projekt zespołowy, Politechnika Lubelska – Oleh Kropyva, Illia Lipsha (IZIwE IP 2.3); prowadzący: dr hab. inż. Zbigniew Omiotek.
+Naukowy projekt zespołowy, Politechnika Lubelska. Zespół: Oleh Kropyva, Illia Lipsha (IZIwE IP 2.3).
 
 ## Zawartość
 
 | Ścieżka | Co zawiera |
 |---|---|
-| `WYNIKI UCZENIA MODELI/<NN Metoda>/<Klasyfikator>/` | 36 serii (6 metod selekcji × 6 klasyfikatorów): modele `MODEL_<N>_<METODA>_<KLASYFIKATOR>.sav` dla N = 2…22 i plik `UCZENIE_<METODA>_<KLASYFIKATOR>.csv` (N – liczba cech, ACC – średnia dokładność walidacji krzyżowej, hiperparametry) – wynik skryptu prowadzącego `uczenieModeli.py` |
-| `NAJLEPSZE MODELE/` | 36 modeli: najlepszy model każdej serii (metoda selekcji × klasyfikator) – wiersze tabel wyników – do ewaluacji na zbiorze testowym |
+| `WYNIKI UCZENIA MODELI/<NN Metoda>/<Klasyfikator>/` | 36 serii (6 metod selekcji × 6 klasyfikatorów): modele `MODEL_<N>_<METODA>_<KLASYFIKATOR>.sav` dla N = 2…22 i plik `UCZENIE_<METODA>_<KLASYFIKATOR>.csv` (N: liczba cech, ACC: średnia dokładność walidacji krzyżowej, hiperparametry), wynik skryptu prowadzącego `uczenieModeli.py` |
+| `NAJLEPSZE MODELE/` | 36 modeli: najlepszy model każdej serii (metoda selekcji × klasyfikator), wiersze tabel wyników, do ewaluacji na zbiorze testowym |
 | `najlepsze_modele.csv` | najlepszy model każdej z 36 serii (separator `;`), kolumny `najlepszy_dla_metody`, `najlepszy_ogolnie` |
 | `WYKRESY UCZENIA/WYKRES_<METODA>.png` | wykresy skryptu prowadzącego `wykresUczenia.py` |
-| `Wyniki uczenia modeli – Kropyva, Lipsha.docx` | dokument wyników: 6 stron (wykres + tabela, najlepszy model wyróżniony) + zestawienie |
+| `Wyniki uczenia modeli*.docx` | dokument wyników: 6 stron (wykres + tabela, najlepszy model wyróżniony) + zestawienie |
 
 ## Reguła wyboru
 
-W serii: największa dokładność ACC (wartość z pliku UCZENIE); przy równej dokładności – mniejsza liczba cech. Dla metody selekcji: ta sama reguła wśród 6 najlepszych modeli serii; przy remisie ACC i liczby cech – wszystkie.
+W serii: największa dokładność ACC (wartość z pliku UCZENIE); przy równej dokładności mniejsza liczba cech. Dla metody selekcji: ta sama reguła wśród 6 najlepszych modeli serii; przy remisie ACC i liczby cech wszystkie.
 
 ## Najlepsze modele metod selekcji
 
@@ -38,4 +38,4 @@ X = pd.read_csv('DATA_<METODA>_TEST.csv', sep=';').iloc[:, :N]   # pierwsze N ce
 pred = model.predict(X)
 ```
 
-Zbiór testowy nie był używany w tym laboratorium (ewaluacja – następne zajęcia).
+Zbiór testowy nie był używany w tym laboratorium (ewaluacja: następne zajęcia).
