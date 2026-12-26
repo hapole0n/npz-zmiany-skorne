@@ -8,7 +8,7 @@ i pewność dla każdej klasy.
 
 - **Źródło:** wariant B1 z lab 1 (obrazy z par: dermoskopia i zdjęcie kliniczne; nie przechodził lab 3-6) i dobór z ISIC Archive
   tymi samymi kryteriami co w lab 1, do 100 obrazów na klasę. Ranking i stan każdego kandydata: `qc/p8_dobor_kandydaci.csv`.
-- **Bez przecieku:** żadnej wspólnej zmiany ani pacjenta ze zbiorem A (uczącym i testowym); najmniejsza odległość pHash
+- **Bez przecieku:** żadnej znanej wspólnej zmiany ani pacjenta ze zbiorem A (uczącym i testowym); najmniejsza odległość pHash
   od obrazów zbioru A: `qc/p8_phash_487.json` (próg 6).
 - **Weryfikacja wzrokowa:** kadry doboru według rubryki lab 2 (arkusze, `qc/weryfikacja_kadrow.csv`), kandydaci rezerwowi
   także według rubryki lab 1 (`qc/p8_weryfikacja_lab1.csv`); surowe oceny czterech oceniających: `qc/p8_weryfikacja_oceniajacy_*.txt`.

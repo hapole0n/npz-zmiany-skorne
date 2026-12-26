@@ -35,7 +35,9 @@ always names one of the five, also for a picture of a table.
 | basal cell carcinoma | 130 | 0.39 | 0.33 | 0.56 |
 | **accuracy** | | | **43.1%** (39.6 to 46.7%) | **40.5%** (36.2 to 44.9%) |
 
-- Chance is 20%. The guess from the source and the size of the picture gives 35.3% on the same test images and 37.9% on average over 100 random splits.
+- These two results are from the coursework (5 and 6 December 2026). The numbers below were measured with the package in the last days
+  of December 2026.
+- Chance is 20%. The guess from the source and the size of the picture gives 34.6% on the same test images and 37.7% on average over 100 random splits.
 - The same recipe on 100 other random splits: 41.4% on average. With other seeds on the published split: 41.4%.
   Seed 777 was a good draw, 4 of 50 seeds do at least as well.
 - Malignant against benign, test set: AUC 0.72, sensitivity 71%, specificity 60%. New images: AUC 0.67, sensitivity
@@ -45,16 +47,23 @@ always names one of the five, also for a picture of a table.
 
 ## Where it fails
 
-**Other sources.** When the source (a hospital or a study) of the images is missing in training, the recipe gives 32.3% instead of 43.1% on the same
+**Other sources.** When the source (a hospital or a study) of the images is missing in training, the recipe gives 33.1% instead of 43.1% on the same
 images. The network recognises the largest source by its texture and uses that. Details are in the [README](../README.md).
 
 | Source left out | Images | Balanced accuracy, source in training | Balanced accuracy, source left out |
 |---|---|---|---|
 | MILK study team | 929 | 0.41 | 0.30 |
 | Anonymous | 661 | 0.36 | 0.29 |
-| Hospital Clínic de Barcelona | 337 | 0.36 | 0.34 |
+| Hospital Clínic de Barcelona | 394 | 0.41 | 0.34 |
 | Memorial Sloan Kettering Cancer Center | 109 | 0.31 | 0.28 |
 | Hospital Italiano de Buenos Aires | 64 | 0.23 | 0.22 |
+
+**The same person on both sides.** The patient is known for 783 of the 2417 images and for one of the 487 new ones. 1305 have only a
+number of the lesion, 329 have neither. Known patients and lesions were kept on one side in the stricter tests, unknown ones could not be, so
+the results can be too good. In the published split at least 40 patients are on both sides.
+
+**The test set was not new.** 596 of its 726 images had been in the November version, 231 of them in its test set. The network of December
+was fitted and chosen on the 1691 training images alone.
 
 **Darker skin.** The skin type is known for 79 of 2417 images and none of them is darker than type III. The network has not been tested on
 types IV to VI, and there is no reason to expect the same results there.

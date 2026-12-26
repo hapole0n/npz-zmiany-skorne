@@ -18,12 +18,16 @@ def _numbers(r: dict) -> dict[str, list[str]]:
     pair, weights = shortcut["published_vs_no_pixels_on_test"], shortcut["reweighting"]
     old, new = weights["as published"], weights["class independent of source"]
     known, curve, near = r["mazda"], r["learning_curve"], r["reproduction"]["retrained_hits_rows_in_other_order"]
-    keep, own = r["correlation_filter"], r["selection_score"]
+    keep, own, data = r["correlation_filter"], r["selection_score"], r["data"]
+    november = [data[f"test_images_in_november_{part}"] for part in ("training", "test")]
     return {
         "test": [f"{test['hits']}", _percent(test["accuracy"]), _percent(test["largest_class"])],
         "groups": [f"{groups['auc']:.2f}", _percent(groups["sensitivity"], 0), _percent(groups["specificity"], 0)],
         "errors": [str(test["confusion"][0][2]), str(r["new_images"]["confusion"][2][2])],
-        "largest source": [str(r["data"]["sources"]["MILK study team"][-1])],
+        "largest source": [str(data["sources"]["MILK study team"][-1])],
+        "known patients": [str(data[k]) for k in ("patient_known", "only_lesion_known", "neither_known")],
+        "two versions of the split": [str(sum(november)), str(november[1])],
+        "anonymous": [str(data["sources"]["Anonymous"][-1])],
         "milk": [str(shortcut[k]) for k in ("milk_test_images", "other_test_images", "other_test_answers_keratosis")],
         "milk share": [_percent(shortcut["share_of_milk_in_training"][k], 0) for k in ("SK", "BCC")],
         "auc of the source": [f"{shortcut['texture_tells_the_largest_source_auc']:.2f}"],
@@ -75,7 +79,7 @@ def test_counts_of_the_tables(root, name):
     train, test = tables.published_split(len(ds))
     groups = tables.patient_groups(ds.meta)
     both = set(groups[train]) & set(groups[test])
-    assert (ds.meta["source"].nunique(), len(both), sum(g in both for g in groups[test])) == (15, 40, 45)
+    assert (ds.meta["source"].nunique(), len(both), sum(g in both for g in groups[test])) == (13, 40, 45)
     for phrase in ("40 pa", "2417", str(len(train)), str(len(test))):
         assert phrase in text
-    assert "from 15 sources" in text or "z 15 źródeł" in text
+    assert "from 13 sources" in text or "z 13 źródeł" in text

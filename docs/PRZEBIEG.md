@@ -163,7 +163,8 @@ za znamię. Najniższa czułość: BCC, 0,33. Klasy w zbiorze testowym są zbli�
 
 Gotowy model **17_SBS_MLP** rozpoznaje **487 nowych obrazów**, których nie widział: wariant B1 z lab 1 (dermoskopia,
 nigdy nieprzetwarzana w lab 3-6) i dobór tymi samymi kryteriami do 100 na klasę (SCC: 87, bo
-więcej dobrych obrazów nie było). Ze zbiorem uczącym nie mają wspólnych zmian ani pacjentów; najmniejsza odległość pHash od
+więcej dobrych obrazów nie było). Ze zbiorem uczącym nie mają znanych wspólnych zmian ani pacjentów (numer pacjenta
+ma 1 z 487 obrazów, pozostałe tylko numer zmiany); najmniejsza odległość pHash od
 obrazów uczących to 8 (próg 6). Każdy obraz przechodzi ten sam łańcuch: kadr (lab 2), MaZda (lab 3),
 standaryzacja średnimi i wariancjami z lab 4, 17 cech modelu i skrypt prowadzącego `prognozowanie.py` (lab 8 prowadzącego)
 ([`Evaluation_new_images.txt`](../lab7_predykcja/wyniki/Evaluation_new_images.txt),
@@ -278,7 +279,7 @@ python -m venv .venv
 
 - **Wybór bez zbioru testowego.** Model wybiera walidacja; zbiór testowy oceniamy raz, po wyborze, tylko dla wybranego modelu.
 - **Kontrola rozszerzenia:** 1999 starych wierszy `data_full.csv` po rozszerzeniu jest identycznych; nowe obrazy przeszły etapy 2-3.
-- **Predykcja na nowych obrazach:** obrazy spoza zbioru uczącego (inne zmiany i pacjenci, pHash); łańcuch prowadzącego
+- **Predykcja na nowych obrazach:** obrazy spoza zbioru uczącego (żadnej znanej wspólnej zmiany ani pacjenta, pHash); łańcuch prowadzącego
   sprawdzony na 1691 wierszach uczących: standaryzacja, wybór cech i prognozy identyczne z lab 4-6.
 - **Dokładna walidacja:** skrypt prowadzącego podaje dokładność z 2 miejscami po przecinku; `cv_dokladnie.csv` z 3 miejscami
   i odchyleniem standardowym dla wszystkich 7 najlepszych modeli metod.
@@ -291,8 +292,9 @@ python -m venv .venv
 - **Najtrudniej:** czerniak i znamię oraz SCC i BCC; najniższą czułość ma BCC (0,33).
 - **Tylko tekstura.** Nie ma cech koloru i kształtu. To nasza hipoteza, dlaczego wynik nie jest wyższy.
 - **SCC: 536 zamiast 550**, bo więcej obrazów spełniających kryteria nie było.
-- **Podział bez grupowania po pacjencie:** 40 pacjentów ma zdjęcia w obu zbiorach
-  (45 zdjęć testowych); identyfikator pacjenta ma 783 z 2417 zdjęć.
+- **Podział bez grupowania po pacjencie:** co najmniej 40 pacjentów ma zdjęcia w obu zbiorach
+  (45 zdjęć testowych); identyfikator pacjenta ma 783 z 2417 zdjęć, 1305 ma tylko
+  numer zmiany, a 329 nie ma żadnego.
 - **Pełne odtworzenie** wymaga skryptów prowadzącego i pobrania obrazów z ISIC Archive; MaZda 4.6 działa w Windows.
 - **Narzędzia rysunków prezentacji** (`prezentacja/narzedzia/`) zakładają układ folderów roboczych (`NPZ_labN`,
   `rozszerzenie/NPZ_labN`), inny niż w tym repozytorium.
